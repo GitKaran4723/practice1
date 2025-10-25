@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daily Plan — Tasks for Selected Date</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Daily Planner</h1>
+      <p class="subtitle">Loads your UPSC, UGC-NET and SSB plans and shows tasks for the chosen date.</p>
+      <div class="controls">
+        <label for="datePicker">Select date</label>
+        <input id="datePicker" type="date">
+        <button id="todayBtn" title="Go to today">Today</button>
+        <button id="prevBtn" title="Previous day">◀</button>
+        <button id="nextBtn" title="Next day">▶</button>
+        <button id="refreshBtn" title="Reload plans">Reload plans</button>
+        <div class="plan-filters" style="margin-left:8px;display:inline-flex;gap:8px;align-items:center">
+          <label><input type="checkbox" id="includeUPSC" checked> UPSC</label>
+          <label><input type="checkbox" id="includeUGC" checked> UGC-NET</label>
+          <label><input type="checkbox" id="includeSSB" checked> SSB</label>
+          <label style="margin-left:6px;"><input type="checkbox" id="includeCrossYear"> Include cross-year (MM-DD) matches</label>
+        </div>
+      </div>
+    </header>
+
+    <section id="tasksArea">
+      <div class="toolbar">
+        <div class="left">Tasks for <span id="displayDate"></span></div>
+        <div class="right">
+          <button id="printBtn">Print / Save PDF</button>
+          <button id="clearBtn">Clear saved state for date</button>
+        </div>
+      </div>
+
+      <div id="plansContainer"></div>
+    </section>
+
+    <footer class="footer">
+      <small>Tip: open this page via a local HTTP server (Live Server or <code>python -m http.server</code>) so the plans load correctly.</small>
+    </footer>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1280 @@
+[{
+  "week": 1,
+  "duration": "2025-10-26 to 2025-11-01",
+  "theme": "Orientation & Understanding the SSB System",
+  "unit": "Unit 1 – Introduction to SSB",
+  "days": [
+    {
+      "date": "2025-10-26",
+      "topics": ["1.1.1 Purpose and Role of SSB", "1.1.2 History and Evolution of SSB"],
+      "practice": ["Watch official SSB introduction video (Indian Army/Navy/Air Force YouTube).", "Write 100-word note on 'Purpose of SSB in Officer Selection'."],
+      "olq_focus": ["Sense of Responsibility", "Understanding Institutional Purpose"],
+      "reflection": "Summarize how SSB differs from a written exam.",
+      "tick": "[ ] 1.1.1   [ ] 1.1.2"
+    },
+    {
+      "date": "2025-10-27",
+      "topics": ["1.1.3 Selection Centres and Locations", "1.1.4 Organisation and Structure of SSB"],
+      "practice": ["Locate all SSB centres on map (Allahabad, Bangalore, Bhopal, etc.).", "Make chart: Board → Centre → Service."],
+      "olq_focus": ["Observation", "Systematic Thinking"],
+      "reflection": "Why are SSB centres regionally distributed?",
+      "tick": "[ ] 1.1.3   [ ] 1.1.4"
+    },
+    {
+      "date": "2025-10-28",
+      "topics": ["1.1.5 Services Covered: Army, Navy, Air Force", "1.1.6 Entry Modes (NDA, CDS, AFCAT, TES, NCC, etc.)"],
+      "practice": ["List all entry modes with eligibility.", "Mark your target entry and next attempt timeline."],
+      "olq_focus": ["Goal Setting", "Awareness"],
+      "reflection": "How does your chosen entry align with your personality?",
+      "tick": "[ ] 1.1.5   [ ] 1.1.6"
+    },
+    {
+      "date": "2025-10-29",
+      "topics": ["1.2.1 Introduction to 5-Day Process", "1.2.2.1 Day 1 – Screening Tests"],
+      "practice": ["Draw 5-day SSB flowchart.", "Watch sample PPDT discussion video."],
+      "olq_focus": ["Planning & Organisation", "Process Awareness"],
+      "reflection": "Write 3 lines on the purpose of screening tests.",
+      "tick": "[ ] 1.2.1   [ ] 1.2.2.1"
+    },
+    {
+      "date": "2025-10-30",
+      "topics": ["1.2.2.2 Day 2 – Psychological Tests", "1.2.2.3 Day 3 & 4 – GTO Tasks", "1.2.2.4 Day 5 – Conference"],
+      "practice": ["Write 1-line objective of each SSB day.", "Create table linking each day with OLQs tested."],
+      "olq_focus": ["Comprehension", "Systematic Analysis"],
+      "reflection": "How do the 5 days together test overall personality?",
+      "tick": "[ ] 1.2.2.2   [ ] 1.2.2.3   [ ] 1.2.2.4"
+    },
+    {
+      "date": "2025-10-31",
+      "topics": ["1.2.3 Flow from Reporting to Result Declaration"],
+      "practice": ["Prepare personal SSB reporting checklist (documents, dress, conduct).", "Simulate Day 1 morning mentally."],
+      "olq_focus": ["Preparation", "Self-Organisation"],
+      "reflection": "Visualize your Day 1 — arrival, documentation, mindset.",
+      "tick": "[ ] 1.2.3"
+    },
+    {
+      "date": "2025-11-01",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 1.1.1 → 1.2.3 in DOC tracker.",
+        "Review your notes and summarize top 5 insights about SSB process.",
+        "Rate your OLQs: Responsibility, Observation, Planning (scale 1–10).",
+        "Set micro-goal for Week 2: Maintain consistency & improve self-awareness."
+      ],
+      "note": "No new study – Reflection & OLQ journaling day."
+    }
+  ]
+},
+{
+  "week": 2,
+  "duration": "2025-11-02 to 2025-11-08",
+  "theme": "Understanding Officer Like Qualities, Assessors’ Role & Mindset",
+  "unit": "Unit 1 – Introduction to SSB (1.3 to 1.6)",
+  "days": [
+    {
+      "date": "2025-11-02",
+      "topics": ["1.3.1 What are OLQs?", "1.3.2 15 Officer Like Qualities – 1.3.2.1 to 1.3.2.4"],
+      "practice": ["Write all 15 OLQs with group divisions (Planning & Organising, Social Adjustment, Social Effectiveness, Dynamic Qualities).", "Identify 3 OLQs you already possess with real-life examples."],
+      "olq_focus": ["Self-Awareness", "Goal Orientation"],
+      "reflection": "How do OLQs reflect your natural personality rather than rehearsed behaviour?",
+      "tick": "[ ] 1.3.1   [ ] 1.3.2.1   [ ] 1.3.2.2   [ ] 1.3.2.3   [ ] 1.3.2.4"
+    },
+    {
+      "date": "2025-11-03",
+      "topics": ["1.3.3 How Assessors Observe OLQs", "1.3.4 Practical Examples of OLQs in Tests"],
+      "practice": ["Relate each OLQ to a specific test (e.g. Cooperation → GTO).", "Write 2 personal experiences showing OLQs under pressure."],
+      "olq_focus": ["Observation", "Practical Application"],
+      "reflection": "Which OLQs do you find easiest to demonstrate? Which are difficult?",
+      "tick": "[ ] 1.3.3   [ ] 1.3.4"
+    },
+    {
+      "date": "2025-11-04",
+      "topics": ["1.4.1 Psychologist – Focus and Tests Used", "1.4.2 GTO (Group Testing Officer) – Role & Observation"],
+      "practice": ["Create table: Assessor | Key Focus | Tests Conducted.", "Watch a short SSB psychologist briefing video."],
+      "olq_focus": ["Analytical Thinking", "Understanding Evaluation"],
+      "reflection": "Why does the Psychologist focus on consistency while GTO sees teamwork?",
+      "tick": "[ ] 1.4.1   [ ] 1.4.2"
+    },
+    {
+      "date": "2025-11-05",
+      "topics": ["1.4.3 Interviewing Officer – Key Focus Areas", "1.4.4 Correlation Among Assessors", "1.4.5 Role of President & Deputy President"],
+      "practice": ["Draw Venn diagram showing overlap of IO, GTO & Psychologist observations.", "Write short summary of 'How the three assessors form a common opinion'."],
+      "olq_focus": ["System Thinking", "Interpersonal Understanding"],
+      "reflection": "Why is integrity and natural behaviour essential for consistency across all three assessors?",
+      "tick": "[ ] 1.4.3   [ ] 1.4.4   [ ] 1.4.5"
+    },
+    {
+      "date": "2025-11-06",
+      "topics": ["1.5.1 What is Screening In/Out?", "1.5.2 Statistical Data (Typical Ratios)", "1.5.3 Meaning of 'Recommended'", "1.5.4 Medical Examination & Final Merit"],
+      "practice": ["Write screening ratios of last few boards (approx. 15–20% in).", "Note stages after recommendation till joining academy."],
+      "olq_focus": ["Persistence", "Realism"],
+      "reflection": "List controllable and uncontrollable factors in SSB performance.",
+      "tick": "[ ] 1.5.1   [ ] 1.5.2   [ ] 1.5.3   [ ] 1.5.4"
+    },
+    {
+      "date": "2025-11-07",
+      "topics": ["1.6.1 Myths vs Facts about SSB", "1.6.2 Importance of Consistency", "1.6.3 Daily Habits to Develop OLQs", "1.6.4 Recommended Books, Channels & Resources", "1.6.5 Self-Assessment & Feedback Loop"],
+      "practice": ["List 5 common myths & their corrections.", "Set a 7-day OLQ habit tracker (discipline, fitness, awareness, responsibility, teamwork)."],
+      "olq_focus": ["Consistency", "Growth Mindset"],
+      "reflection": "Write 5 affirmations you’ll follow for SSB preparation.",
+      "tick": "[ ] 1.6.1   [ ] 1.6.2   [ ] 1.6.3   [ ] 1.6.4   [ ] 1.6.5"
+    },
+    {
+      "date": "2025-11-08",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all topics 1.3.1 → 1.6.5 in your DOC tracker.",
+        "Summarize top 5 learnings about OLQs and assessors.",
+        "Rate OLQs this week: Self-Awareness | Consistency | Responsibility (1–10 scale).",
+        "Set micro-goal for Week 3: Improve speed & accuracy for OIR."
+      ],
+      "note": "No new study – reflection, journaling, OLQ evaluation."
+    }
+  ]
+}
+,
+{
+  "week": 3,
+  "duration": "2025-11-09 to 2025-11-15",
+  "theme": "Screening Test Mastery – OIR + PPDT",
+  "unit": "Unit 2 – Day 1: Screening Tests",
+  "days": [
+    {
+      "date": "2025-11-09",
+      "topics": ["2.1.1 Purpose of Screening", "2.1.2 Steps in Day 1 Process", "2.1.3 Reporting & Document Verification", "2.1.4 Group Division & Chest Number Allocation", "2.1.5 Criteria for Screening-In"],
+      "practice": ["Write complete Day-1 sequence in your notebook.", "Create flowchart from reporting → result announcement."],
+      "olq_focus": ["Preparation", "Systematic Thinking"],
+      "reflection": "Why is mental freshness crucial on Screening Day?",
+      "tick": "[ ] 2.1.1   [ ] 2.1.2   [ ] 2.1.3   [ ] 2.1.4   [ ] 2.1.5"
+    },
+    {
+      "date": "2025-11-10",
+      "topics": ["2.2.1 Meaning & Importance of OIR", "2.2.2 Structure & Duration of OIR", "2.2.3 Scoring & Rating Scale (OIR I–V)", "2.2.4 How OIR Impacts Screening Results"],
+      "practice": ["Attempt 1 full OIR practice set (30 Qs verbal + 30 non-verbal).", "Check your OIR time-to-accuracy ratio."],
+      "olq_focus": ["Effective Intelligence", "Decision-Making Speed"],
+      "reflection": "What is more important in OIR — speed or accuracy?",
+      "tick": "[ ] 2.2.1   [ ] 2.2.2   [ ] 2.2.3   [ ] 2.2.4"
+    },
+    {
+      "date": "2025-11-11",
+      "topics": ["2.3.1 Verbal Reasoning – 2.3.1.1 Series Completion", "2.3.1.2 Analogy", "2.3.1.3 Classification", "2.3.1.4 Coding-Decoding", "2.3.1.5 Blood Relations", "2.3.1.6 Direction Sense", "2.3.1.7 Mathematical Operations", "2.3.1.8 Ranking & Ordering"],
+      "practice": ["Solve 2 examples from each verbal reasoning type.", "Note your weak areas for revision later."],
+      "olq_focus": ["Analytical Thinking", "Concentration"],
+      "reflection": "Which type of verbal question consumes the most time for you?",
+      "tick": "[ ] 2.3.1.1   [ ] 2.3.1.2   [ ] 2.3.1.3   [ ] 2.3.1.4   [ ] 2.3.1.5   [ ] 2.3.1.6   [ ] 2.3.1.7   [ ] 2.3.1.8"
+    },
+    {
+      "date": "2025-11-12",
+      "topics": ["2.3.2 Non-Verbal Reasoning – 2.3.2.1 Series (Figures)", "2.3.2.2 Analogy (Figures)", "2.3.2.3 Classification (Figures)", "2.3.2.4 Embedded Figures", "2.3.2.5 Paper Folding & Cutting", "2.3.2.6 Mirror & Water Images", "2.3.2.7 Figure Completion"],
+      "practice": ["Solve 1 full non-verbal reasoning test (40 figures).", "Mark mistakes and note patterns."],
+      "olq_focus": ["Visual Reasoning", "Speed & Accuracy"],
+      "reflection": "How does pattern recognition reflect your reasoning ability?",
+      "tick": "[ ] 2.3.2.1   [ ] 2.3.2.2   [ ] 2.3.2.3   [ ] 2.3.2.4   [ ] 2.3.2.5   [ ] 2.3.2.6   [ ] 2.3.2.7"
+    },
+    {
+      "date": "2025-11-13",
+      "topics": ["2.4.1 Time Management Tips", "2.4.2 Accuracy vs Speed", "2.4.3 Common Mistakes in OIR", "2.4.4 Daily Practice Routine", "2.4.5 Mock Tests & Self-Analysis"],
+      "practice": ["Attempt another OIR set within 17 minutes.", "Maintain OIR performance sheet (score, time, weak topic)."],
+      "olq_focus": ["Discipline", "Consistency"],
+      "reflection": "How did your accuracy improve compared to last test?",
+      "tick": "[ ] 2.4.1   [ ] 2.4.2   [ ] 2.4.3   [ ] 2.4.4   [ ] 2.4.5"
+    },
+    {
+      "date": "2025-11-14",
+      "topics": ["2.5.1 Objective & Structure of PPDT", "2.5.2 Duration of Each Stage – 2.5.2.1 Picture Observation", "2.5.2.2 Story Writing", "2.5.2.3 Individual Narration", "2.5.2.4 Group Discussion"],
+      "practice": ["Watch one PPDT picture, write story (4 min).", "Practice 1-minute narration in front of mirror."],
+      "olq_focus": ["Power of Expression", "Presence of Mind"],
+      "reflection": "How confident do you feel narrating your story aloud?",
+      "tick": "[ ] 2.5.1   [ ] 2.5.2.1   [ ] 2.5.2.2   [ ] 2.5.2.3   [ ] 2.5.2.4"
+    },
+    {
+      "date": "2025-11-15",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 2.1.1 → 2.5.2.4 in your DOC tracker.",
+        "Write one-page reflection: What did you learn about Screening?",
+        "Rate OLQs: Effective Intelligence | Observation | Expression (1–10 scale).",
+        "Set next week’s goal: Write better, realistic stories in PPDT."
+      ],
+      "note": "Rest & Reflection – Review Screening performance and progress."
+    }
+  ]
+}
+,
+{
+  "week": 4,
+  "duration": "2025-11-16 to 2025-11-22",
+  "theme": "PPDT Story Writing, Narration, Group Discussion & Screening Analysis",
+  "unit": "Unit 2 – Day 1: Screening Tests (2.6 to 2.10)",
+  "days": [
+    {
+      "date": "2025-11-16",
+      "topics": ["2.6.1 How to Identify: Characters, Mood, Age, Gender", "2.6.2 Story Structure – Hero → Goal → Action → Result → Emotion", "2.6.3 Key Principles: Positivity, Realism, Leadership"],
+      "practice": ["Observe 2 PPDT pictures and identify all character attributes before writing.", "Write 2 stories following the H-G-A-R-E model."],
+      "olq_focus": ["Perception", "Clarity of Thought"],
+      "reflection": "How does identifying the right hero affect your story’s tone?",
+      "tick": "[ ] 2.6.1   [ ] 2.6.2   [ ] 2.6.3"
+    },
+    {
+      "date": "2025-11-17",
+      "topics": ["2.6.4 Avoiding Common Errors", "2.6.5 Sample Story Practice"],
+      "practice": ["Rewrite 1 weak story from yesterday removing unrealistic or negative tone.", "Compare with sample good PPDT story from guidebook."],
+      "olq_focus": ["Self-Improvement", "Realism"],
+      "reflection": "List your 3 most common PPDT story errors to fix next week.",
+      "tick": "[ ] 2.6.4   [ ] 2.6.5"
+    },
+    {
+      "date": "2025-11-18",
+      "topics": ["2.7.1 Structure of 1-Minute Narration", "2.7.2 Body Language and Eye Contact", "2.7.3 Voice Modulation and Clarity", "2.7.4 How to Stand Out During Narration"],
+      "practice": ["Record your narration video (1 min).", "Review posture, tone, and confidence objectively."],
+      "olq_focus": ["Power of Expression", "Confidence"],
+      "reflection": "Did your narration sound natural or memorized?",
+      "tick": "[ ] 2.7.1   [ ] 2.7.2   [ ] 2.7.3   [ ] 2.7.4"
+    },
+    {
+      "date": "2025-11-19",
+      "topics": ["2.8.1 Purpose of GD in PPDT", "2.8.2 How to Initiate, Support, and Conclude", "2.8.3 Handling Dominant Candidates", "2.8.4 Showing Leadership and Team Spirit", "2.8.5 GD Do’s and Don’ts"],
+      "practice": ["Participate in mock GD with friends on 1 PPDT story.", "Note moments when you contributed effectively."],
+      "olq_focus": ["Leadership", "Cooperation"],
+      "reflection": "How did you balance assertiveness and teamwork?",
+      "tick": "[ ] 2.8.1   [ ] 2.8.2   [ ] 2.8.3   [ ] 2.8.4   [ ] 2.8.5"
+    },
+    {
+      "date": "2025-11-20",
+      "topics": ["2.9.1 Parameters Assessed in OIR + PPDT", "2.9.2 Factors Leading to Screening-Out", "2.9.3 Psychological Interpretation of PPDT", "2.9.4 How Assessors Finalize Screening Results"],
+      "practice": ["Write 1-page summary of ‘How assessors judge PPDT performance’.", "Identify 3 improvement areas based on parameters."],
+      "olq_focus": ["Self-Awareness", "Strategic Thinking"],
+      "reflection": "What changes will make you stand out positively in PPDT?",
+      "tick": "[ ] 2.9.1   [ ] 2.9.2   [ ] 2.9.3   [ ] 2.9.4"
+    },
+    {
+      "date": "2025-11-21",
+      "topics": ["2.10.1 Announcement of Results", "2.10.2 Documentation & PIQ Form", "2.10.3 Accommodation & Kit Issue for Screened-In Candidates", "2.10.4 Guidance for Screened-Out Candidates"],
+      "practice": ["Fill sample PIQ form carefully (downloaded template).", "Note key details to memorize before real SSB."],
+      "olq_focus": ["Preparation", "Clarity of Self"],
+      "reflection": "What will you do if screened out — your learning approach?",
+      "tick": "[ ] 2.10.1   [ ] 2.10.2   [ ] 2.10.3   [ ] 2.10.4"
+    },
+    {
+      "date": "2025-11-22",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 2.6.1 → 2.10.4 in DOC tracker.",
+        "Review all PPDT stories and select your best 2 for revision.",
+        "Rate OLQs: Power of Expression | Teamwork | Realism (1–10).",
+        "Set micro-goal for next week: Improve TAT creativity and realism."
+      ],
+      "note": "No new study – Weekly self-evaluation & OLQ review."
+    }
+  ]
+}
+,
+{
+  "week": 5,
+  "duration": "2025-11-23 to 2025-11-29",
+  "theme": "Psychology Foundation & TAT Story Development",
+  "unit": "Unit 3 – Day 2: Psychological Tests (3.1 to 3.2)",
+  "days": [
+    {
+      "date": "2025-11-23",
+      "topics": ["3.1.1 Purpose of Psychological Tests", "3.1.2 How Psychologists Assess OLQs Through Responses", "3.1.3 Key Principles of Projective Techniques"],
+      "practice": ["Read overview of all 4 psych tests (TAT, WAT, SRT, SDT).", "Note which OLQs are reflected in each."],
+      "olq_focus": ["Self-Reflection", "Understanding Evaluation"],
+      "reflection": "How do these tests reveal your natural thought pattern?",
+      "tick": "[ ] 3.1.1   [ ] 3.1.2   [ ] 3.1.3"
+    },
+    {
+      "date": "2025-11-24",
+      "topics": ["3.1.4 Mindset Required Before Tests", "3.1.5 Common Myths and Mistakes"],
+      "practice": ["Write your mental preparation checklist before psychological test day.", "List 5 myths you had about psychology tests & correct them."],
+      "olq_focus": ["Calmness", "Clarity of Mind"],
+      "reflection": "How can you stay natural without overthinking answers?",
+      "tick": "[ ] 3.1.4   [ ] 3.1.5"
+    },
+    {
+      "date": "2025-11-25",
+      "topics": ["3.2.1 Meaning & Purpose of TAT", "3.2.2 Number of Pictures & Duration", "3.2.3 Structure of a Good TAT Story – 3.2.3.1 Hero Identification", "3.2.3.2 Situation Analysis", "3.2.3.3 Action Plan", "3.2.3.4 Result & Conclusion", "3.2.3.5 Emotion/State of Mind"],
+      "practice": ["Watch 2 TAT sample pictures and write stories following the 5-point structure.", "Analyse hero, goal, and emotion clarity."],
+      "olq_focus": ["Planning", "Optimism"],
+      "reflection": "How realistic and positive were your story endings?",
+      "tick": "[ ] 3.2.1   [ ] 3.2.2   [ ] 3.2.3.1   [ ] 3.2.3.2   [ ] 3.2.3.3   [ ] 3.2.3.4   [ ] 3.2.3.5"
+    },
+    {
+      "date": "2025-11-26",
+      "topics": ["3.2.4 Writing Style – Positive, Realistic, Progressive", "3.2.5 12th Blank Slide – How to Approach It"],
+      "practice": ["Write 2 TAT stories today with progressive endings.", "Draft 1 story for blank slide based on your life goal."],
+      "olq_focus": ["Positivity", "Goal Orientation"],
+      "reflection": "Does your blank story align with your real-life motivation?",
+      "tick": "[ ] 3.2.4   [ ] 3.2.5"
+    },
+    {
+      "date": "2025-11-27",
+      "topics": ["3.2.6 Common Errors & What to Avoid", "3.2.7 Practice & Self-Evaluation Tips"],
+      "practice": ["Review 5 previous stories and identify weak areas.", "Create your personal TAT improvement checklist."],
+      "olq_focus": ["Self-Analysis", "Adaptability"],
+      "reflection": "Which weakness appears repeatedly in your TAT stories?",
+      "tick": "[ ] 3.2.6   [ ] 3.2.7"
+    },
+    {
+      "date": "2025-11-28",
+      "topics": ["Revision of 3.1 – 3.2"],
+      "practice": ["Attempt full TAT test (12 pictures, 4 mins each).", "Evaluate each story for clarity, optimism, and action."],
+      "olq_focus": ["Consistency", "Focus"],
+      "reflection": "How does your first full TAT set compare to initial attempts?",
+      "tick": "[ ] 3.1 (revision)   [ ] 3.2 (revision)"
+    },
+    {
+      "date": "2025-11-29",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 3.1.1 → 3.2.7 in DOC tracker.",
+        "Write 1-page reflection: What have you learned about TAT psychology?",
+        "Rate OLQs: Positivity | Clarity | Planning (1–10 scale).",
+        "Set micro-goal for Week 6: Improve WAT speed & depth."
+      ],
+      "note": "Rest & review day – self-evaluation and OLQ reflection."
+    }
+  ]
+}
+,
+{
+  "week": 6,
+  "duration": "2025-11-30 to 2025-12-06",
+  "theme": "Mastering WAT & SRT – Positive Thought and Practical Action",
+  "unit": "Unit 3 – Day 2: Psychological Tests (3.3 to 3.4)",
+  "days": [
+    {
+      "date": "2025-11-30",
+      "topics": ["3.3.1 Objective of the WAT", "3.3.2 Procedure (60 Words – 15 sec Each)", "3.3.3 Psychological Basis Behind WAT"],
+      "practice": ["Attempt 1 WAT set (30 words) and note reaction time per word.", "Analyze whether your sentences are action-oriented or abstract."],
+      "olq_focus": ["Speed of Decision", "Positive Thinking"],
+      "reflection": "How naturally do positive and active responses come to your mind?",
+      "tick": "[ ] 3.3.1   [ ] 3.3.2   [ ] 3.3.3"
+    },
+    {
+      "date": "2025-12-01",
+      "topics": ["3.3.4 Ideal Sentence Formation Techniques – 3.3.4.1 Positive Action-Based Responses", "3.3.4.2 Reflecting OLQs Naturally", "3.3.4.3 Avoiding Negative, Passive, or Abstract Ideas"],
+      "practice": ["Write 20 WAT responses focusing on action verbs.", "Highlight words that reveal confidence, leadership, and optimism."],
+      "olq_focus": ["Self-Expression", "Optimism"],
+      "reflection": "Do your WAT sentences project confidence or description?",
+      "tick": "[ ] 3.3.4.1   [ ] 3.3.4.2   [ ] 3.3.4.3"
+    },
+    {
+      "date": "2025-12-02",
+      "topics": ["3.3.5 Common Mistakes (Repetition, Negativity, Preaching)", "3.3.6 Practice Strategy for Daily Improvement", "3.3.7 Common Words with Example Responses"],
+      "practice": ["Analyze 10 weak WAT responses and reframe them positively.", "Build a mini-dictionary of 20 impactful WAT words."],
+      "olq_focus": ["Adaptability", "Clarity of Thought"],
+      "reflection": "Which pattern of mistakes appears most in your WAT attempts?",
+      "tick": "[ ] 3.3.5   [ ] 3.3.6   [ ] 3.3.7"
+    },
+    {
+      "date": "2025-12-03",
+      "topics": ["3.4.1 Purpose and Concept of SRT", "3.4.2 Number of Situations and Time Limit", "3.4.3 What Assessors Look For – Decision-Making, Responsibility, Courage"],
+      "practice": ["Solve 20 SRTs under time limit (10 min).", "Classify your responses as logical, emotional, or passive."],
+      "olq_focus": ["Decision-Making", "Responsibility"],
+      "reflection": "Are your SRT reactions quick, realistic, and positive?",
+      "tick": "[ ] 3.4.1   [ ] 3.4.2   [ ] 3.4.3"
+    },
+    {
+      "date": "2025-12-04",
+      "topics": ["3.4.4 Ideal Way to Frame an SRT Response – 3.4.4.1 Immediate Positive Action", "3.4.4.2 Reflecting Presence of Mind", "3.4.4.3 Short, Crisp, Practical Answers"],
+      "practice": ["Re-attempt 15 old SRTs improving crispness and practicality.", "Compare your responses to ideal short formats."],
+      "olq_focus": ["Presence of Mind", "Initiative"],
+      "reflection": "Do your reactions sound practical or idealistic?",
+      "tick": "[ ] 3.4.4.1   [ ] 3.4.4.2   [ ] 3.4.4.3"
+    },
+    {
+      "date": "2025-12-05",
+      "topics": ["3.4.5 Common Themes in SRT (Social, Emergency, Moral, Professional)", "3.4.6 Qualities Tested (Leadership, Initiative, Cooperation)", "3.4.7 Common Errors (Lengthy, Emotional, Escapist Answers)", "3.4.8 Practice Techniques and Sample SRTs"],
+      "practice": ["Practice 25 SRTs (mix of moral + emergency).", "Mark where you displayed initiative, teamwork, or logic."],
+      "olq_focus": ["Leadership", "Practical Reasoning"],
+      "reflection": "Which SRT themes bring your natural strengths out the most?",
+      "tick": "[ ] 3.4.5   [ ] 3.4.6   [ ] 3.4.7   [ ] 3.4.8"
+    },
+    {
+      "date": "2025-12-06",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 3.3.1 → 3.4.8 in DOC tracker.",
+        "Review 1 full WAT set (60 words) and 60 SRT responses.",
+        "Rate OLQs: Speed of Decision | Initiative | Clarity (1–10 scale).",
+        "Set micro-goal for next week: Write authentic and honest SDT paragraphs."
+      ],
+      "note": "Reflection & self-assessment day – focus on clarity and mental speed."
+    }
+  ]
+}
+,
+{
+  "week": 7,
+  "duration": "2025-12-07 to 2025-12-13",
+  "theme": "Self-Description, Personality Awareness & Psychology Integration",
+  "unit": "Unit 3 – Day 2: Psychological Tests (3.5 to 3.7)",
+  "days": [
+    {
+      "date": "2025-12-07",
+      "topics": ["3.5.1 Purpose of the SDT", "3.5.2 Structure – 5 Paragraphs", "3.5.2.1 How Parents Describe You", "3.5.2.2 How Teachers Describe You", "3.5.2.3 How Friends Describe You"],
+      "practice": ["Write first 3 SDT paragraphs (Parents, Teachers, Friends).", "Focus on showing OLQs naturally without exaggeration."],
+      "olq_focus": ["Honesty", "Self-Awareness"],
+      "reflection": "Do your SDT points sound real and supported by examples?",
+      "tick": "[ ] 3.5.1   [ ] 3.5.2   [ ] 3.5.2.1   [ ] 3.5.2.2   [ ] 3.5.2.3"
+    },
+    {
+      "date": "2025-12-08",
+      "topics": ["3.5.2.4 How You See Yourself", "3.5.2.5 Qualities You Want to Improve", "3.5.3 Key Principles: Honesty + Improvement Orientation"],
+      "practice": ["Write last 2 SDT paragraphs (Self-view and Improvement goals).", "Underline any repeating weaknesses to focus on later."],
+      "olq_focus": ["Self-Reflection", "Improvement Orientation"],
+      "reflection": "Are your improvement goals realistic and measurable?",
+      "tick": "[ ] 3.5.2.4   [ ] 3.5.2.5   [ ] 3.5.3"
+    },
+    {
+      "date": "2025-12-09",
+      "topics": ["3.5.4 Example of a Good SDT Response", "3.5.5 Connection Between SDT and Other Tests", "3.5.6 Revision and Refinement Tips"],
+      "practice": ["Compare your SDT with a sample good response.", "Check consistency of OLQs in TAT, WAT, SRT, and SDT."],
+      "olq_focus": ["Consistency", "Self-Evaluation"],
+      "reflection": "Which OLQs appear consistently across all four tests?",
+      "tick": "[ ] 3.5.4   [ ] 3.5.5   [ ] 3.5.6"
+    },
+    {
+      "date": "2025-12-10",
+      "topics": ["3.6.1 How Psychologist Cross-Checks TAT, WAT, SRT, SDT", "3.6.2 Maintaining Consistency Across Responses", "3.6.3 Reflection of OLQs in Combined Responses"],
+      "practice": ["Review 2 stories, 10 WATs, and 5 SRTs to find repeated OLQs.", "Mark any conflicting responses to fix later."],
+      "olq_focus": ["Analytical Thinking", "Self-Understanding"],
+      "reflection": "How well do your thoughts, actions, and words align across tests?",
+      "tick": "[ ] 3.6.1   [ ] 3.6.2   [ ] 3.6.3"
+    },
+    {
+      "date": "2025-12-11",
+      "topics": ["3.6.4 Indicators of Weakness (Negativity, Lack of Action)", "3.6.5 Indicators of Strength (Initiative, Confidence, Planning)"],
+      "practice": ["Highlight all negative tendencies across previous responses.", "Rewrite 5 weak TAT/WAT/SRT examples with stronger action words."],
+      "olq_focus": ["Initiative", "Confidence"],
+      "reflection": "Do your revised responses show leadership and optimism?",
+      "tick": "[ ] 3.6.4   [ ] 3.6.5"
+    },
+    {
+      "date": "2025-12-12",
+      "topics": ["3.7.1 How to Create Daily Psychology Practice Routine", "3.7.2 Analyzing Your Own Stories & Responses", "3.7.3 Building Natural OLQs Through Real-Life Actions", "3.7.4 Maintaining a Psychology Practice Journal", "3.7.5 Self-Evaluation Metrics for Each Test"],
+      "practice": ["Design weekly psychology journal template (TAT–WAT–SRT–SDT).", "Write first journal entry rating story quality, realism, and emotion."],
+      "olq_focus": ["Discipline", "Continuous Learning"],
+      "reflection": "How can journaling help build long-term personality improvement?",
+      "tick": "[ ] 3.7.1   [ ] 3.7.2   [ ] 3.7.3   [ ] 3.7.4   [ ] 3.7.5"
+    },
+    {
+      "date": "2025-12-13",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 3.5.1 → 3.7.5 in DOC tracker.",
+        "Re-read your full SDT and psychology responses for consistency.",
+        "Rate OLQs: Honesty | Consistency | Self-Awareness (1–10 scale).",
+        "Set micro-goal for next week: Strengthen group participation for GTO tasks."
+      ],
+      "note": "Reflection & self-assessment day – end of Unit 3."
+    }
+  ]
+}
+,
+{
+  "week": 8,
+  "duration": "2025-12-14 to 2025-12-20",
+  "theme": "Group Discussion, GPE, and PGT Mastery – Building Leadership & Cooperation",
+  "unit": "Unit 4 – Day 3: GTO Tasks – Part I (4.1 to 4.4)",
+  "days": [
+    {
+      "date": "2025-12-14",
+      "topics": ["4.1.1 Purpose of GTO Tasks", "4.1.2 Role of the Group Testing Officer", "4.1.3 OLQs Observed During GTO Tasks", "4.1.4 Division of Tasks (Indoor vs Outdoor)", "4.1.5 Importance of Team Spirit and Cooperation", "4.1.6 Common Mistakes Candidates Make"],
+      "practice": ["Watch a video on GTO tasks overview.", "List OLQs tested in indoor vs outdoor tasks."],
+      "olq_focus": ["Team Spirit", "Cooperation"],
+      "reflection": "How do GTO tasks mirror real-world teamwork?",
+      "tick": "[ ] 4.1.1   [ ] 4.1.2   [ ] 4.1.3   [ ] 4.1.4   [ ] 4.1.5   [ ] 4.1.6"
+    },
+    {
+      "date": "2025-12-15",
+      "topics": ["4.2.1 Objective of GD in GTO", "4.2.2 Number of Rounds (Usually 2 Topics)", "4.2.3 Types of Topics – 4.2.3.1 Social & National Issues, 4.2.3.2 Abstract/Philosophical Topics"],
+      "practice": ["Participate in 1 mock GD on a social topic.", "Watch GD video and note effective initiation styles."],
+      "olq_focus": ["Power of Expression", "Awareness"],
+      "reflection": "What are your natural strengths when speaking in a group?",
+      "tick": "[ ] 4.2.1   [ ] 4.2.2   [ ] 4.2.3.1   [ ] 4.2.3.2"
+    },
+    {
+      "date": "2025-12-16",
+      "topics": ["4.2.4 How to Initiate GD Effectively", "4.2.5 How to Participate Meaningfully", "4.2.6 Balancing Assertiveness and Cooperation", "4.2.7 Common GD Mistakes", "4.2.8 GD Evaluation Parameters", "4.2.9 Practice and Improvement Tips"],
+      "practice": ["Record a 5-min mock GD with peers.", "Evaluate your voice modulation, clarity, and cooperation."],
+      "olq_focus": ["Influence", "Communication"],
+      "reflection": "Do you dominate or include others in group discussions?",
+      "tick": "[ ] 4.2.4   [ ] 4.2.5   [ ] 4.2.6   [ ] 4.2.7   [ ] 4.2.8   [ ] 4.2.9"
+    },
+    {
+      "date": "2025-12-17",
+      "topics": ["4.3.1 Purpose of GPE", "4.3.2 Structure & Time Division", "4.3.2.1 Reading the Model and Story", "4.3.2.2 Individual Plan Writing", "4.3.2.3 Group Discussion", "4.3.2.4 Group Plan Presentation"],
+      "practice": ["Attempt 1 full GPE model from a sample map.", "Write your own plan in 10 min and discuss with peer."],
+      "olq_focus": ["Planning & Organising", "Reasoning Ability"],
+      "reflection": "How do you balance time, distance, and resources in GPE?",
+      "tick": "[ ] 4.3.1   [ ] 4.3.2.1   [ ] 4.3.2.2   [ ] 4.3.2.3   [ ] 4.3.2.4"
+    },
+    {
+      "date": "2025-12-18",
+      "topics": ["4.3.3 Elements of a Good Plan – 4.3.3.1 Identifying Problems", "4.3.3.2 Setting Priorities", "4.3.3.3 Time & Distance Calculation", "4.3.3.4 Allocation of Resources & Manpower", "4.3.3.5 Sequential Planning"],
+      "practice": ["Redraw your GPE plan considering time-distance constraints.", "Add logical sequence with exact numbers."],
+      "olq_focus": ["Effective Intelligence", "Organising Ability"],
+      "reflection": "Did your GPE plan show logical reasoning or guesswork?",
+      "tick": "[ ] 4.3.3.1   [ ] 4.3.3.2   [ ] 4.3.3.3   [ ] 4.3.3.4   [ ] 4.3.3.5"
+    },
+    {
+      "date": "2025-12-19",
+      "topics": ["4.4.1 Objective of PGT", "4.4.2 Structure – 4 Progressive Stages", "4.4.3 Rules – 4.4.3.1 Rule of Ground", "4.4.3.2 Rule of Colour", "4.4.3.3 Rule of Distance", "4.4.4 Materials Provided", "4.4.5 Role of Group Leader", "4.4.6 OLQs Observed", "4.4.7 Common Mistakes", "4.4.8 How to Contribute Without Leading"],
+      "practice": ["Watch live PGT demo (YouTube).", "Sketch one possible PGT layout & discuss group strategy."],
+      "olq_focus": ["Team Coordination", "Initiative"],
+      "reflection": "What kind of participant are you — thinker, doer, or motivator?",
+      "tick": "[ ] 4.4.1   [ ] 4.4.2   [ ] 4.4.3.1   [ ] 4.4.3.2   [ ] 4.4.3.3   [ ] 4.4.4   [ ] 4.4.5   [ ] 4.4.6   [ ] 4.4.7   [ ] 4.4.8"
+    },
+    {
+      "date": "2025-12-20",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 4.1.1 → 4.4.8 in DOC tracker.",
+        "Write 5 lessons learned from GD, GPE, and PGT experiences.",
+        "Rate OLQs: Cooperation | Leadership | Reasoning (1–10 scale).",
+        "Set micro-goal for next week: Practice physical stamina and command skills for IO & CT tasks."
+      ],
+      "note": "No study – Reflection, rest & OLQ review day."
+    }
+  ]
+}
+,
+{
+  "week": 9,
+  "duration": "2025-12-21 to 2025-12-27",
+  "theme": "Half Group Task, Snake Race & Key Learnings from GTO Part I",
+  "unit": "Unit 4 – Day 3: GTO Tasks – Part I (4.5 to 4.7)",
+  "days": [
+    {
+      "date": "2025-12-21",
+      "topics": ["4.5.1 Difference Between PGT and HGT", "4.5.2 Purpose and Format of HGT", "4.5.3 Group Size and Duration", "4.5.4 Opportunity for Individual Observation", "4.5.5 Strategies for Effective Participation", "4.5.6 OLQs Assessed in HGT", "4.5.7 Common Mistakes and How to Avoid Them"],
+      "practice": ["Review sample HGT layouts and note role changes from PGT.", "Plan how to contribute effectively even when not leading."],
+      "olq_focus": ["Initiative", "Cooperation"],
+      "reflection": "How does smaller group size affect your performance and communication?",
+      "tick": "[ ] 4.5.1   [ ] 4.5.2   [ ] 4.5.3   [ ] 4.5.4   [ ] 4.5.5   [ ] 4.5.6   [ ] 4.5.7"
+    },
+    {
+      "date": "2025-12-22",
+      "topics": ["4.6.1 Objective of GOR (Snake Race)", "4.6.2 Rules and Safety Instructions", "4.6.3 Obstacles and Sequence", "4.6.4 Importance of Team Spirit and Coordination", "4.6.5 Leadership in High-Energy Situations", "4.6.6 How Assessors Observe During GOR", "4.6.7 Common Errors and Injuries to Avoid"],
+      "practice": ["Watch a live GOR/Snake Race video to understand energy and coordination.", "Note how groups maintain unity and rhythm."],
+      "olq_focus": ["Physical Stamina", "Team Coordination"],
+      "reflection": "How does the Snake Race reveal a candidate’s cooperation and energy?",
+      "tick": "[ ] 4.6.1   [ ] 4.6.2   [ ] 4.6.3   [ ] 4.6.4   [ ] 4.6.5   [ ] 4.6.6   [ ] 4.6.7"
+    },
+    {
+      "date": "2025-12-23",
+      "topics": ["4.7.1 Core OLQs Strengthened in GD, GPE, PGT, HGT, GOR", "4.7.2 Common Areas of Improvement for Candidates", "4.7.3 How to Self-Evaluate After Day 3", "4.7.4 Building Team Spirit Through Real-Life Practice"],
+      "practice": ["Summarize 5 key OLQs tested in GTO tasks.", "Create a weekly plan to practice cooperation in your daily routine."],
+      "olq_focus": ["Leadership", "Self-Discipline"],
+      "reflection": "Which GTO task do you perform best in — why?",
+      "tick": "[ ] 4.7.1   [ ] 4.7.2   [ ] 4.7.3   [ ] 4.7.4"
+    },
+    {
+      "date": "2025-12-24",
+      "topics": ["5.1.1 Objective of Individual GTO Tasks", "5.1.2 Transition from Group-Oriented to Individual Performance", "5.1.3 OLQs Observed on Day 4", "5.1.4 Role of Physical and Mental Endurance", "5.1.5 Common Day 4 Mistakes"],
+      "practice": ["Read overview of all Day 4 individual tasks.", "List OLQs each individual task primarily tests."],
+      "olq_focus": ["Confidence", "Determination"],
+      "reflection": "How will you maintain balance between stamina and composure?",
+      "tick": "[ ] 5.1.1   [ ] 5.1.2   [ ] 5.1.3   [ ] 5.1.4   [ ] 5.1.5"
+    },
+    {
+      "date": "2025-12-25",
+      "topics": ["5.2.1 Purpose of IO Test", "5.2.2 Total Number of Obstacles (10 Obstacles)", "5.2.3 Scoring System (1–10 Points per Obstacle)", "5.2.4 Time Limit and Attempting Order"],
+      "practice": ["List all 10 IO obstacles and mark scoring pattern.", "Plan your personal IO routine: easy → tough sequence."],
+      "olq_focus": ["Courage", "Planning"],
+      "reflection": "Which obstacles will test your mental courage the most?",
+      "tick": "[ ] 5.2.1   [ ] 5.2.2   [ ] 5.2.3   [ ] 5.2.4"
+    },
+    {
+      "date": "2025-12-26",
+      "topics": ["5.2.5 Description of Common Obstacles (Jumping the Drum, Zig-Zag Balance, Burma Bridge, etc.)", "5.2.6 Physical Preparation Tips", "5.2.7 Safety Rules and Mistakes to Avoid", "5.2.8 OLQs Tested (Courage, Determination, Confidence)"],
+      "practice": ["Sketch 10 obstacles and read safety techniques.", "Perform 30-min physical fitness session (running + push-ups + planks)."],
+      "olq_focus": ["Stamina", "Courage"],
+      "reflection": "How can you show confidence even if you fail one obstacle?",
+      "tick": "[ ] 5.2.5   [ ] 5.2.6   [ ] 5.2.7   [ ] 5.2.8"
+    },
+    {
+      "date": "2025-12-27",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 4.5.1 → 5.2.8 in DOC tracker.",
+        "Reflect on transition from team tasks to individual tasks.",
+        "Rate OLQs: Courage | Team Spirit | Determination (1–10 scale).",
+        "Set micro-goal for next week: Practice leadership in Command Task and Lecturette."
+      ],
+      "note": "Rest, reflection & physical recovery day."
+    }
+  ]
+}
+,
+{
+  "week": 10,
+  "duration": "2025-12-28 to 2026-01-03",
+  "theme": "Command Task, Lecturette & Final Group Task – Leadership in Action",
+  "unit": "Unit 5 – Day 4: GTO Tasks – Part II (5.3 to 5.7)",
+  "days": [
+    {
+      "date": "2025-12-28",
+      "topics": ["5.3.1 Objective of Command Task", "5.3.2 Format and Rules of CT", "5.3.3 Selection as a Commander", "5.3.4 Role of Subordinates (Helpers)"],
+      "practice": ["Watch Command Task video and note how candidates guide their helpers.", "Sketch sample CT layout with rules marked."],
+      "olq_focus": ["Leadership", "Effective Intelligence"],
+      "reflection": "What makes a commander calm yet assertive?",
+      "tick": "[ ] 5.3.1   [ ] 5.3.2   [ ] 5.3.3   [ ] 5.3.4"
+    },
+    {
+      "date": "2025-12-29",
+      "topics": ["5.3.5 Nature of Tasks (Bridging, Crossing, Movement Tasks)", "5.3.6 How to Lead Effectively – 5.3.6.1 Giving Clear Instructions", "5.3.6.2 Leading from the Front", "5.3.6.3 Showing Logical Reasoning and Planning", "5.3.7 How GTO Tests Leadership, Reasoning, and Confidence"],
+      "practice": ["Practice giving clear instructions for a mock CT setup with your friends.", "Simulate helping behaviour as subordinate too."],
+      "olq_focus": ["Confidence", "Clarity of Thought"],
+      "reflection": "How do you balance logic and empathy while leading?",
+      "tick": "[ ] 5.3.5   [ ] 5.3.6.1   [ ] 5.3.6.2   [ ] 5.3.6.3   [ ] 5.3.7"
+    },
+    {
+      "date": "2025-12-30",
+      "topics": ["5.3.8 Common Mistakes During CT", "5.3.9 Tips to Excel (Use of Material, Rule Awareness, Calm Mind)"],
+      "practice": ["Write down 5 mistakes to avoid in CT.", "Revise all GTO rules (Ground, Colour, Distance)."],
+      "olq_focus": ["Situational Awareness", "Calmness Under Pressure"],
+      "reflection": "What behaviour distinguishes an effective CT performer?",
+      "tick": "[ ] 5.3.8   [ ] 5.3.9"
+    },
+    {
+      "date": "2025-12-31",
+      "topics": ["5.4.1 Purpose of Lecturette", "5.4.2 Structure & Duration (3 min)", "5.4.3 Topic Selection (4 Topics on a Card)", "5.4.4 How to Prepare the Speech (1 min)"],
+      "practice": ["Pick 1 topic (e.g., 'Women in Armed Forces') and give a 3-min lecturette.", "Record and evaluate confidence & fluency."],
+      "olq_focus": ["Power of Expression", "Self-Confidence"],
+      "reflection": "Did your delivery sound natural or memorized?",
+      "tick": "[ ] 5.4.1   [ ] 5.4.2   [ ] 5.4.3   [ ] 5.4.4"
+    },
+    {
+      "date": "2026-01-01",
+      "topics": ["5.4.5 Format of Delivery – 5.4.5.1 Introduction", "5.4.5.2 Body (3 Key Points)", "5.4.5.3 Conclusion", "5.4.6 Qualities Assessed (Confidence, Clarity, Awareness)", "5.4.7 Body Language & Tone Tips", "5.4.8 Common Lecturette Topics", "5.4.9 Mistakes to Avoid"],
+      "practice": ["Give another lecturette on current defence topic.", "Use 1 min prep, 3 min delivery format."],
+      "olq_focus": ["Clarity", "Public Speaking"],
+      "reflection": "Which part of your speech needs most improvement — opening, structure, or tone?",
+      "tick": "[ ] 5.4.5.1   [ ] 5.4.5.2   [ ] 5.4.5.3   [ ] 5.4.6   [ ] 5.4.7   [ ] 5.4.8   [ ] 5.4.9"
+    },
+    {
+      "date": "2026-01-02",
+      "topics": ["5.5.1 Objective & Importance of FGT", "5.5.2 Comparison with PGT/HGT", "5.5.3 Structure & Duration", "5.5.4 How GTO Observes Final Team Coordination", "5.5.5 Displaying Leadership and Cooperation", "5.5.6 Key Rules to Remember", "5.5.7 Common Errors", "5.5.8 How to Conclude FGT Effectively"],
+      "practice": ["Simulate a mini FGT discussion with a group.", "Discuss team planning before execution."],
+      "olq_focus": ["Cooperation", "Planning & Execution"],
+      "reflection": "How does FGT summarize your team journey in GTO?",
+      "tick": "[ ] 5.5.1   [ ] 5.5.2   [ ] 5.5.3   [ ] 5.5.4   [ ] 5.5.5   [ ] 5.5.6   [ ] 5.5.7   [ ] 5.5.8"
+    },
+    {
+      "date": "2026-01-03",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 5.3.1 → 5.5.8 in DOC tracker.",
+        "Summarize key takeaways from CT, Lecturette & FGT.",
+        "Rate OLQs: Leadership | Confidence | Expression (1–10 scale).",
+        "Set micro-goal for next week: Begin Personal Interview preparation (Unit 6)."
+      ],
+      "note": "Weekly reflection & goal setting for next phase."
+    }
+  ]
+}
+,
+{
+  "week": 11,
+  "duration": "2026-01-04 to 2026-01-10",
+  "theme": "Personal Interview – Structure, PIQ, and Core Question Types",
+  "unit": "Unit 6 – Day 5: Personal Interview (6.1 to 6.4)",
+  "days": [
+    {
+      "date": "2026-01-04",
+      "topics": ["6.1.1 Purpose of the Interview in SSB", "6.1.2 Duration and Format", "6.1.3 Conducted By: Interviewing Officer (IO)", "6.1.4 Environment: Informal Yet Analytical", "6.1.5 OLQs Assessed Through Interview", "6.1.6 Common Misconceptions about the PI"],
+      "practice": ["Watch one SSB interview video to understand tone and body language.", "Write short notes on 3 OLQs observed during PI."],
+      "olq_focus": ["Composure", "Authenticity"],
+      "reflection": "Why does the interview feel informal but remains highly analytical?",
+      "tick": "[ ] 6.1.1   [ ] 6.1.2   [ ] 6.1.3   [ ] 6.1.4   [ ] 6.1.5   [ ] 6.1.6"
+    },
+    {
+      "date": "2026-01-05",
+      "topics": ["6.2.1 Three Phases of Interview – 6.2.1.1 Introductory Phase", "6.2.1.2 Main Body (Situational & Awareness)", "6.2.1.3 Closing Phase (Clarifications & Advice)", "6.2.2 Flow of Conversation – Natural and Logical", "6.2.3 Body Language and Manners in PI Room", "6.2.4 Eye Contact, Posture, and Greeting Etiquette"],
+      "practice": ["Simulate mock interview (10 min) covering introduction & hobbies.", "Practice greeting, posture, and calm sitting style."],
+      "olq_focus": ["Confidence", "Power of Expression"],
+      "reflection": "Which part of your introduction feels the most natural?",
+      "tick": "[ ] 6.2.1.1   [ ] 6.2.1.2   [ ] 6.2.1.3   [ ] 6.2.2   [ ] 6.2.3   [ ] 6.2.4"
+    },
+    {
+      "date": "2026-01-06",
+      "topics": ["6.3.1 Purpose and Importance of PIQ", "6.3.2 Key Sections – 6.3.2.1 Educational Background", "6.3.2.2 Family Details", "6.3.2.3 Hobbies & Interests", "6.3.2.4 Achievements & Responsibilities", "6.3.2.5 Career Preferences & Goals"],
+      "practice": ["Fill sample PIQ form honestly.", "Review it for consistency with your real experiences."],
+      "olq_focus": ["Honesty", "Self-Awareness"],
+      "reflection": "What section of your PIQ best shows your leadership potential?",
+      "tick": "[ ] 6.3.1   [ ] 6.3.2.1   [ ] 6.3.2.2   [ ] 6.3.2.3   [ ] 6.3.2.4   [ ] 6.3.2.5"
+    },
+    {
+      "date": "2026-01-07",
+      "topics": ["6.3.3 How IO Frames Questions from PIQ", "6.3.4 Consistency Between PIQ and Psychology Tests", "6.3.5 Common Mistakes While Filling PIQ"],
+      "practice": ["Compare PIQ answers with your SDT paragraphs to check alignment.", "Correct any inconsistency in hobbies, strengths, and life goals."],
+      "olq_focus": ["Consistency", "Clarity"],
+      "reflection": "How does consistency across tests improve your credibility?",
+      "tick": "[ ] 6.3.3   [ ] 6.3.4   [ ] 6.3.5"
+    },
+    {
+      "date": "2026-01-08",
+      "topics": ["6.4.1 Personal & Family Background", "6.4.2 Educational History & Academic Interests", "6.4.3 Sports & Extracurricular Activities", "6.4.4 Social Roles & Responsibilities", "6.4.5 Hobbies & Time Management"],
+      "practice": ["Prepare 5 Q&A pairs from each category of questions.", "Practice short, confident answers for 'Tell me about your family' and 'Hobbies'."],
+      "olq_focus": ["Communication", "Awareness"],
+      "reflection": "Which answers in your PI feel genuine and which sound rehearsed?",
+      "tick": "[ ] 6.4.1   [ ] 6.4.2   [ ] 6.4.3   [ ] 6.4.4   [ ] 6.4.5"
+    },
+    {
+      "date": "2026-01-09",
+      "topics": ["6.4.6 Leadership Experiences & Challenges", "6.4.7 Current Affairs & Defence Awareness", "6.4.8 Situational & Opinion-Based Questions", "6.4.9 Questions on Future Plans & Motivation to Join Armed Forces"],
+      "practice": ["Write 3 experiences that show leadership or initiative.", "Prepare for one defence current affairs question."],
+      "olq_focus": ["Leadership", "Motivation"],
+      "reflection": "What motivates you most about joining the armed forces?",
+      "tick": "[ ] 6.4.6   [ ] 6.4.7   [ ] 6.4.8   [ ] 6.4.9"
+    },
+    {
+      "date": "2026-01-10",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 6.1.1 → 6.4.9 in DOC tracker.",
+        "Review your filled PIQ and revise 10 personal interview questions.",
+        "Rate OLQs: Honesty | Communication | Confidence (1–10 scale).",
+        "Set micro-goal for next week: Practice IO techniques and mock interviews."
+      ],
+      "note": "No study – reflection & self-evaluation of interview readiness."
+    }
+  ]
+}
+,
+{
+  "week": 12,
+  "duration": "2026-01-11 to 2026-01-17",
+  "theme": "Interviewing Officer Techniques, Communication & Self-Evaluation",
+  "unit": "Unit 6 – Personal Interview (6.5 to 6.10)",
+  "days": [
+    {
+      "date": "2026-01-11",
+      "topics": ["6.5.1 Rapid-Fire Question Technique", "6.5.2 Cross-Questioning for Consistency", "6.5.3 Situation-Based Testing", "6.5.4 Psychological Observation Through Body Language", "6.5.5 Stress and Pressure Testing", "6.5.6 Interviewer’s Note-Taking and Observation Sheet"],
+      "practice": ["Attempt 1 mock rapid-fire round with 5 sequential questions.", "Record and review your consistency of tone and logic."],
+      "olq_focus": ["Composure", "Presence of Mind"],
+      "reflection": "How did you maintain calm during difficult questions?",
+      "tick": "[ ] 6.5.1   [ ] 6.5.2   [ ] 6.5.3   [ ] 6.5.4   [ ] 6.5.5   [ ] 6.5.6"
+    },
+    {
+      "date": "2026-01-12",
+      "topics": ["6.6.1 Self-Introspection and Daily Reflection", "6.6.2 Knowing Your PIQ Thoroughly", "6.6.3 Preparing Current Affairs (National + Defence)", "6.6.4 Practicing Mock Interviews", "6.6.5 Building Communication Skills and Confidence", "6.6.6 Common Mistakes to Avoid"],
+      "practice": ["Revise current affairs of last 2 months.", "Practice mock PI round focusing on honesty and expression."],
+      "olq_focus": ["Preparation", "Confidence"],
+      "reflection": "What mistake from your last mock interview will you fix next time?",
+      "tick": "[ ] 6.6.1   [ ] 6.6.2   [ ] 6.6.3   [ ] 6.6.4   [ ] 6.6.5   [ ] 6.6.6"
+    },
+    {
+      "date": "2026-01-13",
+      "topics": ["6.7.1 Dress Code and Grooming Standards", "6.7.2 Entry and Exit Protocol", "6.7.3 Handshake and Greeting Etiquette", "6.7.4 How to Maintain Eye Contact Naturally", "6.7.5 Listening Skills and Responding Politely", "6.7.6 Voice Modulation and Clarity of Thought"],
+      "practice": ["Stand before mirror and rehearse entry-greeting-introduction sequence.", "Record 3-min video answering 'Why do you want to join Armed Forces?'."],
+      "olq_focus": ["Confidence", "Courtesy"],
+      "reflection": "What part of your body language feels unnatural or stiff?",
+      "tick": "[ ] 6.7.1   [ ] 6.7.2   [ ] 6.7.3   [ ] 6.7.4   [ ] 6.7.5   [ ] 6.7.6"
+    },
+    {
+      "date": "2026-01-14",
+      "topics": ["6.8.1 How IO Maps Responses to OLQs", "6.8.2 Examples of OLQs Observed in Interview Answers", "6.8.3 Traits Indicating Leadership Potential", "6.8.4 Indicators of Weakness", "6.8.5 Balancing Honesty and Tactfulness"],
+      "practice": ["Write 5 sample answers showing specific OLQs (e.g., initiative, reasoning).", "Identify 2 answers where tact improved your response."],
+      "olq_focus": ["Leadership", "Emotional Intelligence"],
+      "reflection": "How can you balance truth with diplomacy in answers?",
+      "tick": "[ ] 6.8.1   [ ] 6.8.2   [ ] 6.8.3   [ ] 6.8.4   [ ] 6.8.5"
+    },
+    {
+      "date": "2026-01-15",
+      "topics": ["6.9.1 Tell Me About Yourself", "6.9.2 Why Do You Want to Join the Armed Forces?", "6.9.3 Strengths and Weaknesses", "6.9.4 What Will You Do if Not Selected?", "6.9.5 What Is Your Daily Routine?"],
+      "practice": ["Write detailed answers for these 5 core PI questions.", "Record mock answers and evaluate tone and body language."],
+      "olq_focus": ["Self-Expression", "Motivation"],
+      "reflection": "Which answer best represents your personality and OLQs?",
+      "tick": "[ ] 6.9.1   [ ] 6.9.2   [ ] 6.9.3   [ ] 6.9.4   [ ] 6.9.5"
+    },
+    {
+      "date": "2026-01-16",
+      "topics": ["6.9.6 Leadership Example", "6.9.7 Recent Defence Developments", "6.9.8 Hobbies & What You Learned from Them", "6.10.1 Reflecting on Performance", "6.10.2 Identifying Nervous Habits", "6.10.3 Continuous Personality Improvement", "6.10.4 Learning from Feedback", "6.10.5 Building Long-Term Officer-Like Personality"],
+      "practice": ["Conduct full 40-minute mock interview.", "Write post-interview reflection highlighting growth areas."],
+      "olq_focus": ["Consistency", "Self-Improvement"],
+      "reflection": "What personality change have you noticed since Week 1?",
+      "tick": "[ ] 6.9.6   [ ] 6.9.7   [ ] 6.9.8   [ ] 6.10.1   [ ] 6.10.2   [ ] 6.10.3   [ ] 6.10.4   [ ] 6.10.5"
+    },
+    {
+      "date": "2026-01-17",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 6.5.1 → 6.10.5 in DOC tracker.",
+        "Write 1-page reflection on your interview progress & comfort level.",
+        "Rate OLQs: Confidence | Leadership | Emotional Balance (1–10 scale).",
+        "Set micro-goal for next week: Understand Conference procedure & final assessment (Unit 7)."
+      ],
+      "note": "Weekly reflection & interview confidence analysis."
+    }
+  ]
+}
+,
+{
+  "week": 13,
+  "duration": "2026-01-18 to 2026-01-24",
+  "theme": "Conference Day, Final Evaluation & Post-SSB Reflection",
+  "unit": "Unit 7 – Day 5: Conference & Final Assessment (7.1 to 7.10)",
+  "days": [
+    {
+      "date": "2026-01-18",
+      "topics": ["7.1.1 Purpose of the Conference", "7.1.2 Composition of the Board", "7.1.3 Formality and Environment", "7.1.4 Sequence of Events on Day 5", "7.1.5 OLQs Re-evaluation & Consensus Process", "7.1.6 Outcome of the Day (Recommended/Not Recommended)"],
+      "practice": ["Watch video showing actual conference entry & interaction style.", "Note the final evaluation flow from all assessors."],
+      "olq_focus": ["Composure", "Self-Confidence"],
+      "reflection": "What qualities should you display while facing the full board?",
+      "tick": "[ ] 7.1.1   [ ] 7.1.2   [ ] 7.1.3   [ ] 7.1.4   [ ] 7.1.5   [ ] 7.1.6"
+    },
+    {
+      "date": "2026-01-19",
+      "topics": ["7.2.1 Preparation of Final Assessment Sheets", "7.2.2 Discussion Among IO, GTO, and Psychologist", "7.2.3 Exchange of Observations and Ratings", "7.2.4 Borderline Candidates Discussion", "7.2.5 Deciding Additional Questions"],
+      "practice": ["Write short note on ‘How consensus is achieved among assessors.’", "Understand how borderline candidates are reviewed."],
+      "olq_focus": ["Analytical Thinking", "Consistency"],
+      "reflection": "How can balanced performance in all tasks secure recommendation?",
+      "tick": "[ ] 7.2.1   [ ] 7.2.2   [ ] 7.2.3   [ ] 7.2.4   [ ] 7.2.5"
+    },
+    {
+      "date": "2026-01-20",
+      "topics": ["7.3.1 Candidate’s Entry Protocol – 7.3.1.1 Dress Code", "7.3.1.2 Greeting the Board", "7.3.1.3 Maintaining Calm and Confidence", "7.3.2 Typical Conference Questions", "7.3.2.1 How Was Your Stay and Food?", "7.3.2.2 Which Task Did You Enjoy Most?", "7.3.2.3 Any Suggestions?", "7.3.2.4 How Do You Think You Performed?"],
+      "practice": ["Prepare answers to common conference questions.", "Practice calm entry and confident body language in front of mirror."],
+      "olq_focus": ["Confidence", "Politeness"],
+      "reflection": "How can you summarize your SSB experience in a few positive sentences?",
+      "tick": "[ ] 7.3.1.1   [ ] 7.3.1.2   [ ] 7.3.1.3   [ ] 7.3.2.1   [ ] 7.3.2.2   [ ] 7.3.2.3   [ ] 7.3.2.4"
+    },
+    {
+      "date": "2026-01-21",
+      "topics": ["7.4.1 Three Assessors’ Evaluation Model", "7.4.2 Individual Marks System (IO, GTO, Psychologist)", "7.4.3 Borderline Candidate Reassessment", "7.4.4 Combined Assessment Sheet and Final Averaging", "7.4.5 Importance of Consistency", "7.4.6 Reasons Some Are ‘Close But Not Recommended’"],
+      "practice": ["Draw marks flow diagram for 3 assessors → conference result.", "Write 3 reasons why candidates miss recommendation despite good performance."],
+      "olq_focus": ["Self-Evaluation", "Persistence"],
+      "reflection": "Why does consistent OLQ display matter more than one strong task?",
+      "tick": "[ ] 7.4.1   [ ] 7.4.2   [ ] 7.4.3   [ ] 7.4.4   [ ] 7.4.5   [ ] 7.4.6"
+    },
+    {
+      "date": "2026-01-22",
+      "topics": ["7.5.1 Assembly and Result Announcement", "7.5.2 Recommended vs Not Recommended", "7.5.3 Counseling for Non-Recommended", "7.5.4 Medical Examination for Recommended", "7.5.5 Documentation and Reporting"],
+      "practice": ["Prepare list of steps post-recommendation (medical, merit, joining).", "Write your own self-talk for both recommendation outcomes."],
+      "olq_focus": ["Resilience", "Optimism"],
+      "reflection": "How will you respond emotionally to any result outcome?",
+      "tick": "[ ] 7.5.1   [ ] 7.5.2   [ ] 7.5.3   [ ] 7.5.4   [ ] 7.5.5"
+    },
+    {
+      "date": "2026-01-23",
+      "topics": ["7.6.1 Medical Examination Overview", "7.6.2 Common Medical Tests", "7.6.3 Common Reasons for Temporary Rejection", "7.6.4 Appeal and Review Process", "7.7.1 Medical to Merit List Journey", "7.7.2 How Final Merit List Is Prepared", "7.7.3 Role of Written + SSB Marks", "7.7.4 Communication of Final Results", "7.7.5 Joining Instructions and Training Centre Allotment"],
+      "practice": ["Research common medical standards for your entry type (NDA/CDS/AFCAT).", "List required documents for joining academy."],
+      "olq_focus": ["Preparation", "Resilience"],
+      "reflection": "Why does mental strength matter even after recommendation?",
+      "tick": "[ ] 7.6.1   [ ] 7.6.2   [ ] 7.6.3   [ ] 7.6.4   [ ] 7.7.1   [ ] 7.7.2   [ ] 7.7.3   [ ] 7.7.4   [ ] 7.7.5"
+    },
+    {
+      "date": "2026-01-24",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 7.1.1 → 7.7.5 in DOC tracker.",
+        "Write reflection on your SSB journey so far.",
+        "Rate OLQs: Confidence | Composure | Resilience (1–10 scale).",
+        "Set micro-goal for next week: Begin OLQ in-depth study (Unit 8)."
+      ],
+      "note": "Reflection & emotional composure day – SSB Day 5 understanding complete."
+    }
+  ]
+}
+,
+{
+  "week": 14,
+  "duration": "2026-01-25 to 2026-01-31",
+  "theme": "Understanding OLQs – Group I (Planning & Organising) and Group II (Social Adjustment)",
+  "unit": "Unit 8 – Officer Like Qualities (OLQs) – 8.1 to 8.3",
+  "days": [
+    {
+      "date": "2026-01-25",
+      "topics": ["8.1.1 What Are OLQs?", "8.1.2 Why OLQs Are Central to SSB Assessment", "8.1.3 Distribution of OLQs Across Tests", "8.1.4 How Assessors Correlate OLQs Across Tests", "8.1.5 Self-Development Approach to OLQs"],
+      "practice": ["Create table mapping 15 OLQs to tests (Psych, GTO, Interview).", "Identify 3 OLQs that are your strengths."],
+      "olq_focus": ["Self-Awareness", "Consistency"],
+      "reflection": "How do all tests together reflect the same OLQs?",
+      "tick": "[ ] 8.1.1   [ ] 8.1.2   [ ] 8.1.3   [ ] 8.1.4   [ ] 8.1.5"
+    },
+    {
+      "date": "2026-01-26",
+      "topics": ["8.2.1 Effective Intelligence (EI)", "Meaning, Significance, and Testing Methods", "Real-Life Examples of EI", "How to Develop EI"],
+      "practice": ["Solve one GPE & 5 SRTs focusing on quick logical action.", "Note real-life examples of smart problem-solving."],
+      "olq_focus": ["Effective Intelligence", "Decision-Making"],
+      "reflection": "What’s the difference between academic and practical intelligence?",
+      "tick": "[ ] 8.2.1"
+    },
+    {
+      "date": "2026-01-27",
+      "topics": ["8.2.2 Reasoning Ability (RA)", "Definition, Application in Tactical Situations", "Psychological Indicators of RA", "How to Improve RA"],
+      "practice": ["Practice 10 reasoning problems (verbal + GPE-based).", "Reflect how logic affects planning."],
+      "olq_focus": ["Analytical Ability", "Judgment"],
+      "reflection": "How can logical thinking help you in real SSB situations?",
+      "tick": "[ ] 8.2.2"
+    },
+    {
+      "date": "2026-01-28",
+      "topics": ["8.2.3 Organising Ability (OA)", "Observed in GPE, Command Task, and PI", "Examples of OA in Real Life", "How to Develop OA"],
+      "practice": ["Organize a mock group activity or study plan.", "Write notes on resource management in GTO tasks."],
+      "olq_focus": ["Organisation", "Systematic Thinking"],
+      "reflection": "How can you show organizing ability in GTO tasks?",
+      "tick": "[ ] 8.2.3"
+    },
+    {
+      "date": "2026-01-29",
+      "topics": ["8.2.4 Power of Expression (POE)", "Definition & Impact on Leadership", "Verbal & Non-Verbal Expression", "Improvement Techniques"],
+      "practice": ["Speak on any topic for 3 minutes.", "Record and evaluate your tone, confidence, and clarity."],
+      "olq_focus": ["Expression", "Confidence"],
+      "reflection": "How does clarity of communication build influence?",
+      "tick": "[ ] 8.2.4"
+    },
+    {
+      "date": "2026-01-30",
+      "topics": ["8.3.1 Social Adaptability (SA)", "Meaning & Importance", "Observed in Group Tasks & Interview", "How to Develop SA"],
+      "practice": ["Engage in small group discussion with new people.", "Write 2 examples where you adjusted to new situations."],
+      "olq_focus": ["Adaptability", "Empathy"],
+      "reflection": "How do you react to new environments or people?",
+      "tick": "[ ] 8.3.1"
+    },
+    {
+      "date": "2026-01-31",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 8.1.1 → 8.3.1 in DOC tracker.",
+        "Summarize 5 OLQs you studied and 1 real-life habit for each.",
+        "Rate OLQs: Intelligence | Expression | Adaptability (1–10 scale).",
+        "Set micro-goal for next week: Focus on Group III (Social Effectiveness)."
+      ],
+      "note": "Reflection and OLQ tracking day."
+    }
+  ]
+}
+,
+{
+  "week": 15,
+  "duration": "2026-02-01 to 2026-02-07",
+  "theme": "Developing Social Effectiveness and Dynamic OLQs – Leadership, Confidence & Stamina",
+  "unit": "Unit 8 – OLQs (8.4 to 8.5)",
+  "days": [
+    {
+      "date": "2026-02-01",
+      "topics": ["8.4.1 Initiative (IN)", "Definition & Natural vs Artificial Initiative", "Situations Where Initiative Is Noticed", "How to Develop Initiative"],
+      "practice": ["Take leadership in a small group activity or decision today.", "Record 2 real-life examples of initiative."],
+      "olq_focus": ["Initiative", "Leadership"],
+      "reflection": "What stops you from taking initiative in a group?",
+      "tick": "[ ] 8.4.1"
+    },
+    {
+      "date": "2026-02-02",
+      "topics": ["8.4.2 Self-Confidence (SC)", "Difference Between Confidence & Arrogance", "Display in Interview, GTO, Lecturette", "How to Improve Confidence"],
+      "practice": ["Speak on a random topic for 3 minutes before mirror.", "List your top 3 strengths and how you apply them."],
+      "olq_focus": ["Confidence", "Emotional Balance"],
+      "reflection": "How does preparation build genuine confidence?",
+      "tick": "[ ] 8.4.2"
+    },
+    {
+      "date": "2026-02-03",
+      "topics": ["8.4.3 Speed of Decision (SOD)", "Meaning & Link to Military Environment", "Observation in SRT & Command Task", "Improving Decision-Making Under Pressure"],
+      "practice": ["Solve 20 timed SRTs (20 mins).", "Reflect how quickly and logically you respond."],
+      "olq_focus": ["Decision-Making", "Presence of Mind"],
+      "reflection": "Do your quick decisions also stay practical?",
+      "tick": "[ ] 8.4.3"
+    },
+    {
+      "date": "2026-02-04",
+      "topics": ["8.4.4 Ability to Influence the Group (AIG)", "Definition & Leadership Implications", "Positive vs Negative Influence", "Development Techniques"],
+      "practice": ["Participate in GD and focus on influencing with logic, not dominance.", "Record your GD performance and note improvement."],
+      "olq_focus": ["Influence", "Empathy"],
+      "reflection": "How can you make others follow your ideas willingly?",
+      "tick": "[ ] 8.4.4"
+    },
+    {
+      "date": "2026-02-05",
+      "topics": ["8.4.5 Liveliness (LV)", "Meaning – Cheerful & Optimistic Demeanor", "Impact on Group Morale", "How to Build a Positive Aura"],
+      "practice": ["Smile and maintain enthusiasm throughout group interactions.", "Journal moments when you stayed calm under stress."],
+      "olq_focus": ["Positivity", "Energy"],
+      "reflection": "How does your presence affect others in a group?",
+      "tick": "[ ] 8.4.5"
+    },
+    {
+      "date": "2026-02-06",
+      "topics": ["8.5.1 Determination (DT)", "Meaning & Observation in IO/SRT", "Examples from Defence & Life", "How to Build Determination"],
+      "practice": ["Set 1 weekly fitness target and complete it no matter what.", "Write 3 lines on a situation where you stayed persistent."],
+      "olq_focus": ["Perseverance", "Willpower"],
+      "reflection": "How do you keep yourself motivated during setbacks?",
+      "tick": "[ ] 8.5.1"
+    },
+    {
+      "date": "2026-02-07",
+      "topics": ["8.5.2 Courage (CR)", "Physical & Moral Courage", "8.5.3 Stamina (ST)", "Physical & Mental Endurance", "How to Develop Through Discipline & Training"],
+      "practice": ["Do physical session: 2 km run + 30 push-ups + breathing exercise.", "Write journal entry on facing a fear or difficult moment."],
+      "olq_focus": ["Courage", "Stamina"],
+      "reflection": "What fears can you overcome through daily discipline?",
+      "tick": "[ ] 8.5.2   [ ] 8.5.3"
+    }
+  ]
+}
+,
+{
+  "week": 16,
+  "duration": "2026-02-08 to 2026-02-14",
+  "theme": "Creating Preparation Strategy, OLQ Growth Routine, and Mindset",
+  "unit": "Unit 9 – Preparation Strategy & Self-Development Plan (9.1 to 9.6)",
+  "days": [
+    {
+      "date": "2026-02-08",
+      "topics": ["9.1.1 Understanding the Nature of SSB", "9.1.2 Why Long-Term Preparation Is Better Than Crash Courses", "9.1.3 Areas to Prepare Simultaneously – Psychology, GTO, Interview, Fitness, Awareness", "9.1.4 Importance of Consistency Over Intensity"],
+      "practice": ["Write your 3-month plan (Feb–Apr) focusing on daily balance of all areas.", "List your strongest and weakest areas."],
+      "olq_focus": ["Consistency", "Planning"],
+      "reflection": "How can you maintain balance between mind, body, and personality?",
+      "tick": "[ ] 9.1.1   [ ] 9.1.2   [ ] 9.1.3   [ ] 9.1.4"
+    },
+    {
+      "date": "2026-02-09",
+      "topics": ["9.2.1 Adopting an Officer’s Attitude", "9.2.2 Staying Positive During Preparation", "9.2.3 Overcoming Fear of Rejection", "9.2.4 Maintaining Confidence Without Overconfidence", "9.2.5 Learning from Past SSB Attempts"],
+      "practice": ["Write daily affirmation list (5 officer-like thoughts).", "Reflect on any failure and what it taught you."],
+      "olq_focus": ["Resilience", "Self-Motivation"],
+      "reflection": "What mindset change do you feel since you started SSB prep?",
+      "tick": "[ ] 9.2.1   [ ] 9.2.2   [ ] 9.2.3   [ ] 9.2.4   [ ] 9.2.5"
+    },
+    {
+      "date": "2026-02-10",
+      "topics": ["9.3.1 Creating a 3-Month Preparation Plan", "9.3.2 Weekly Breakdown for Psychology, GTO & Interview", "9.3.3 Balancing Studies, Fitness & Personality Growth", "9.3.4 Importance of Reflection Time", "9.3.5 Time Blocking & Productivity Techniques"],
+      "practice": ["Create a daily time-block chart (morning–psych, afternoon–fitness, evening–awareness).", "Mark 30-min reflection time daily."],
+      "olq_focus": ["Discipline", "Organisation"],
+      "reflection": "Is your time-table realistic and flexible enough to sustain?",
+      "tick": "[ ] 9.3.1   [ ] 9.3.2   [ ] 9.3.3   [ ] 9.3.4   [ ] 9.3.5"
+    },
+    {
+      "date": "2026-02-11",
+      "topics": ["9.4.1 Daily TAT Practice", "9.4.2 Daily WAT Set Practice", "9.4.3 SRT Practice (10 Situations Daily)", "9.4.4 Monthly SDT Refinement", "9.4.5 Maintaining Psychology Response Journal"],
+      "practice": ["Attempt 1 mini psychology session (4 TAT + 20 WAT + 10 SRT).", "Update your psychology journal after test."],
+      "olq_focus": ["Reflection", "Self-Discipline"],
+      "reflection": "How much improvement do you notice in TAT/WAT confidence?",
+      "tick": "[ ] 9.4.1   [ ] 9.4.2   [ ] 9.4.3   [ ] 9.4.4   [ ] 9.4.5"
+    },
+    {
+      "date": "2026-02-12",
+      "topics": ["9.5.1 Physical Training for IO and GOR", "9.5.2 GD Practice with Peers", "9.5.3 GPE Practice", "9.5.4 Lecturette Practice", "9.5.5 Observation of Real-Life Group Dynamics"],
+      "practice": ["Morning: 2 km run + 30 push-ups. Evening: GD or Lecturette with peers.", "Note one team behaviour learning from group work."],
+      "olq_focus": ["Stamina", "Cooperation"],
+      "reflection": "How do you apply team spirit in non-SSB life situations?",
+      "tick": "[ ] 9.5.1   [ ] 9.5.2   [ ] 9.5.3   [ ] 9.5.4   [ ] 9.5.5"
+    },
+    {
+      "date": "2026-02-13",
+      "topics": ["9.6.1 Self-Introduction Practice", "9.6.2 Revising PIQ Answers", "9.6.3 Reading Daily News", "9.6.4 Mock Interview Practice", "9.6.5 Reviewing Body Language"],
+      "practice": ["Conduct short 15-min mock interview.", "Record posture, eye contact, and smile consistency."],
+      "olq_focus": ["Confidence", "Composure"],
+      "reflection": "What part of your personality feels most officer-like now?",
+      "tick": "[ ] 9.6.1   [ ] 9.6.2   [ ] 9.6.3   [ ] 9.6.4   [ ] 9.6.5"
+    },
+    {
+      "date": "2026-02-14",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 9.1.1 → 9.6.5 in DOC tracker.",
+        "Write reflection on how your daily routine aligns with officer mindset.",
+        "Rate OLQs: Consistency | Resilience | Self-Discipline (1–10 scale).",
+        "Set micro-goal for next week: Defence awareness & national security topics."
+      ],
+      "note": "Weekly reflection – alignment of mind, body & schedule."
+    }
+  ]
+}
+,
+{
+  "week": 17,
+  "duration": "2026-02-15 to 2026-02-21",
+  "theme": "Indian Armed Forces, Exercises, Defence Schemes & Strategic Awareness",
+  "unit": "Unit 10 – Defence Awareness & National Security (10.1 to 10.9)",
+  "days": [
+    {
+      "date": "2026-02-15",
+      "topics": ["10.1.1 Importance of Defence Knowledge", "10.1.2 Sources of Reliable Information", "10.1.3 Integration of Defence Awareness with Current Affairs", "10.1.4 Expected Knowledge Level for SSB", "10.1.5 Linking Defence Awareness with OLQs"],
+      "practice": ["Read 'The Hindu' or 'PIB Defence' section for 30 min.", "Write one paragraph linking defence awareness with leadership OLQs."],
+      "olq_focus": ["Awareness", "Power of Expression"],
+      "reflection": "Why must an officer stay updated with national security developments?",
+      "tick": "[ ] 10.1.1   [ ] 10.1.2   [ ] 10.1.3   [ ] 10.1.4   [ ] 10.1.5"
+    },
+    {
+      "date": "2026-02-16",
+      "topics": ["10.2.1 Ministry of Defence Organization", "10.2.1.1 Departments under MoD (DoD, DMA, DDP, DESW, DRDO)", "10.2.2 Chiefs of Staff Committee & CDS Role", "10.2.3 Hierarchy of Command in Army, Navy, Air Force", "10.2.4 Integrated Defence Staff & Theatre Commands"],
+      "practice": ["Draw flowchart of MoD structure and commands.", "Write notes on CDS functions."],
+      "olq_focus": ["Knowledge", "Organisation"],
+      "reflection": "How does joint command improve coordination between services?",
+      "tick": "[ ] 10.2.1   [ ] 10.2.1.1   [ ] 10.2.2   [ ] 10.2.3   [ ] 10.2.4"
+    },
+    {
+      "date": "2026-02-17",
+      "topics": ["10.3.1 Indian Army Role & Motto", "10.3.2 Structure – Commands & Regiments", "10.3.3 Key Operations and Wars", "10.3.4 Modernization Programs", "10.3.5 Ongoing Projects (F-INSAS, Arjun MBT, Akash, etc.)"],
+      "practice": ["Make chart: Commands → HQ → Area of Responsibility.", "Read about one modernization project and summarize it."],
+      "olq_focus": ["Awareness", "Analytical Thinking"],
+      "reflection": "How does modernization improve operational effectiveness?",
+      "tick": "[ ] 10.3.1   [ ] 10.3.2   [ ] 10.3.3   [ ] 10.3.4   [ ] 10.3.5"
+    },
+    {
+      "date": "2026-02-18",
+      "topics": ["10.4.1 Indian Navy Role & Motto", "10.4.2 Structure – Commands & Fleets", "10.4.3 Major Naval Exercises", "10.4.4 Major Ships & Submarines", "10.4.5 Future Indigenization Efforts"],
+      "practice": ["Write details of 3 major naval exercises (Malabar, Milan, JIMEX).", "Draw simple Navy command map."],
+      "olq_focus": ["Knowledge", "Strategic Thinking"],
+      "reflection": "Why is the Navy vital for India’s Indo-Pacific strategy?",
+      "tick": "[ ] 10.4.1   [ ] 10.4.2   [ ] 10.4.3   [ ] 10.4.4   [ ] 10.4.5"
+    },
+    {
+      "date": "2026-02-19",
+      "topics": ["10.5.1 Indian Air Force Role & Motto", "10.5.2 Commands & Structure", "10.5.3 Fighter, Transport & Helicopter Fleets", "10.5.4 Indigenous Efforts (Tejas, AMCA, Ghatak UAV)", "10.5.5 Major Exercises (Garuda, Cope India, Indradhanush)"],
+      "practice": ["List all fighter aircraft and categorize by origin.", "Note down 2 recent IAF exercises and partner nations."],
+      "olq_focus": ["Technical Awareness", "Observation"],
+      "reflection": "How is IAF preparing for future warfare technologies?",
+      "tick": "[ ] 10.5.1   [ ] 10.5.2   [ ] 10.5.3   [ ] 10.5.4   [ ] 10.5.5"
+    },
+    {
+      "date": "2026-02-20",
+      "topics": ["10.6.1 DRDO Structure & Key Projects", "10.6.2 HAL Aircraft Production", "10.6.3 BEL Defence Electronics", "10.6.4 OFB & DPSUs", "10.6.5 Private Sector Role in Defence Manufacturing"],
+      "practice": ["Read DRDO website’s recent achievement section.", "Note 2 made-in-India defence products."],
+      "olq_focus": ["National Pride", "Innovation Awareness"],
+      "reflection": "How is India becoming self-reliant in defence manufacturing?",
+      "tick": "[ ] 10.6.1   [ ] 10.6.2   [ ] 10.6.3   [ ] 10.6.4   [ ] 10.6.5"
+    },
+    {
+      "date": "2026-02-21",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 10.1.1 → 10.6.5 in DOC tracker.",
+        "Prepare 1-page summary for Army, Navy, and Air Force each.",
+        "Rate OLQs: Awareness | Strategic Thinking | Pride (1–10 scale).",
+        "Set micro-goal for next week: Learn joint exercises & national security concepts."
+      ],
+      "note": "Reflection & Defence Awareness Revision Day."
+    }
+  ]
+}
+,
+{
+  "week": 18,
+  "duration": "2026-02-22 to 2026-02-28",
+  "theme": "Joint Exercises, Defence Schemes, Strategic Developments & Security Concepts",
+  "unit": "Unit 10 – Defence Awareness & National Security (10.7 to 10.12)",
+  "days": [
+    {
+      "date": "2026-02-22",
+      "topics": ["10.7.1 Army Exercises (Yudh Abhyas, Dharma Guardian, Shakti, Mitra Shakti)", "10.7.2 Navy Exercises (Malabar, Milan, JIMEX)", "10.7.3 Air Force Exercises (Garuda, Cope India, Indradhanush)", "10.7.4 Tri-Service & Humanitarian Missions"],
+      "practice": ["Prepare table: Exercise | Partner Country | Force | Purpose.", "Revise at least 5 current exercises from 2025–25."],
+      "olq_focus": ["Awareness", "Clarity of Recall"],
+      "reflection": "Which recent defence exercise shows India’s global leadership role?",
+      "tick": "[ ] 10.7.1   [ ] 10.7.2   [ ] 10.7.3   [ ] 10.7.4"
+    },
+    {
+      "date": "2026-02-23",
+      "topics": ["10.8.1 Atmanirbhar Bharat in Defence", "10.8.2 Agnipath Scheme – Objectives & Process", "10.8.3 Make in India & Defence Corridors", "10.8.4 Defence Acquisition Procedure (DAP 2020)", "10.8.5 iDEX – Innovations for Defence Excellence"],
+      "practice": ["Read one PIB article on defence indigenization.", "Summarize benefits of Agnipath in 5 bullet points."],
+      "olq_focus": ["Patriotism", "Strategic Thinking"],
+      "reflection": "How is India moving toward self-reliance in defence production?",
+      "tick": "[ ] 10.8.1   [ ] 10.8.2   [ ] 10.8.3   [ ] 10.8.4   [ ] 10.8.5"
+    },
+    {
+      "date": "2026-02-24",
+      "topics": ["10.9.1 Current Security Challenges (LAC, LOC, Maritime)", "10.9.2 Defence Cooperation with Major Nations", "10.9.3 Strategic Bases (Andaman, Ladakh, J&K)", "10.9.4 Space & Cyber Defence Units", "10.9.5 UN Peacekeeping Operations"],
+      "practice": ["Write short note on India’s cyber defence initiatives.", "Draw India’s border map marking major strategic areas."],
+      "olq_focus": ["Analytical Awareness", "Security Understanding"],
+      "reflection": "What are India’s top 3 strategic priorities today?",
+      "tick": "[ ] 10.9.1   [ ] 10.9.2   [ ] 10.9.3   [ ] 10.9.4   [ ] 10.9.5"
+    },
+    {
+      "date": "2026-02-25",
+      "topics": ["10.10.1 Tracking Daily Defence News", "10.10.2 Defence News Format (for Notes & Practice)", "10.10.3 Linking Defence News with OLQs", "10.10.4 Lecturette & Interview Topics – Modernization, CDS Role, Indo-Pacific Strategy"],
+      "practice": ["Collect 3 current defence news items and write them in JSON news format.", "Prepare 1 Lecturette topic from defence modernization."],
+      "olq_focus": ["Current Awareness", "Communication"],
+      "reflection": "How can you connect news with OLQs like awareness & initiative?",
+      "tick": "[ ] 10.10.1   [ ] 10.10.2   [ ] 10.10.3   [ ] 10.10.4"
+    },
+    {
+      "date": "2026-02-26",
+      "topics": ["10.11.1 Internal & External Security Dimensions", "10.11.2 Role of Intelligence Agencies (RAW, IB, DIA)", "10.11.3 Cyber, Space & Information Warfare", "10.11.4 Counter-Terrorism Mechanisms", "10.11.5 India’s Strategic Partnerships (QUAD, SCO, ASEAN)"],
+      "practice": ["Write 1 paragraph on how QUAD supports Indo-Pacific stability.", "Make notes on India’s internal vs external threats."],
+      "olq_focus": ["Strategic Awareness", "Critical Thinking"],
+      "reflection": "Which partnership is most important for India’s defence diplomacy?",
+      "tick": "[ ] 10.11.1   [ ] 10.11.2   [ ] 10.11.3   [ ] 10.11.4   [ ] 10.11.5"
+    },
+    {
+      "date": "2026-02-27",
+      "topics": ["10.12.1 Weekly Defence News Summary Practice", "10.12.2 Integrating Current Affairs into Lecturette", "10.12.3 Linking Awareness with Motivation Answers", "10.12.4 Monthly Review of Exercises & Inductions", "10.12.5 Defence Awareness Quizzes & Mock Sessions"],
+      "practice": ["Conduct one mini quiz for yourself using 10 current defence questions.", "Prepare short Lecturette on ‘Atmanirbhar Bharat in Defence’."],
+      "olq_focus": ["Application", "Confidence"],
+      "reflection": "Can you now speak 3 minutes on any defence topic confidently?",
+      "tick": "[ ] 10.12.1   [ ] 10.12.2   [ ] 10.12.3   [ ] 10.12.4   [ ] 10.12.5"
+    },
+    {
+      "date": "2026-02-28",
+      "day": "Sunday Reflection",
+      "tasks": [
+        "Tick all completed topics 10.7.1 → 10.12.5 in DOC tracker.",
+        "Write 1-page revision summary: India’s defence exercises & policies.",
+        "Rate OLQs: Awareness | Expression | Strategic Thinking (1–10 scale).",
+        "Set micro-goal for next week: Begin final communication and full mock SSB simulation."
+      ],
+      "note": "Final reflection of Defence Awareness week."
+    }
+  ]
+}
+,
+{
+  "week": 19,
+  "duration": "2026-03-01 to 2026-03-03",
+  "theme": "Final 5-Day Mock SSB Simulation, Feedback & Officer Readiness",
+  "unit": "Unit 12 – SSB Practice & Performance Evaluation (12.10 to 12.13)",
+  "days": [
+    {
+      "date": "2026-03-01",
+      "topics": ["12.10.1 5-Day Mock SSB Plan – Day 1: OIR + PPDT", "12.10.2 Assigning Roles (Psychologist, GTO, IO for peer practice)"],
+      "practice": [
+        "Morning (2 hrs): Attempt 1 full OIR test (Verbal + Non-Verbal).",
+        "Afternoon (1 hr): Write 1 PPDT story and conduct mock group discussion.",
+        "Evening (30 mins): Review and rate performance on clarity, confidence, leadership."
+      ],
+      "olq_focus": ["Effective Intelligence", "Team Spirit", "Confidence"],
+      "reflection": "How did you perform under simulated screening pressure?",
+      "tick": "[ ] 12.10.1   [ ] 12.10.2"
+    },
+    {
+      "date": "2026-03-02",
+      "topics": ["12.10.1 5-Day Mock SSB – Day 2: Psychological Tests (TAT, WAT, SRT, SDT)", "12.11.1 Weekly Progress Chart & OLQ Growth Review"],
+      "practice": [
+        "Morning: Write 12 TAT stories, 60 WAT responses, and 30 SRTs under time limit.",
+        "Afternoon: Revise your SDT and review consistency across all responses.",
+        "Evening: Record observations in your Psychology Journal."
+      ],
+      "olq_focus": ["Self-Awareness", "Clarity", "Mental Stamina"],
+      "reflection": "Were your TAT, WAT, and SRT responses aligned and natural?",
+      "tick": "[ ] 12.10.1 (Day 2)   [ ] 12.11.1"
+    },
+    {
+      "date": "2026-03-03",
+      "topics": [
+        "12.10.1 5-Day Mock SSB – Day 3: GTO Tasks (GD + GPE + PGT)",
+        "12.10.1 Day 4: Individual Obstacles + Command Task + Lecturette",
+        "12.10.1 Day 5: Personal Interview + Conference Simulation",
+        "12.11.5 Setting Final Targets & Officer Mindset"
+      ],
+      "practice": [
+        "Morning: Conduct mock GD and GPE with friends (2 topics).",
+        "Afternoon: Perform 30-min physical IO session & deliver 1 lecturette.",
+        "Evening: Full mock interview (45 min) & conference simulation. Reflect in journal."
+      ],
+      "olq_focus": ["Leadership", "Composure", "Holistic Balance"],
+      "reflection": "Which task truly showcased your natural officer-like personality?",
+      "tick": "[ ] 12.10.1 (Days 3–5)   [ ] 12.11.5"
+    }
+  ],
+  "final_reflection": {
+    "tasks": [
+      "Tick all completed mock SSB stages 12.10.1 → 12.11.5 in DOC tracker.",
+      "Write a 1-page reflection: ‘My Officer Journey – From Day 1 to Now’.",
+      "Rate all 15 OLQs (1–10 scale) and identify top 3 strongest & weakest.",
+      "Plan your actual SSB attempt schedule, travel & reporting checklist.",
+      "Commit to daily fitness, awareness, and journaling habits post March 3."
+    ],
+    "note": "Congratulations — your full SSB Preparation Journey (Unit 1–12) is now complete."
+  }
+}
+]

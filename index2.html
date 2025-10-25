@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daily Tasks — Print to PDF</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;}
+    body{margin:20px;color:#111;background:#f7f7f7}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    h1{font-size:20px;margin:0}
+    .controls{display:flex;gap:8px;align-items:center}
+    label{font-size:13px}
+    .container{display:flex;flex-direction:column;gap:14px}
+    .plan-card{background:#fff;border-radius:8px;padding:14px;box-shadow:0 1px 4px rgba(0,0,0,0.06);page-break-inside:avoid}
+    .plan-header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding-bottom:8px;margin-bottom:8px}
+    .plan-meta{font-size:13px;color:#444}
+    .section-title{font-weight:600;margin:6px 0}
+    .tasks-list{margin:0;padding:0;list-style:decimal;margin-left:18px}
+    .field-row{display:flex;gap:10px;align-items:flex-start;margin-top:10px}
+    .field-row textarea{width:100%;min-height:72px;padding:8px;border:1px solid #ddd;border-radius:6px}
+    .status-select{padding:6px;border-radius:6px;border:1px solid #ccc}
+    .small{font-size:13px;color:#666}
+    button{padding:8px 12px;border-radius:6px;border:0;background:#0b5fff;color:white;cursor:pointer}
+    button.secondary{background:#666}
+    .note{font-size:12px;color:#666;margin-top:6px}
+    @media print{
+      body{background:white;margin:0}
+      header,.controls{display:none}
+      .plan-card{box-shadow:none;border:1px solid #ddd;margin:0;padding:12mm}
+      .field-row textarea{min-height:40mm}
+    }
+    @page{size:A4; margin:12mm}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Daily Tasks — Print / PDF Generator</h1>
+    <div class="controls">
+      <label>Date: <input id="dateInput" type="date"></label>
+      <button id="loadBtn">Show Day</button>
+      <button id="printBtn">Print / Save as PDF</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="note">This tool automatically loads <strong>ssbplan.json</strong>, <strong>ugcnetplan.json</strong>, and <strong>upscplan.json</strong> from the same project folder. Select the date to view and click <strong>Show Day</strong>. You can add remarks and mark completion before printing or saving as PDF.</div>
+    <div id="output" class="container"></div>
+  </main>
+
+  <script>
+    const dateInput = document.getElementById('dateInput');
+    const loadBtn = document.getElementById('loadBtn');
+    const printBtn = document.getElementById('printBtn');
+    const output = document.getElementById('output');
+
+    const planFiles = ['ssbplan.json','ugcnetplan.json','upscplan.json'];
+
+    function esc(s){return String(s===undefined||s===null?'-':s)}
+
+    function findDayEntry(json, targetDate){
+      if(!json) return null;
+      const days = json.days || json.Days || json.schedule || json.weekdays;
+      if(Array.isArray(days)){
+        for(const d of days){
+          if(d.date && d.date.startsWith(targetDate)) return d;
+          if(d.date===targetDate) return d;
+          if(d.date){
+            const simplified = d.date.replace(/\s/g,'').slice(0,10);
+            if(simplified===targetDate) return d;
+          }
+        }
+      }
+      if(json.date && (json.date===targetDate || String(json.date).startsWith(targetDate))) return json;
+      return null;
+    }
+
+    function renderPlan(filename, json, dayObj){
+      const card = document.createElement('section');
+      card.className = 'plan-card';
+
+      const header = document.createElement('div'); header.className='plan-header';
+      const title = document.createElement('div'); title.innerHTML = `<strong>${esc(filename)}</strong>`;
+      const meta = document.createElement('div'); meta.className='plan-meta';
+      meta.innerHTML = `Week: ${esc(json.week||json.weekNumber||'—')} • Duration: ${esc(json.duration||'—')}`;
+      header.appendChild(title); header.appendChild(meta);
+      card.appendChild(header);
+
+      if(!dayObj){
+        const m = document.createElement('div'); m.className='small'; m.textContent = 'No entry found for the selected date in this plan.'; card.appendChild(m);
+        return card;
+      }
+
+      const dayTitle = document.createElement('div'); dayTitle.className='small';
+      dayTitle.textContent = `Date: ${esc(dayObj.date||dayObj.day||dateInput.value)}`;
+      card.appendChild(dayTitle);
+
+      if(dayObj.topics){
+        const sec = document.createElement('div'); sec.innerHTML = '<div class="section-title">Topics</div>';
+        if(Array.isArray(dayObj.topics)){
+          const ul = document.createElement('ul'); ul.className='tasks-list';
+          dayObj.topics.forEach(t=>{const li=document.createElement('li'); li.textContent=esc(t); ul.appendChild(li);});
+          sec.appendChild(ul);
+        } else if (typeof dayObj.topics === 'object'){
+          for(const k of Object.keys(dayObj.topics)){
+            const subh = document.createElement('div'); subh.className='small'; subh.style.marginTop='6px'; subh.innerHTML=`<strong>${esc(k)}</strong>`;
+            sec.appendChild(subh);
+            const arr = dayObj.topics[k];
+            if(Array.isArray(arr)){
+              const ul = document.createElement('ul'); ul.className='tasks-list';
+              arr.forEach(t=>{const li=document.createElement('li'); li.textContent=esc(t); ul.appendChild(li);});
+              sec.appendChild(ul);
+            }
+          }
+        }
+        card.appendChild(sec);
+      }
+
+      if(dayObj.practice || dayObj.tasks){
+        const sec = document.createElement('div'); sec.innerHTML = '<div class="section-title">Practice / Tasks</div>';
+        const tasksArr = dayObj.practice || dayObj.tasks || [];
+        if(Array.isArray(tasksArr)){
+          const ul=document.createElement('ul'); ul.className='tasks-list';
+          tasksArr.forEach(t=>{
+            const text = typeof t==='object' ? (t.task || t.description) : t;
+            const li=document.createElement('li'); li.textContent=esc(text); ul.appendChild(li);
+          });
+          sec.appendChild(ul);
+        }
+        card.appendChild(sec);
+      }
+
+      if(dayObj.olq_focus){
+        const sec = document.createElement('div'); sec.innerHTML = '<div class="section-title">OLQ Focus</div>';
+        const ul=document.createElement('ul'); ul.className='tasks-list';
+        (Array.isArray(dayObj.olq_focus)?dayObj.olq_focus:[dayObj.olq_focus]).forEach(x=>{const li=document.createElement('li'); li.textContent=esc(x); ul.appendChild(li);});
+        sec.appendChild(ul);
+        card.appendChild(sec);
+      }
+
+      if(dayObj.reflection || dayObj.note || dayObj.day_type){
+        const sec = document.createElement('div'); sec.innerHTML = '<div class="section-title">Notes / Reflection</div>';
+        const p = document.createElement('div'); p.className='small'; p.textContent = esc(dayObj.reflection || dayObj.note || dayObj.day_type);
+        sec.appendChild(p);
+        card.appendChild(sec);
+      }
+
+      const fieldRow = document.createElement('div'); fieldRow.className='field-row';
+      const remarks = document.createElement('textarea'); remarks.placeholder = 'Your remarks / observations...';
+      const aside = document.createElement('div'); aside.style.width='220px';
+      const statusLabel = document.createElement('div'); statusLabel.className='small'; statusLabel.textContent='Status:';
+      const status = document.createElement('select'); status.className='status-select';
+      ['Not started','In progress','Completed'].forEach(s=>{const o=document.createElement('option'); o.value=s; o.textContent=s; status.appendChild(o);});
+      const tickLabel = document.createElement('div'); tickLabel.className='small'; tickLabel.style.marginTop='8px';
+      const tick = document.createElement('input'); tick.type='checkbox'; tick.id = `tick-${Math.random().toString(36).slice(2,7)}`;
+      const tickText = document.createElement('label'); tickText.htmlFor = tick.id; tickText.textContent = ' Mark complete'; tickText.style.marginLeft='6px';
+      tickLabel.appendChild(tick); tickLabel.appendChild(tickText);
+      aside.appendChild(statusLabel); aside.appendChild(status); aside.appendChild(tickLabel);
+      fieldRow.appendChild(remarks); fieldRow.appendChild(aside);
+      card.appendChild(fieldRow);
+
+      const sig = document.createElement('div'); sig.style.marginTop='12px'; sig.innerHTML = '<div class="small">Prepared by: ____________________ &nbsp;&nbsp; Date: ______________</div>';
+      card.appendChild(sig);
+
+      return card;
+    }
+
+    async function loadPlans(){
+      const results = [];
+      for(const fname of planFiles){
+        try{
+          const res = await fetch(fname);
+          if(!res.ok) continue;
+          const json = await res.json();
+          results.push({name:fname,json});
+        }catch(err){
+          console.warn('Failed to fetch',fname,err);
+        }
+      }
+      return results;
+    }
+
+    loadBtn.addEventListener('click', async ()=>{
+      output.innerHTML='';
+      if(!dateInput.value){ alert('Please select a date.'); return; }
+      const entries = await loadPlans();
+      const target = dateInput.value;
+      for(const e of entries){
+        const dayObj = findDayEntry(e.json, target);
+        const card = renderPlan(e.name, e.json, dayObj);
+        output.appendChild(card);
+      }
+      if(entries.length===0){
+        const msg = document.createElement('div'); msg.className='small'; msg.textContent = 'Could not load any JSON plan files. Ensure ssbplan.json, ugcnetplan.json, and upscplan.json are in the same directory.'; output.appendChild(msg);
+      }
+    });
+
+    printBtn.addEventListener('click', ()=> window.print());
+  </script>
+</body>
+</html>

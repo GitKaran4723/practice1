@@ -1,0 +1,2872 @@
+[
+    {
+  "week": 1,
+  "duration": "2025-10-26 to 2025-11-01",
+  "theme": "Polity Basics – Constitution, Making, and Philosophy | Agriculture Ecology and Environment",
+  "days": [
+    {
+      "date": "2025-10-26",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Historical Background of Indian Constitution",
+          "Regulating Acts, Charter Acts, and 1935 Government of India Act",
+          "Constituent Assembly – Composition, Committees, and Objective Resolution"
+        ],
+        "Agriculture (1 hr)": [
+          "Meaning and Scope of Ecology",
+          "Natural Resources and Their Conservation",
+          "Human–Environment Relationship in Agriculture"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-10-27",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Salient Features of the Indian Constitution",
+          "Sources of the Constitution",
+          "Schedules and Parts Overview"
+        ],
+        "Agriculture (1 hr)": [
+          "Agro-Ecology – Cropping Pattern as Environmental Indicator",
+          "Impact of Climate and Soil on Crop Distribution"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-10-28",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Preamble – Meaning, Key Words, and Significance",
+          "Preamble as Part of Constitution – Debates and Judgements (Berubari, Kesavananda)"
+        ],
+        "Agriculture (1 hr)": [
+          "Environmental Pollution and Its Effect on Crops, Animals, and Humans",
+          "Climate Change – Greenhouse Effect and Global Warming"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-10-29",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Union and Its Territory – Article 1 to 4",
+          "Reorganization of States and Recent Trends (Jammu & Kashmir, Ladakh)"
+        ],
+        "Agriculture (1 hr)": [
+          "International Conventions on Climate Change (UNFCCC, Kyoto, Paris)",
+          "Global and National Mitigation Efforts"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-10-30",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Citizenship – Constitutional Provisions and Amendments (Art 5–11)",
+          "Citizenship Act, 1955 and NRC, CAA, OCI Card Concepts"
+        ],
+        "Agriculture (1 hr)": [
+          "Remote Sensing (RS) and GIS in Agricultural Ecosystem Analysis"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-10-31",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Schedules and Amendments – Overview and Classification",
+          "Union and State Relationship – Constitutional Principles"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision of Ecology and Climate Topics",
+          "Short Notes on Sustainable Agriculture and Ecosystem Tools"
+        ]
+      },
+      "weight": 7
+    },
+    {
+      "date": "2025-11-01",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Weekly Revision – Preamble, Citizenship, Constitution Formation",
+          "MCQ/Descriptive Practice from Laxmikanth Chapters 1–4"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Ecology and Environment",
+          "Note-Making for Short Definitions and Diagrams"
+        ]
+      },
+      "weight": 6
+    }
+  ],
+  "week_summary": {
+    "total_weight": 53,
+    "focus_area": "Polity – Constitution Basics | Agriculture – Ecology and Environment",
+    "goal": "Understand the constitutional foundation and develop a clear conceptual grasp of India’s constitutional structure and the ecological base of agriculture."
+  }
+}
+,
+{
+  "week": 2,
+  "duration": "2025-11-02 to 2025-11-08",
+  "theme": "Polity – Fundamental Rights and Directive Principles | Agriculture – Agronomy and Cropping Systems",
+  "days": [
+    {
+      "date": "2025-11-02",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Fundamental Rights – Evolution and Significance",
+          "Article 12–13: Definition of State and Judicial Review"
+        ],
+        "Agriculture (1 hr)": [
+          "Cropping Patterns in Different Agro-Climatic Zones of India",
+          "Impact of High Yielding and Short-Duration Varieties on Cropping Shifts"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-03",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Right to Equality (Articles 14–18)",
+          "Landmark Judgments: Indra Sawhney, Nagaraj, and EWS Context"
+        ],
+        "Agriculture (1 hr)": [
+          "Concepts of Various Cropping and Farming Systems",
+          "Mixed, Inter, and Multiple Cropping Practices"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-04",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Right to Freedom (Articles 19–22)",
+          "Preventive Detention, Reasonable Restrictions, and Case Laws"
+        ],
+        "Agriculture (1 hr)": [
+          "Organic and Precision Farming – Concepts, Benefits, and Challenges"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-05",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Right against Exploitation (Art 23–24)",
+          "Right to Freedom of Religion (Art 25–28)",
+          "Cultural and Educational Rights (Art 29–30)"
+        ],
+        "Agriculture (1 hr)": [
+          "Package of Practices for Major Cereals – Rice, Wheat, and Maize"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-06",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Right to Constitutional Remedies (Art 32)",
+          "Public Interest Litigation, Writs, and Judicial Activism"
+        ],
+        "Agriculture (1 hr)": [
+          "Package of Practices – Pulses, Oilseeds, and Sugar Crops"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-07",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Directive Principles of State Policy (DPSP): Features, Classification, and Implementation",
+          "Comparison between DPSP and Fundamental Rights"
+        ],
+        "Agriculture (1 hr)": [
+          "Forage, Fibre, and Commercial Crops – Production Practices and Challenges"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-08",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Fundamental Duties – Origin, Importance, and Relevance in Modern Times",
+          "Summary Revision of Part III & IV (Rights, DPSP, Duties)"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Agronomy Basics and Cropping Systems",
+          "Note-Making: Cropping Patterns, Organic Farming, and Package of Practices"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 2 – Polity (Fundamental Rights, DPSP, Duties) | Agriculture Paper 1 – Agronomy",
+    "goal": "Master the philosophy and practical application of Fundamental Rights and State Principles while building a clear understanding of India’s cropping systems and sustainable agronomy practices."
+  }
+}
+,
+{
+  "week": 3,
+  "duration": "2025-11-09 to 2025-11-15",
+  "theme": "Polity – Union Executive and Parliament | Agriculture – Weed Science and Forestry",
+  "days": [
+    {
+      "date": "2025-11-09",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Union Executive – President: Election, Powers, and Impeachment",
+          "Vice President: Role and Comparison with President"
+        ],
+        "Agriculture (1 hr)": [
+          "Weeds – Characteristics, Classification, and Types",
+          "Importance and Effects of Weeds on Crop Yield"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-10",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Prime Minister and Council of Ministers – Powers, Functions, and Collective Responsibility",
+          "Cabinet Committees and Role in Governance"
+        ],
+        "Agriculture (1 hr)": [
+          "Weed Dissemination and Multiplication",
+          "Cultural, Mechanical, and Biological Control of Weeds"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-11",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Attorney General of India and Solicitor General – Constitutional Position",
+          "Comparison of Indian Executive with UK and US Models"
+        ],
+        "Agriculture (1 hr)": [
+          "Chemical Control of Weeds – Herbicides and Application Methods",
+          "Integrated Weed Management"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-12",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Parliament – Structure, Composition, and Powers",
+          "Lok Sabha and Rajya Sabha – Differences and Roles"
+        ],
+        "Agriculture (1 hr)": [
+          "Forestry – Scope and Importance of Forestry in India",
+          "Social and Agroforestry Concepts"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-13",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Parliamentary Procedures – Sessions, Adjournment, Prorogation, Dissolution",
+          "Parliamentary Privileges and Lapse of Bills"
+        ],
+        "Agriculture (1 hr)": [
+          "Various Types of Forestry – Natural, Commercial, and Mixed Forests",
+          "Forest Products and Their Economic Value"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-14",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Legislative Process – Ordinary, Financial, and Constitutional Amendment Bills",
+          "Joint Sessions and Role of the Speaker"
+        ],
+        "Agriculture (1 hr)": [
+          "Conservation of Forest Flora and Fauna",
+          "Agroforestry and Value Addition"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-15",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Parliamentary Control over Executive – Tools and Effectiveness",
+          "Revision: President, PM, Parliament (Ch. 11–22 Laxmikanth)"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Weed Science and Forestry",
+          "Note-making: Integrated Weed Management + Forestry Types"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 2 – Union Executive, Parliament | Agriculture Paper 1 – Weed Science, Forestry",
+    "goal": "Understand the functioning of India’s parliamentary democracy and the executive’s role while mastering weed management and forestry principles for agricultural sustainability."
+  }
+}
+,
+{
+  "week": 4,
+  "duration": "2025-11-16 to 2025-11-22",
+  "theme": "Polity – Judiciary and Judicial Review | Agriculture – Soil Science and Nutrient Management",
+  "days": [
+    {
+      "date": "2025-11-16",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Supreme Court – Composition, Jurisdiction, and Powers",
+          "Judicial Review and Judicial Activism in India"
+        ],
+        "Agriculture (1 hr)": [
+          "Soil – Physical, Chemical and Biological Properties",
+          "Soil Formation and Factors Influencing It"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-17",
+      "topics": {
+        "Polity (2 hrs)": [
+          "High Courts – Structure, Jurisdiction, and Relationship with Subordinate Judiciary",
+          "Appointment and Removal of Judges, All India Judicial Services Debate"
+        ],
+        "Agriculture (1 hr)": [
+          "Soils of India – Classification and Distribution",
+          "Mineral and Organic Constituents of Soils and Their Role in Soil Productivity"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-18",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Independence of Judiciary – Safeguards and Accountability",
+          "Judicial Overreach vs Judicial Restraint – Case Studies"
+        ],
+        "Agriculture (1 hr)": [
+          "Essential Plant Nutrients and Beneficial Elements in Soil",
+          "Macro and Micro Nutrients – Role and Deficiency Symptoms"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-19",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Public Interest Litigation (PIL) – Evolution and Importance",
+          "Judicial Reforms and National Judicial Appointments Commission (NJAC)"
+        ],
+        "Agriculture (1 hr)": [
+          "Principles of Soil Fertility and Soil Testing Methods",
+          "Fertilizer Recommendations and Efficient Nutrient Use"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-20",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Subordinate Courts and Tribunals – Structure and Function",
+          "Judicial Federalism and Separation of Powers"
+        ],
+        "Agriculture (1 hr)": [
+          "Integrated Nutrient Management (INM) and Biofertilizers",
+          "Role of Organic Manures and Composting in Soil Health"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-21",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Comparison of Indian Judiciary with US and UK Systems",
+          "Landmark Cases – Kesavananda Bharati, S.P. Gupta, and Vishaka Guidelines"
+        ],
+        "Agriculture (1 hr)": [
+          "Losses of Nitrogen and Nitrogen Use Efficiency",
+          "Efficient Phosphorus and Potassium Use"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-22",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Weekly Revision – Judiciary, Judicial Review, and PIL",
+          "MCQ and Note Consolidation for Judiciary Chapters"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Soil Science and Nutrient Management",
+          "Note-Making: Soil Testing, INM, and Biofertilizer Diagrams"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 2 – Judiciary, Judicial Review | Agriculture Paper 1 – Soil Science and Nutrient Management",
+    "goal": "Develop a deep understanding of the judicial structure, review mechanism, and independence of the judiciary while mastering soil fertility, nutrient cycles, and integrated nutrient management."
+  }
+}
+,
+{
+  "week": 5,
+  "duration": "2025-11-23 to 2025-11-29",
+  "theme": "Polity – State Government and Legislature | Agriculture – Soil and Water Conservation",
+  "days": [
+    {
+      "date": "2025-11-23",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Governor – Appointment, Powers, and Controversies",
+          "Discretionary Powers and Centre–State Dynamics"
+        ],
+        "Agriculture (1 hr)": [
+          "Soil Conservation – Meaning, Importance, and Methods",
+          "Erosion Types and Control Measures"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-24",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Chief Minister – Appointment, Powers, and Role in State Administration",
+          "Council of Ministers at State Level – Collective Responsibility"
+        ],
+        "Agriculture (1 hr)": [
+          "Integrated Watershed Management – Concepts and Components",
+          "Techniques for Rainfed Area Stabilization"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-25",
+      "topics": {
+        "Polity (2 hrs)": [
+          "State Legislature – Legislative Assembly and Legislative Council",
+          "Legislative Procedure in States and Money Bills"
+        ],
+        "Agriculture (1 hr)": [
+          "Dryland Agriculture – Challenges, Cropping Systems and Management",
+          "Drought-Prone Area Development Programmes"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-26",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Bicameralism in States – Merits and Demerits",
+          "Legislative Privileges and Sessions of State Legislature"
+        ],
+        "Agriculture (1 hr)": [
+          "Water Use Efficiency and Scheduling of Irrigation",
+          "Rainwater Harvesting Techniques"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-27",
+      "topics": {
+        "Polity (2 hrs)": [
+          "High Court and Subordinate Judiciary at State Level – Relation with Executive",
+          "Governor–CM–Council Relations in Practice"
+        ],
+        "Agriculture (1 hr)": [
+          "Irrigation Projects in India – Major, Medium, Minor",
+          "Sprinkler and Drip Irrigation Systems – Design and Efficiency"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-28",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Union–State Relations – Legislative, Administrative and Financial",
+          "Recent Trends in Cooperative Federalism"
+        ],
+        "Agriculture (1 hr)": [
+          "Waterlogging and Drainage of Soils",
+          "Industrial Effluents – Effect on Soil and Water Pollution"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-11-29",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Weekly Revision – State Government and Legislature",
+          "MCQs + Answer Writing Practice (Laxmikanth Ch. 29–35)"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Soil & Water Conservation and Irrigation Management",
+          "Note-Making and Diagram Review"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 2 – State Government & Federal Relations | Agriculture Paper 1 – Soil and Water Conservation",
+    "goal": "Understand State-level governance and its constitutional framework while mastering practical approaches to conserve soil and water for sustainable agriculture."
+  }
+}
+,
+{
+  "week": 6,
+  "duration": "2025-11-30 to 2025-12-06",
+  "theme": "Polity – Centre–State Relations and Emergency Provisions | Agriculture – Agricultural Economics and Farm Management",
+  "days": [
+    {
+      "date": "2025-11-30",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Centre–State Legislative Relations – Articles 245–255",
+          "Administrative Relations – Control of Union over States"
+        ],
+        "Agriculture (1 hr)": [
+          "Farm Management – Concepts, Scope, and Importance",
+          "Principles of Resource Allocation and Productivity"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-01",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Financial Relations – Distribution of Taxes, Grants-in-Aid",
+          "Finance Commission – Composition, Functions, and Recent Recommendations"
+        ],
+        "Agriculture (1 hr)": [
+          "Farm Planning and Budgeting – Tools and Techniques",
+          "Optimum Resource Use and Cost–Benefit Analysis"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-02",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Inter-State Relations – River Water Disputes, Zonal Councils, Interstate Councils",
+          "Recent Developments in Cooperative Federalism and NITI Aayog’s Role"
+        ],
+        "Agriculture (1 hr)": [
+          "Economics of Different Farming Systems – Subsistence, Commercial, Mixed, and Plantation",
+          "Role of Technology and Capital in Modern Farming"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-03",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Emergency Provisions – National, State, and Financial Emergencies",
+          "Constitutional Safeguards and Impact on Federalism"
+        ],
+        "Agriculture (1 hr)": [
+          "Agricultural Marketing – Structure, Defects, and Reforms",
+          "APMC Acts and e-NAM Platform"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-04",
+      "topics": {
+        "Polity (2 hrs)": [
+          "President’s Rule (Art 356) – Case Studies and Judicial Review",
+          "Criticism and Safeguards against Abuse of Emergency Powers"
+        ],
+        "Agriculture (1 hr)": [
+          "Market Intelligence and Price Fluctuations in Agriculture",
+          "Government Intervention and Minimum Support Price (MSP)"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-05",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Amendment of the Constitution – Procedure and Basic Structure Doctrine",
+          "Judicial Interpretation of Amendments (Kesavananda Bharati, Minerva Mills)"
+        ],
+        "Agriculture (1 hr)": [
+          "Agricultural Price Policy and Food Security",
+          "Crop Insurance and Risk Management in Agriculture"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-06",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Weekly Revision – Federal Relations, Emergencies, and Amendments",
+          "MCQ + Mains Answer Writing Practice (Laxmikanth Ch. 36–42)"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Agricultural Economics",
+          "Note-Making: MSP, Insurance, and Marketing Reforms"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 2 – Federalism, Emergency Provisions, Constitutional Amendments | Agriculture Paper 1 – Agricultural Economics",
+    "goal": "Gain a clear understanding of India's federal framework and emergency powers while mastering agricultural economic principles, market structures, and farm management strategies."
+  }
+}
+,
+{
+  "week": 7,
+  "duration": "2025-12-07 to 2025-12-13",
+  "theme": "Polity – Local Governance and Constitutional Bodies | Agriculture – Agricultural Extension and Rural Development",
+  "days": [
+    {
+      "date": "2025-12-07",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Panchayati Raj System – 73rd Amendment, Structure and Functions",
+          "Gram Sabha, State Election Commissions, and Finance Commissions for Panchayats"
+        ],
+        "Agriculture (1 hr)": [
+          "Agricultural Extension – Importance and Role in Rural Economy",
+          "Objectives and Scope of Extension Education"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-08",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Urban Local Bodies – 74th Amendment, Structure, and Significance",
+          "Municipalities, Corporations, and Urban Governance Challenges"
+        ],
+        "Agriculture (1 hr)": [
+          "Methods of Evaluation of Extension Programmes",
+          "Approaches in Agricultural Extension"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-09",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Relationship Between Local Bodies and State Governments",
+          "Devolution of Powers and Finance Commission Grants"
+        ],
+        "Agriculture (1 hr)": [
+          "Socio-economic Survey and Classification of Farmers",
+          "Small, Marginal, and Landless Farmers – Issues and Support Mechanisms"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-10",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Constitutional Bodies – Election Commission, UPSC, and Finance Commission",
+          "Appointment, Powers, and Limitations"
+        ],
+        "Agriculture (1 hr)": [
+          "Training Programmes for Extension Workers",
+          "Krishi Vigyan Kendras (KVKs) – Structure and Role in Tech Dissemination"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-11",
+      "topics": {
+        "Polity (2 hrs)": [
+          "CAG, Attorney General, and Advocate General – Constitutional Roles",
+          "NITI Aayog and Its Role in Cooperative Federalism"
+        ],
+        "Agriculture (1 hr)": [
+          "Role of NGOs, SHGs, and Farmer Cooperatives in Rural Development",
+          "Participatory Rural Appraisal (PRA) Techniques"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-12",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Non-Constitutional Bodies – NITI Aayog, Lokpal, NHRC, CIC",
+          "Good Governance, RTI, Citizen’s Charter, and Transparency Mechanisms"
+        ],
+        "Agriculture (1 hr)": [
+          "ICT Tools in Agricultural Extension",
+          "Mobile Apps, eNAM, and Digital Agriculture Platforms"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-13",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Weekly Revision – Local Governance and Constitutional Bodies",
+          "MCQs + Short Notes + Answer Writing Practice (Laxmikanth Ch. 43 – 50)"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Agricultural Extension and Rural Development",
+          "Note-Making and Concept Linking with Schemes (PM-KISAN, KVKs, NRLM)"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 2 – Local Self-Government, Constitutional & Statutory Bodies | Agriculture Paper 1 – Agricultural Extension",
+    "goal": "Gain clarity on the functioning of local self-governments and key constitutional institutions while mastering agricultural extension systems and rural development strategies."
+  }
+}
+,
+{
+  "week": 8,
+  "duration": "2025-12-14 to 2025-12-20",
+  "theme": "Polity – Governance Revision and Case Studies | Agriculture – Cell Biology and Plant Genetics",
+  "days": [
+    {
+      "date": "2025-12-14",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Governance – Concept, Meaning, and Components",
+          "Good Governance Initiatives in India (Citizen’s Charter, RTI, e-Governance)"
+        ],
+        "Agriculture (1 hr)": [
+          "Cell Structure and Function",
+          "Cell Organelles and Their Roles in Plant Metabolism"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-15",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Transparency and Accountability Mechanisms",
+          "Lokpal, Lokayukta, and Social Audit Mechanisms"
+        ],
+        "Agriculture (1 hr)": [
+          "Structure and Function of Nucleus, Chromosomes, and DNA",
+          "Cell Cycle and Cell Division (Mitosis and Meiosis)"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-16",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Civil Services in India – Role in Democracy",
+          "Reforms in Bureaucracy and Citizen–Administration Interface"
+        ],
+        "Agriculture (1 hr)": [
+          "Genetic Material – Structure, Function, and Replication",
+          "Mutations and Their Role in Crop Improvement"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-17",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Governance Case Studies – Best Practices from States (Kerala, Rajasthan, Gujarat)",
+          "Public Policy Implementation – Challenges and Solutions"
+        ],
+        "Agriculture (1 hr)": [
+          "Chromosomal Aberrations and Their Significance",
+          "Linkage, Crossing Over, and Recombination in Plant Genetics"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-18",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Social Justice and Inclusive Policies – SC/ST/OBC/Women Schemes",
+          "Role of NGOs and Civil Society in Governance"
+        ],
+        "Agriculture (1 hr)": [
+          "Polyploidy, Euploidy, and Aneuploidy in Plants",
+          "Applications in Plant Breeding and Crop Improvement"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-19",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Governance and Digital India – e-Governance Tools and Case Studies",
+          "Citizen Engagement Platforms – MyGov, CPGRAMS, UMANG"
+        ],
+        "Agriculture (1 hr)": [
+          "Cytoplasmic Inheritance and Sex-linked Traits",
+          "Sex-Influenced and Sex-Limited Characters in Crops"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-20",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Weekly Revision – Governance, Accountability, Civil Services, and Case Studies",
+          "Answer Writing Practice: Role of Bureaucracy, Governance Challenges"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Cell Biology and Genetics",
+          "Note-Making: Genetic Laws and Their Agricultural Applications"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 2 – Governance, Civil Services, and Social Justice | Agriculture Paper 2 – Cell Biology and Plant Genetics",
+    "goal": "Consolidate understanding of governance structures, transparency mechanisms, and best practices while mastering the fundamentals of plant genetics and cell biology essential for crop improvement."
+  }
+}
+,
+{
+  "week": 8,
+  "duration": "2025-12-14 to 2025-12-20",
+  "theme": "Polity – Governance Revision and Case Studies | Agriculture – Cell Biology and Plant Genetics",
+  "days": [
+    {
+      "date": "2025-12-14",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Governance – Concept, Meaning, and Components",
+          "Good Governance Initiatives in India (Citizen’s Charter, RTI, e-Governance)"
+        ],
+        "Agriculture (1 hr)": [
+          "Cell Structure and Function",
+          "Cell Organelles and Their Roles in Plant Metabolism"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-15",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Transparency and Accountability Mechanisms",
+          "Lokpal, Lokayukta, and Social Audit Mechanisms"
+        ],
+        "Agriculture (1 hr)": [
+          "Structure and Function of Nucleus, Chromosomes, and DNA",
+          "Cell Cycle and Cell Division (Mitosis and Meiosis)"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-16",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Civil Services in India – Role in Democracy",
+          "Reforms in Bureaucracy and Citizen–Administration Interface"
+        ],
+        "Agriculture (1 hr)": [
+          "Genetic Material – Structure, Function, and Replication",
+          "Mutations and Their Role in Crop Improvement"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-17",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Governance Case Studies – Best Practices from States (Kerala, Rajasthan, Gujarat)",
+          "Public Policy Implementation – Challenges and Solutions"
+        ],
+        "Agriculture (1 hr)": [
+          "Chromosomal Aberrations and Their Significance",
+          "Linkage, Crossing Over, and Recombination in Plant Genetics"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-18",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Social Justice and Inclusive Policies – SC/ST/OBC/Women Schemes",
+          "Role of NGOs and Civil Society in Governance"
+        ],
+        "Agriculture (1 hr)": [
+          "Polyploidy, Euploidy, and Aneuploidy in Plants",
+          "Applications in Plant Breeding and Crop Improvement"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-19",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Governance and Digital India – e-Governance Tools and Case Studies",
+          "Citizen Engagement Platforms – MyGov, CPGRAMS, UMANG"
+        ],
+        "Agriculture (1 hr)": [
+          "Cytoplasmic Inheritance and Sex-linked Traits",
+          "Sex-Influenced and Sex-Limited Characters in Crops"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-20",
+      "topics": {
+        "Polity (2 hrs)": [
+          "Weekly Revision – Governance, Accountability, Civil Services, and Case Studies",
+          "Answer Writing Practice: Role of Bureaucracy, Governance Challenges"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Cell Biology and Genetics",
+          "Note-Making: Genetic Laws and Their Agricultural Applications"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 2 – Governance, Civil Services, and Social Justice | Agriculture Paper 2 – Cell Biology and Plant Genetics",
+    "goal": "Consolidate understanding of governance structures, transparency mechanisms, and best practices while mastering the fundamentals of plant genetics and cell biology essential for crop improvement."
+  }
+}
+,
+{
+  "week": 10,
+  "duration": "2025-12-28 to 2026-01-03",
+  "theme": "History – Ancient India (Prehistoric to Mauryan Age) | Agriculture – Plant Physiology and Growth Processes",
+  "days": [
+    {
+      "date": "2025-12-28",
+      "topics": {
+        "History (2 hrs)": [
+          "Sources of Ancient Indian History – Archaeological, Literary, Numismatic and Epigraphic",
+          "Prehistoric Cultures – Paleolithic, Mesolithic, Neolithic and Chalcolithic"
+        ],
+        "Agriculture (1 hr)": [
+          "Principles of Plant Physiology",
+          "Plant Nutrition – Absorption, Translocation, and Metabolism of Nutrients"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-29",
+      "topics": {
+        "History (2 hrs)": [
+          "Indus Valley Civilization – Urban Planning, Economy, Society and Religion",
+          "Decline and Legacy of the Civilization"
+        ],
+        "Agriculture (1 hr)": [
+          "Soil–Water–Plant Relationship and Water Potential Concepts",
+          "Mechanisms of Absorption and Transpiration in Crops"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-30",
+      "topics": {
+        "History (2 hrs)": [
+          "Vedic Period – Early and Later Vedic Society, Polity, and Economy",
+          "Vedic Religion and Transition to Philosophical Thought"
+        ],
+        "Agriculture (1 hr)": [
+          "Enzymes and Plant Pigments – Roles in Photosynthesis and Respiration",
+          "C3, C4 and CAM Pathways"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2025-12-31",
+      "topics": {
+        "History (2 hrs)": [
+          "Religious Reform Movements – Jainism and Buddhism: Causes, Doctrines and Spread",
+          "Material and Social Context of These Movements"
+        ],
+        "Agriculture (1 hr)": [
+          "Photosynthesis – Factors Affecting Rate and Efficiency",
+          "Aerobic and Anaerobic Respiration – Energy Flow"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-01",
+      "topics": {
+        "History (2 hrs)": [
+          "Mahajanapadas and Rise of Magadha",
+          "Persian and Greek Invasions – Their Impact on Indian Polity and Art"
+        ],
+        "Agriculture (1 hr)": [
+          "Growth and Development in Plants – Phases, Indices, and Measurement",
+          "Photoperiodism and Vernalization Mechanisms"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-02",
+      "topics": {
+        "History (2 hrs)": [
+          "Mauryan Empire – Chandragupta, Bindusara, and Ashoka",
+          "Administration, Economy, and Dhamma of Ashoka"
+        ],
+        "Agriculture (1 hr)": [
+          "Plant Growth Regulators – Auxins, Gibberellins, Cytokinins, ABA, Ethylene",
+          "Their Applications in Crop Production"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-03",
+      "topics": {
+        "History (2 hrs)": [
+          "Revision – Prehistoric to Mauryan Period",
+          "Map Practice and Short Notes on Culture and Polity"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Plant Physiology and Growth",
+          "Note-Making: PGR Functions and Photosynthesis Cycles"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – Ancient India | Agriculture Paper 2 – Plant Physiology",
+    "goal": "Build a clear foundation of Ancient Indian civilization and early political evolution while mastering plant physiological processes critical for productivity and stress tolerance."
+  }
+}
+,
+{
+  "week": 11,
+  "duration": "2026-01-04 to 2026-01-10",
+  "theme": "History – Post-Mauryan to Gupta and Early Medieval India | Agriculture – Horticulture, Landscaping and Post-Harvest Management",
+  "days": [
+    {
+      "date": "2026-01-04",
+      "topics": {
+        "History (2 hrs)": [
+          "Post-Mauryan India – Indo-Greeks, Shakas, Kushanas and Satavahanas",
+          "Political Expansion, Trade and Cultural Integration"
+        ],
+        "Agriculture (1 hr)": [
+          "Introduction to Horticulture – Importance and Scope",
+          "Major Fruits and Plantation Crops – Characteristics and Regions"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-05",
+      "topics": {
+        "History (2 hrs)": [
+          "Sangam Age – Polity, Society, and Economy of Early Tamil States",
+          "Cultural Developments and Overseas Trade"
+        ],
+        "Agriculture (1 hr)": [
+          "Package of Practices for Major Fruit Crops – Mango, Banana, Citrus",
+          "Protected Cultivation and High-Tech Horticulture"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-06",
+      "topics": {
+        "History (2 hrs)": [
+          "Gupta Empire – Sources, Political History, and Administrative Structure",
+          "Gupta Art, Science, and Literature – 'Golden Age' Debate"
+        ],
+        "Agriculture (1 hr)": [
+          "Vegetables, Spices, and Flower Crops – Production and Management",
+          "Post-Harvest Technology – Grading, Packaging, and Storage"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-07",
+      "topics": {
+        "History (2 hrs)": [
+          "Post-Gupta Regional Kingdoms – Vakatakas, Pallavas, Chalukyas",
+          "Evolution of Temple Architecture and Bhakti Movements"
+        ],
+        "Agriculture (1 hr)": [
+          "Commercial Floriculture and Landscaping – Design Principles",
+          "Urban Horticulture and Ornamental Plants"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-08",
+      "topics": {
+        "History (2 hrs)": [
+          "Harsha and His Times – Political, Cultural and Religious Aspects",
+          "Chinese Accounts – Fa-Hien and Hsuan Tsang"
+        ],
+        "Agriculture (1 hr)": [
+          "Medicinal and Aromatic Plants – Classification, Cultivation, and Uses",
+          "Agro-Climatic Suitability and Value Addition"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-09",
+      "topics": {
+        "History (2 hrs)": [
+          "Early Medieval India – Decline of Urban Centres, Feudalism Debate",
+          "Cultural and Religious Developments (7th–12th Century)"
+        ],
+        "Agriculture (1 hr)": [
+          "Role of Fruits and Vegetables in Human Nutrition",
+          "Nutritional Security and Value Chains in Horticulture"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-10",
+      "topics": {
+        "History (2 hrs)": [
+          "Weekly Revision – Post-Mauryan to Early Medieval Period",
+          "Map Practice and Short Notes on Gupta Art and Polity"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Horticulture and Landscaping",
+          "Note-Making: Major Crops, Value Addition, and Design Concepts"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – Post-Mauryan to Early Medieval India | Agriculture Paper 2 – Horticulture and Landscaping",
+    "goal": "Understand the evolution of Indian polity and culture from the Post-Mauryan to Gupta period while mastering horticultural practices, value addition, and landscape management for agricultural diversification."
+  }
+}
+,
+{
+  "week": 12,
+  "duration": "2026-01-11 to 2026-01-17",
+  "theme": "History – Medieval India (Delhi Sultanate and Regional States) | Agriculture – Plant Protection, Pests and Diseases Management",
+  "days": [
+    {
+      "date": "2026-01-11",
+      "topics": {
+        "History (2 hrs)": [
+          "Early Medieval India Recap – Transition to Delhi Sultanate",
+          "Foundation of Delhi Sultanate – Qutbuddin Aibak, Iltutmish, Razia"
+        ],
+        "Agriculture (1 hr)": [
+          "Plant Protection – Importance and Scope",
+          "Classification of Crop Pests and Diseases"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-12",
+      "topics": {
+        "History (2 hrs)": [
+          "Expansion under Balban and Alauddin Khalji – Administrative and Economic Reforms",
+          "Khalji Military System and Market Regulation"
+        ],
+        "Agriculture (1 hr)": [
+          "Insect Pests – Life Cycle and Nature of Damage",
+          "Principles of Pest Control – Cultural and Biological Methods"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-13",
+      "topics": {
+        "History (2 hrs)": [
+          "Tughlaq Dynasty – Muhammad bin Tughlaq’s Experiments and Firuz Shah’s Reforms",
+          "Administrative Innovations and Their Impact"
+        ],
+        "Agriculture (1 hr)": [
+          "Chemical Control of Pests – Pesticides, Formulations, and Application Techniques",
+          "Integrated Pest Management (IPM) Concepts"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-14",
+      "topics": {
+        "History (2 hrs)": [
+          "Decline of Delhi Sultanate and Rise of Provincial Kingdoms",
+          "Vijayanagar and Bahmani Kingdoms – Political and Cultural Developments"
+        ],
+        "Agriculture (1 hr)": [
+          "Diagnosis of Crop Diseases – Symptoms and Pathogen Identification",
+          "Major Fungal, Bacterial, and Viral Diseases of Cereals and Pulses"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-15",
+      "topics": {
+        "History (2 hrs)": [
+          "Society and Economy under the Sultanate – Land Revenue and Trade",
+          "Cultural Synthesis – Architecture and Literature"
+        ],
+        "Agriculture (1 hr)": [
+          "Integrated Disease Management (IDM) – Principles and Components",
+          "Storage Pests and Their Management"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-16",
+      "topics": {
+        "History (2 hrs)": [
+          "Regional Kingdoms – Rajputs, Gajapatis, and Deccan Powers",
+          "Role of Art, Architecture, and Religious Movements (Bhakti–Sufi Beginnings)"
+        ],
+        "Agriculture (1 hr)": [
+          "Biological Control and Use of Natural Enemies",
+          "Plant Quarantine and Biosecurity Measures"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-17",
+      "topics": {
+        "History (2 hrs)": [
+          "Weekly Revision – Delhi Sultanate and Regional Kingdoms",
+          "Map Practice: Extent of Sultanate and Major Capitals"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Plant Protection and Pathology",
+          "Note-Making: IPM, IDM, and Major Pests/Diseases"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – Medieval India (Delhi Sultanate and Regional Kingdoms) | Agriculture Paper 2 – Plant Protection and Pathology",
+    "goal": "Understand political evolution and socio-cultural integration under the Delhi Sultanate while mastering pest and disease management for sustainable crop protection."
+  }
+}
+,
+{
+  "week": 13,
+  "duration": "2026-01-18 to 2026-01-24",
+  "theme": "History – Mughal Empire and Regional Powers | Agriculture – Food Production, Nutrition and Food Security",
+  "days": [
+    {
+      "date": "2026-01-18",
+      "topics": {
+        "History (2 hrs)": [
+          "Establishment of Mughal Rule – Babur and Humayun",
+          "Sur Interregnum – Sher Shah’s Administration and Reforms"
+        ],
+        "Agriculture (1 hr)": [
+          "Food Production Trends in India – Historical and Current Perspective",
+          "Factors Affecting Crop Productivity"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-19",
+      "topics": {
+        "History (2 hrs)": [
+          "Akbar’s Reign – Expansion, Administration, and Mansabdari System",
+          "Religious Policy and Din-i-Ilahi"
+        ],
+        "Agriculture (1 hr)": [
+          "Food Security – Concept, Dimensions, and Challenges",
+          "Green Revolution and Its Impact on Production and Nutrition"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-20",
+      "topics": {
+        "History (2 hrs)": [
+          "Jahangir, Shah Jahan, and Aurangzeb – Political and Religious Developments",
+          "Administrative and Cultural Continuities under Mughals"
+        ],
+        "Agriculture (1 hr)": [
+          "National Food Policies and Institutions (PDS, NFSA, FCI)",
+          "Food Procurement and Distribution Systems"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-21",
+      "topics": {
+        "History (2 hrs)": [
+          "Mughal Economy – Land Revenue, Trade, and Urbanization",
+          "Agriculture, Technology, and Handicrafts under the Mughals"
+        ],
+        "Agriculture (1 hr)": [
+          "Malnutrition and Nutrient Deficiency – Protein Energy Malnutrition (PEM)",
+          "Micronutrient Deficiency and Its Effects on Human Productivity"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-22",
+      "topics": {
+        "History (2 hrs)": [
+          "Society and Culture – Literature, Art, Architecture and Music",
+          "Composite Culture and Sufi–Bhakti Influence"
+        ],
+        "Agriculture (1 hr)": [
+          "Public Distribution System (PDS) and Targeted PDS – Strengths and Weaknesses",
+          "Food Grain Productivity and Policy Implementation"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-23",
+      "topics": {
+        "History (2 hrs)": [
+          "Decline of the Mughal Empire – Causes and Regional Successor States",
+          "Rise of Marathas, Bengal, Awadh, and Hyderabad"
+        ],
+        "Agriculture (1 hr)": [
+          "Relation of Food Production to National Dietary Guidelines",
+          "Globalization, WTO, and Food Security Challenges"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-24",
+      "topics": {
+        "History (2 hrs)": [
+          "Weekly Revision – Mughal Administration, Culture, and Decline",
+          "Map Practice – Mughal Empire Extent and Major Monuments"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Food Production, Nutrition, and Food Security",
+          "Note-Making: PDS, Malnutrition, and Policy Frameworks"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – Mughal Empire and Regional Powers | Agriculture Paper 2 – Food Production and Nutrition Management",
+    "goal": "Gain a detailed understanding of Mughal political, economic, and cultural evolution while mastering India’s food security challenges, nutrition management, and policy responses."
+  }
+}
+,
+{
+  "week": 14,
+  "duration": "2026-01-25 to 2026-01-31",
+  "theme": "History – European Expansion to Revolt of 1857 | Agriculture – Complete Paper II Revision and Short Notes Compilation",
+  "days": [
+    {
+      "date": "2026-01-25",
+      "topics": {
+        "History (2 hrs)": [
+          "Advent of Europeans – Portuguese, Dutch, English and French",
+          "Establishment of British Power – Battle of Plassey and Buxar"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Cell Biology and Plant Genetics",
+          "Genetic Principles, Inheritance, and Mutation Summary"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-26",
+      "topics": {
+        "History (2 hrs)": [
+          "British Expansion (1757–1857) – Wars with Mysore, Marathas, and Sikhs",
+          "Subsidiary Alliance and Doctrine of Lapse"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Plant Breeding and Seed Technology",
+          "Hybridization, IPR, and WTO Aspects in Agriculture"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-27",
+      "topics": {
+        "History (2 hrs)": [
+          "Administrative and Economic Policies of British Rule",
+          "Permanent Settlement, Ryotwari, Mahalwari Systems – Impacts"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Plant Physiology",
+          "Photosynthesis, Respiration, Growth Regulators, and Stress Physiology"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-28",
+      "topics": {
+        "History (2 hrs)": [
+          "Social and Cultural Impact of British Rule",
+          "Western Education and Rise of New Middle Class"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Horticulture and Landscaping",
+          "Major Crops, Post-Harvest Technology, and Value Addition"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-29",
+      "topics": {
+        "History (2 hrs)": [
+          "Socio-Religious Reform Movements – Brahmo, Arya Samaj, Theosophical, Aligarh Movement",
+          "Women Reformers and Social Change"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Plant Protection and Pathology",
+          "IPM, IDM, Pests and Diseases Summary"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-30",
+      "topics": {
+        "History (2 hrs)": [
+          "Peasant, Tribal, and Regional Movements Before 1857",
+          "Economic Impact of Colonialism – Deindustrialization and Drain of Wealth"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Food Production and Nutrition",
+          "Food Security, PDS, and Malnutrition Policy Notes"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-01-31",
+      "topics": {
+        "History (2 hrs)": [
+          "The Revolt of 1857 – Causes, Nature, Leadership, and Consequences",
+          "Debates on Its Character – First War of Independence?"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Agriculture Paper II Consolidation",
+          "Make 5 Summary Sheets (Genetics, Physiology, Horticulture, Pathology, Nutrition)"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – Modern Indian History (1757–1857) | Agriculture Paper II – Full Revision",
+    "goal": "Build a strong understanding of colonial expansion and socio-economic transformation before 1857 while completing full consolidation of Agriculture Paper II with compact, exam-ready notes."
+  }
+}
+,
+{
+  "week": 15,
+  "duration": "2026-02-01 to 2026-02-07",
+  "theme": "History – Indian National Movement (1885–1919) | Agriculture – Paper I Revision (Ecology, Agronomy and Soil Science)",
+  "days": [
+    {
+      "date": "2026-02-01",
+      "topics": {
+        "History (2 hrs)": [
+          "Foundation of Indian National Congress – Objectives and Early Leadership",
+          "Moderate Phase (1885–1905): Methods, Achievements, and Criticism"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Ecology: Environment–Crop Interaction, Pollution, and Climate Change",
+          "Sustainable Management of Natural Resources"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-02",
+      "topics": {
+        "History (2 hrs)": [
+          "Rise of Extremism – Tilak, Bipin Chandra Pal, Lala Lajpat Rai, Aurobindo Ghosh",
+          "Partition of Bengal (1905) and the Swadeshi Movement"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Agronomy: Cropping Patterns and Farming Systems",
+          "Organic and Precision Farming – Concepts and Practices"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-03",
+      "topics": {
+        "History (2 hrs)": [
+          "Formation of Muslim League (1906) and the Growth of Communal Politics",
+          "Surat Split (1907) and Revolutionary Movements in India and Abroad"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Package of Practices for Major Crops (Cereals, Pulses, Oilseeds)",
+          "Technological Advancements in Crop Management"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-04",
+      "topics": {
+        "History (2 hrs)": [
+          "Morley–Minto Reforms (1909) and Indian Councils Act",
+          "Rise of National Consciousness – Press, Education, and Vernacular Movements"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Soil Science: Soil Composition and Formation",
+          "Physical, Chemical, and Biological Properties of Soil"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-05",
+      "topics": {
+        "History (2 hrs)": [
+          "Home Rule Movements (Tilak and Annie Besant, 1916–1919)",
+          "Lucknow Pact and Hindu–Muslim Unity"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Soil Fertility and Nutrient Management",
+          "Biofertilizers and Integrated Nutrient Management (INM)"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-06",
+      "topics": {
+        "History (2 hrs)": [
+          "Socio-Economic Developments During the Nationalist Phase",
+          "Women’s Role and Peasant–Worker Involvement"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Problem Soils, Reclamation Methods, and Soil Testing Techniques",
+          "Nitrogen, Phosphorus, and Potassium Efficiency"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-07",
+      "topics": {
+        "History (2 hrs)": [
+          "Weekly Revision – 1885–1919 Movements and Key Leaders",
+          "Short Notes and Timeline Mapping"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Ecology, Agronomy, Soil Science",
+          "Create Compact Summary Charts (1-page per topic)"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – Indian National Movement (1885–1919) | Agriculture Paper I – Ecology, Agronomy, Soil Science",
+    "goal": "Understand the ideological evolution and political awakening during 1885–1919 while revising fundamental agricultural sciences crucial for both conceptual and applied understanding."
+  }
+}
+,
+{
+  "week": 16,
+  "duration": "2026-02-08 to 2026-02-14",
+  "theme": "History – Gandhian Era and Freedom Struggle (1919–1947) | Agriculture – Soil & Water Conservation and Agricultural Economics Revision",
+  "days": [
+    {
+      "date": "2026-02-08",
+      "topics": {
+        "History (2 hrs)": [
+          "Gandhi’s Entry into Indian Politics – Champaran, Kheda, and Ahmedabad Movements",
+          "Rowlatt Act, Jallianwala Bagh Massacre, and Khilafat–Non-Cooperation Movement"
+        ],
+        "Agriculture (1 hr)": [
+          "Soil Erosion – Types, Causes, and Control Measures",
+          "Dryland Agriculture and Drought Management"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-09",
+      "topics": {
+        "History (2 hrs)": [
+          "Civil Disobedience Movement (1930–34): Salt Satyagraha, Round Table Conferences",
+          "Government of India Act 1935 – Key Features and Federal Scheme"
+        ],
+        "Agriculture (1 hr)": [
+          "Integrated Watershed Management – Objectives, Steps, and Techniques",
+          "Rainwater Harvesting and Micro-Irrigation Systems"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-10",
+      "topics": {
+        "History (2 hrs)": [
+          "Quit India Movement (1942) – Causes, Nature, and Impact",
+          "Role of Subhas Chandra Bose and INA in Freedom Struggle"
+        ],
+        "Agriculture (1 hr)": [
+          "Irrigation Water Use Efficiency – Scheduling and Criteria",
+          "Irrigation Projects in India and Their Regional Importance"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-11",
+      "topics": {
+        "History (2 hrs)": [
+          "India During World War II – Cripps Mission, Cabinet Mission, and Mountbatten Plan",
+          "Partition and Integration of Princely States"
+        ],
+        "Agriculture (1 hr)": [
+          "Agricultural Economics – Farm Management and Planning",
+          "Optimum Resource Use and Budgeting"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-12",
+      "topics": {
+        "History (2 hrs)": [
+          "Role of Women, Peasants, and Workers in the Freedom Struggle",
+          "Gandhian Ideology and Constructive Programme"
+        ],
+        "Agriculture (1 hr)": [
+          "Agricultural Marketing – Structure, Reforms, and Role of APMC/e-NAM",
+          "Price Policy and Minimum Support Price (MSP)"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-13",
+      "topics": {
+        "History (2 hrs)": [
+          "Post-Independence Transition – Challenges of Partition and Refugee Crisis",
+          "Indian Constitution Framing – Role of Freedom Movement Leaders"
+        ],
+        "Agriculture (1 hr)": [
+          "Crop Insurance and Risk Management in Agriculture",
+          "Agricultural Credit Systems and NABARD’s Role"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-14",
+      "topics": {
+        "History (2 hrs)": [
+          "Weekly Revision – Gandhi, Freedom Struggle and Independence",
+          "Map Practice and Essay Notes on 'Freedom and Partition of India'"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Soil & Water Conservation and Agri Economics",
+          "Note-Making: Watershed Diagrams, MSP Framework, and Crop Insurance"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – Gandhian Era and Freedom Struggle | Agriculture Paper I – Soil & Water Conservation and Agricultural Economics",
+    "goal": "Master the political and ideological milestones of India’s freedom movement while revising applied topics in soil conservation and agricultural economics critical for both Paper I and GS3."
+  }
+}
+,
+{
+  "week": 17,
+  "duration": "2026-02-15 to 2026-02-21",
+  "theme": "World History – Revolutions, Industrialization and Global Conflicts | Agriculture – Agricultural Extension and Current Affairs Integration",
+  "days": [
+    {
+      "date": "2026-02-15",
+      "topics": {
+        "History (2 hrs)": [
+          "Renaissance and Reformation – Causes, Impact on Society and Politics",
+          "Rise of Nation-States and Modern Political Thought"
+        ],
+        "Agriculture (1 hr)": [
+          "Agricultural Extension – Concepts, Importance and Objectives",
+          "Evolution of Extension Services in India"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-16",
+      "topics": {
+        "History (2 hrs)": [
+          "Industrial Revolution – Causes, Features, and Socio-Economic Impact",
+          "Spread of Industrialization to Europe and Asia"
+        ],
+        "Agriculture (1 hr)": [
+          "Extension Methods – Individual, Group, and Mass Contact Approaches",
+          "Role of Demonstrations and Field Visits"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-17",
+      "topics": {
+        "History (2 hrs)": [
+          "American Revolution – Causes, Course, and Impact on Europe and Asia",
+          "Rise of Republican Ideals"
+        ],
+        "Agriculture (1 hr)": [
+          "Socio-Economic Surveys and Role of Extension Officers",
+          "Training Programs for Extension Workers"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-18",
+      "topics": {
+        "History (2 hrs)": [
+          "French Revolution – Causes, Course, and Impact on Political Ideologies",
+          "Napoleonic Era – Reforms and Continental Influence"
+        ],
+        "Agriculture (1 hr)": [
+          "Role of Krishi Vigyan Kendras (KVKs) and ATMA Projects",
+          "NGO and SHG-based Rural Development Initiatives"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-19",
+      "topics": {
+        "History (2 hrs)": [
+          "Unification of Germany and Italy – Leaders, Movements, and Outcomes",
+          "Comparative Study of Nationalism in Europe"
+        ],
+        "Agriculture (1 hr)": [
+          "ICT and Digital Tools in Agricultural Extension (eNAM, Kisan Portal, Agri-Apps)",
+          "Role of AI and Data in Modern Agricultural Advisory Services"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-20",
+      "topics": {
+        "History (2 hrs)": [
+          "Industrial Capitalism and Imperialism – Economic Theories and Global Expansion",
+          "Impact of Imperialism on Asia and Africa"
+        ],
+        "Agriculture (1 hr)": [
+          "Integration with Current Affairs – Doubling Farmers’ Income, FPOs, PM-KISAN, PMFBY",
+          "Best Practices in Agricultural Communication and Innovation Dissemination"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-21",
+      "topics": {
+        "History (2 hrs)": [
+          "Weekly Revision – Revolutions, Industrialization, and Nationalism",
+          "Practice: World History PYQs and Thematic Answer Notes"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Agricultural Extension and Current Integration",
+          "Prepare Scheme Summary Sheets and Success Story Examples"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – World History (Revolutions, Industrialization, Imperialism) | Agriculture Paper I – Extension and Rural Development with Current Affairs",
+    "goal": "Understand global transformations that shaped modern political and economic systems while mastering agricultural extension and rural development programs linked with present government initiatives."
+  }
+}
+,
+{
+  "week": 18,
+  "duration": "2026-02-22 to 2026-02-28",
+  "theme": "World History – World Wars, Cold War and Decolonization | Agriculture – Paper I Final Revision (Weeds, Forestry, Water Management and Extension)",
+  "days": [
+    {
+      "date": "2026-02-22",
+      "topics": {
+        "History (2 hrs)": [
+          "World War I – Causes, Course, and Consequences",
+          "Treaty of Versailles and the League of Nations"
+        ],
+        "Agriculture (1 hr)": [
+          "Weed Science – Characteristics, Dissemination, and Control Methods",
+          "Integrated Weed Management Summary"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-23",
+      "topics": {
+        "History (2 hrs)": [
+          "Russian Revolution (1917) – Causes, Ideology, and Impact on the World",
+          "Rise of Communism and Totalitarian States (Mussolini, Hitler)"
+        ],
+        "Agriculture (1 hr)": [
+          "Forestry – Types, Importance, and Conservation of Forest Flora and Fauna",
+          "Agroforestry and Value Addition"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-24",
+      "topics": {
+        "History (2 hrs)": [
+          "World War II – Causes, Events, and Consequences",
+          "Atomic Bomb, United Nations Formation and Post-War Reorganization"
+        ],
+        "Agriculture (1 hr)": [
+          "Soil and Water Conservation – Watershed Management, Irrigation Efficiency",
+          "Rainwater Harvesting and Drip Systems"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-25",
+      "topics": {
+        "History (2 hrs)": [
+          "Cold War – Origin, Ideological Conflict, and Proxy Wars",
+          "NATO, Warsaw Pact, and Impact on Developing Nations"
+        ],
+        "Agriculture (1 hr)": [
+          "Dryland Farming and Drought-Resistant Technologies",
+          "Use of Remote Sensing and GIS in Resource Management"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-26",
+      "topics": {
+        "History (2 hrs)": [
+          "Decolonization in Asia and Africa – Indian Influence on Global Movements",
+          "Emergence of Non-Aligned Movement (NAM) and Third World Solidarity"
+        ],
+        "Agriculture (1 hr)": [
+          "Agricultural Extension – Evaluation Methods and Role of KVKs, NGOs, SHGs",
+          "ICT Tools for Modern Extension Practices"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-27",
+      "topics": {
+        "History (2 hrs)": [
+          "Globalization, World Economy, and Rise of International Institutions (IMF, WB, WTO)",
+          "Contemporary Global Order and Challenges to Liberalism"
+        ],
+        "Agriculture (1 hr)": [
+          "Integration of Paper I Concepts – Ecology, Agronomy, Economics, and Extension",
+          "Create One-Page Summaries for Each Subunit"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-02-28",
+      "topics": {
+        "History (2 hrs)": [
+          "Weekly Revision – 20th Century Global Transformations (WWI to Globalization)",
+          "Essay Practice: 'From Colonies to Nations – The Journey of Global Democracy'"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Paper I (All Units)",
+          "Prepare Final Summary Chart and Formula Sheets"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – World History (WWI, WWII, Cold War, Decolonization) | Agriculture Paper I – Full Revision",
+    "goal": "Understand global geopolitical shifts from the World Wars to modern globalization while finalizing Agriculture Paper I revision with complete conceptual clarity and integrated notes."
+  }
+}
+,
+{
+  "week": 19,
+  "duration": "2026-03-01 to 2026-03-07",
+  "theme": "Geography – Physical Earth, Geomorphology and Climatology | Agriculture – Answer Writing and Current Affairs Integration",
+  "days": [
+    {
+      "date": "2026-03-01",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Earth’s Structure and Interior – Crust, Mantle, Core",
+          "Continental Drift, Plate Tectonics and Earthquakes"
+        ],
+        "Agriculture (1 hr)": [
+          "Answer Writing Practice – Ecology, Agronomy, and Soil Science (2 Questions)",
+          "Current Affairs: Climate-Resilient Agriculture and Mission LiFE"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-02",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Volcanoes – Types, Distribution, and Impact on Earth’s Surface",
+          "Weathering, Erosion, and Landform Development (Fluvial, Aeolian)"
+        ],
+        "Agriculture (1 hr)": [
+          "Answer Writing – Plant Breeding, Seed Tech, Physiology (2 Questions)",
+          "Current Topic: Millet Revolution and IYM-2023 Legacy"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-03",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Climatology – Structure and Composition of Atmosphere",
+          "Heat Budget, Temperature Inversion, and Atmospheric Circulation"
+        ],
+        "Agriculture (1 hr)": [
+          "Answer Writing – Plant Protection and Nutrition Management (2 Questions)",
+          "Current Linkage: PM-PRANAM and Soil Health Card 2.0"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-04",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Monsoons – Mechanism, Jet Streams, and Indian Climate Classification",
+          "El Niño, La Niña, and Their Impacts on Agriculture"
+        ],
+        "Agriculture (1 hr)": [
+          "Answer Writing – Agricultural Economics & Policy (2 Questions)",
+          "Current Topic: MSP Reforms and Digital Agriculture Mission"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-05",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Oceanography – Ocean Currents, Tides, and Marine Resources",
+          "Marine Pollution and Blue Economy"
+        ],
+        "Agriculture (1 hr)": [
+          "Answer Writing – Horticulture & Post-Harvest Management (2 Questions)",
+          "Current Affairs: Food Processing & Agri-Export Policy 2020"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-06",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Geomorphological Processes – Glacial, Coastal, and Karst Landforms",
+          "Continental vs Oceanic Landform Comparison"
+        ],
+        "Agriculture (1 hr)": [
+          "Answer Writing – Extension & Current Scheme Integration (2 Questions)",
+          "Case Studies: FPO Success Stories & Kisan Drone Initiative"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-07",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Weekly Revision – Geomorphology and Climatology Concepts",
+          "Practice: Diagram-based Questions & PYQs (3–4 Topics)"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Answer Writing Compilation & Model Answers",
+          "Update Monthly Agriculture Current Affairs Summary"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – Geography (Geomorphology & Climatology) | Agriculture – Applied Writing & Current Affairs",
+    "goal": "Develop conceptual and diagrammatic clarity in Geography while strengthening agricultural analytical writing through topic-wise and current affairs integration."
+  }
+}
+,
+{
+  "week": 20,
+  "duration": "2026-03-08 to 2026-03-14",
+  "theme": "Indian Geography – Resources, Agriculture, Industries | Agriculture – Full Paper I & II Integration and Mock Practice",
+  "days": [
+    {
+      "date": "2026-03-08",
+      "topics": {
+        "Geography (2 hrs)": [
+          "India – Location, Structure, and Physiographic Divisions",
+          "Himalayas, Peninsular Plateau, and Northern Plains – Origin and Significance"
+        ],
+        "Agriculture (1 hr)": [
+          "Mock Test 1 – Paper I (Ecology, Agronomy, Soil Science, Weed Management)",
+          "Self-Evaluation and Note Corrections"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-09",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Drainage Systems of India – Ganga, Brahmaputra, Peninsular Rivers",
+          "Watershed Management and River Linking Projects"
+        ],
+        "Agriculture (1 hr)": [
+          "Mock Test 2 – Paper II (Cell Biology, Plant Breeding, Seed Tech, Physiology)",
+          "Current Affairs Integration with Biotechnology and GM Crops"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-10",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Indian Soils and Natural Vegetation – Classification and Distribution",
+          "Soil Degradation and Conservation Policies"
+        ],
+        "Agriculture (1 hr)": [
+          "Paper I + II Integration Revision – Soil Science + Nutrient Management + Physiology",
+          "Prepare Quick Revision Diagrams and Formula Charts"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-11",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Agriculture in India – Cropping Patterns, Green Revolution, and Recent Trends",
+          "Irrigation Systems and Agricultural Productivity Maps"
+        ],
+        "Agriculture (1 hr)": [
+          "Mock Test 3 – Full Paper (I + II Combined 3-Hour Test)",
+          "Evaluate Strengths and Weaknesses by Section"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-12",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Mineral and Energy Resources – Distribution and Economic Significance",
+          "Coal, Petroleum, Natural Gas, and Renewable Energy Potential"
+        ],
+        "Agriculture (1 hr)": [
+          "Focused Revision – Agricultural Economics and Policy Notes",
+          "MSP, Crop Insurance, PDS, and PM-KISAN Framework"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-13",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Industrial Geography of India – Iron-Steel, Cotton-Textile, IT, Automobile Hubs",
+          "Factors of Industrial Location and Industrial Corridors"
+        ],
+        "Agriculture (1 hr)": [
+          "Revision – Agricultural Extension and Current Linkages",
+          "Role of Technology and Digital Agriculture (e-NAM, Drone Use)"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-14",
+      "topics": {
+        "Geography (2 hrs)": [
+          "Weekly Revision – Indian Agriculture, Soils, and Industries",
+          "Map Practice: Resource Distribution, Industrial Regions, Irrigation Projects"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Consolidation – Full Paper I + II Summary",
+          "Create One Comprehensive 10-Page Optional Revision Booklet"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 1 – Indian Geography (Resources, Agriculture, Industries) | Agriculture – Integrated Paper I & II Revision with Mock Practice",
+    "goal": "Strengthen spatial and economic understanding of India’s geography while consolidating both papers of Agriculture optional through mock tests and integrated revision for exam readiness."
+  }
+}
+,
+{
+  "week": 21,
+  "duration": "2026-03-15 to 2026-03-21",
+  "theme": "Economy – Basics, Growth, and Government Policies | Agriculture – Case Studies and Economic Integration",
+  "days": [
+    {
+      "date": "2026-03-15",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Basic Concepts – GDP, GNP, NDP, NNP, and Measurement Methods",
+          "Sectors of Indian Economy – Primary, Secondary, and Tertiary"
+        ],
+        "Agriculture (1 hr)": [
+          "Case Study – Doubling Farmers’ Income (NITI Aayog Framework)",
+          "Linkage of Agri Productivity and Rural Growth"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-16",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Economic Planning in India – Evolution from 1st to 12th Plan",
+          "NITI Aayog and Cooperative Federalism"
+        ],
+        "Agriculture (1 hr)": [
+          "Case Study – White Revolution & Operation Flood",
+          "Agri-Cooperatives and Value Chain Integration"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-17",
+      "topics": {
+        "Economy (2 hrs)": [
+          "National Income Accounting – Growth and Distribution Patterns",
+          "Recent Trends: Slowdown, Reforms, and Inclusive Growth"
+        ],
+        "Agriculture (1 hr)": [
+          "Case Study – Digital Agriculture Mission (Drone Tech, Agri-Stack)",
+          "Use of Technology in Market Access"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-18",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Inflation and Unemployment – Types, Causes, and Control Measures",
+          "Monetary and Fiscal Policy – RBI and Budget Instruments"
+        ],
+        "Agriculture (1 hr)": [
+          "Policy Link – MSP Mechanism and Agricultural Price Policy",
+          "Role of Commission for Agricultural Costs and Prices (CACP)"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-19",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Public Finance – Deficit, FRBM Act, and Government Expenditure Trends",
+          "Taxation Reforms – GST, Direct vs Indirect Taxes"
+        ],
+        "Agriculture (1 hr)": [
+          "Case Study – PM-KISAN and Direct Benefit Transfers",
+          "Effectiveness of Rural Subsidies in Targeted Welfare"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-20",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Banking Sector – Structure, NPAs, Financial Inclusion, and Digital Banking",
+          "Startups, MSMEs, and Atmanirbhar Bharat Initiatives"
+        ],
+        "Agriculture (1 hr)": [
+          "Case Study – FPO Model and Cooperative Success Stories (Amul, Sahyadri Farms)",
+          "Agri-Entrepreneurship and Value Chain Financing"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-21",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Weekly Revision – Economic Concepts, Policies, and Fiscal Framework",
+          "Practice: PYQs from Indian Economy (GS3)"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Agriculture Case Studies Compilation",
+          "Note-Making: Policy Integration Sheet (Agriculture + Economy)"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 3 – Indian Economy (Concepts, Policy, Growth) | Agriculture – Case Studies and Policy Integration",
+    "goal": "Develop a clear conceptual and analytical understanding of the Indian economy and integrate agricultural insights through policy-based case studies for applied UPSC answers."
+  }
+}
+,
+{
+  "week": 22,
+  "duration": "2026-03-22 to 2026-03-28",
+  "theme": "Economy – Infrastructure, Agriculture, and Inclusive Growth | Agriculture – Science, Technology, and Sustainable Innovation",
+  "days": [
+    {
+      "date": "2026-03-22",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Infrastructure – Energy, Ports, Roads, Airports, Railways: Government Initiatives and Challenges",
+          "Public–Private Partnerships (PPP) and Hybrid Models in Infrastructure"
+        ],
+        "Agriculture (1 hr)": [
+          "Precision Farming – Concept, Tools, and Techniques",
+          "Role of ICT, GPS, and Drones in Farm Management"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-23",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Investment Models – Public, Private, and Cooperative Models in Economic Development",
+          "Recent Initiatives: PM Gati Shakti, National Infrastructure Pipeline"
+        ],
+        "Agriculture (1 hr)": [
+          "Biotechnology in Agriculture – GM Crops, CRISPR, and Gene Editing",
+          "Biofertilizers and Biopesticides for Sustainable Agriculture"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-24",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Agriculture and Allied Sectors in Indian Economy – Share in GDP, Employment, and Exports",
+          "Agri-Market Reforms and Role of APMC and e-NAM"
+        ],
+        "Agriculture (1 hr)": [
+          "Sustainable Agriculture – Integrated Farming Systems and Organic Farming",
+          "Agroecology and Climate-Smart Practices"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-25",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Inclusive Growth – Concepts, Challenges, and Schemes",
+          "Skill India, Digital India, and Make in India – Economic Impacts"
+        ],
+        "Agriculture (1 hr)": [
+          "Renewable Energy in Agriculture – Solar Pumps, Bioenergy, and Circular Economy Models",
+          "Carbon Farming and Net-Zero Agriculture Concepts"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-26",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Government Schemes for Rural Development and Employment – MGNREGA, PMGSY, NRLM",
+          "Impact Assessment and Policy Effectiveness"
+        ],
+        "Agriculture (1 hr)": [
+          "Agri-Startups and Innovation Ecosystem – Agritech and FPO Models",
+          "AI and IoT in Agricultural Advisory Systems"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-27",
+      "topics": {
+        "Economy (2 hrs)": [
+          "External Sector – Balance of Payments, FDI/FII, and Trade Policy Framework",
+          "India’s Position in Global Economic Institutions (IMF, WTO, BRICS, G20)"
+        ],
+        "Agriculture (1 hr)": [
+          "Linkage of Technology and Policy – Biotechnology, GM Regulation, and Ethics",
+          "Indian Council of Agricultural Research (ICAR) Innovations"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-28",
+      "topics": {
+        "Economy (2 hrs)": [
+          "Weekly Revision – Infrastructure, Inclusive Growth, External Sector",
+          "Practice: 5 GS3 Descriptive Questions (Infra + Agri Economy)"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Agriculture Technology Integration",
+          "Make One ‘Agri-Tech Innovation Summary Sheet’"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 3 – Infrastructure, Inclusive Growth, and Agriculture Economy | Agriculture – Technology, Sustainability, and Innovation",
+    "goal": "Strengthen applied understanding of economic infrastructure and growth strategies while mastering agricultural technological innovations and sustainable practices for integrated answers across GS3 and Optional."
+  }
+}
+,
+{
+  "week": 23,
+  "duration": "2026-03-29 to 2026-04-04",
+  "theme": "Environment and Disaster Management | Agriculture–Environment Linkages and Climate Adaptation",
+  "days": [
+    {
+      "date": "2026-03-29",
+      "topics": {
+        "Environment (2 hrs)": [
+          "Ecosystems – Structure, Function, and Energy Flow",
+          "Ecological Pyramids, Food Chains, and Biogeochemical Cycles"
+        ],
+        "Agriculture (1 hr)": [
+          "Climate Change and Indian Agriculture – Impact on Productivity and Cropping Patterns",
+          "IPCC Findings and India’s NDC Commitments"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-30",
+      "topics": {
+        "Environment (2 hrs)": [
+          "Biodiversity – Types, Importance, and Threats",
+          "Biodiversity Hotspots and Conservation Efforts (In-situ, Ex-situ)"
+        ],
+        "Agriculture (1 hr)": [
+          "Conservation Agriculture – Minimum Tillage, Crop Residue, and Cover Crops",
+          "Agroforestry and Its Environmental Benefits"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-03-31",
+      "topics": {
+        "Environment (2 hrs)": [
+          "Environmental Pollution – Air, Water, Soil, Noise, and E-Waste",
+          "Environmental Impact Assessment (EIA) and Mitigation Strategies"
+        ],
+        "Agriculture (1 hr)": [
+          "Pollution Effects on Agriculture – Soil and Water Contamination",
+          "Organic Waste Recycling and Bio-composting"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-01",
+      "topics": {
+        "Environment (2 hrs)": [
+          "Climate Change – Causes, Consequences, and Global Efforts (UNFCCC, COP Summits, Kyoto, Paris)",
+          "India’s Climate Policies – National Action Plan on Climate Change (NAPCC)"
+        ],
+        "Agriculture (1 hr)": [
+          "Climate Smart Agriculture – Adaptation and Mitigation Practices",
+          "Role of Remote Sensing and GIS in Climate Monitoring"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-02",
+      "topics": {
+        "Environment (2 hrs)": [
+          "Disaster Management – Types, Vulnerability Mapping, and Disaster Risk Reduction Framework",
+          "Institutional Mechanisms – NDMA, NDRF, and SDRF"
+        ],
+        "Agriculture (1 hr)": [
+          "Disaster-Resilient Farming – Flood, Drought, and Cyclone Preparedness",
+          "Crop Insurance and Contingency Planning"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-03",
+      "topics": {
+        "Environment (2 hrs)": [
+          "Environmental Governance – Laws and Acts (EPA 1986, Forest Act, Biodiversity Act)",
+          "Green Finance and Sustainable Development Goals (SDGs)"
+        ],
+        "Agriculture (1 hr)": [
+          "Environmental Policies Related to Agriculture – PMFBY, PM-KUSUM, and Soil Health Mission",
+          "Carbon Credit Mechanism and Green Finance in Agriculture"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-04",
+      "topics": {
+        "Environment (2 hrs)": [
+          "Weekly Revision – Ecosystem, Biodiversity, Climate Change, and DM",
+          "Practice: PYQs and Essay Framework on Environment & Development"
+        ],
+        "Agriculture (1 hr)": [
+          "Weekly Revision – Agriculture–Environment Linkages",
+          "Make 1 Summary Sheet on Climate Smart and Conservation Agriculture"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 3 – Environment, Ecology, and Disaster Management | Agriculture – Environmental Linkages and Climate Adaptation",
+    "goal": "Develop comprehensive understanding of ecological and disaster frameworks while integrating agricultural adaptation and sustainability practices for GS3 and Optional overlap."
+  }
+}
+,
+{
+  "week": 24,
+  "duration": "2026-04-05 to 2026-04-11",
+  "theme": "Science & Technology and Internal Security | Ethics, Integrity and Aptitude (GS Paper 4)",
+  "days": [
+    {
+      "date": "2026-04-05",
+      "topics": {
+        "Science & Tech (2 hrs)": [
+          "Space Technology – ISRO Missions, Gaganyaan, Chandrayaan-3, and Private Sector Role",
+          "Applications of Space Technology in Agriculture, Weather Forecasting, and Disaster Management"
+        ],
+        "Ethics (1 hr)": [
+          "Ethics and Human Interface – Essence, Determinants, and Consequences of Ethics in Human Actions",
+          "Role of Family, Society, and Educational Institutions in Inculcating Values"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-06",
+      "topics": {
+        "Science & Tech (2 hrs)": [
+          "Biotechnology – Genetic Engineering, Gene Therapy, CRISPR, and Ethical Concerns",
+          "Applications in Medicine, Agriculture, and Environmental Management"
+        ],
+        "Ethics (1 hr)": [
+          "Attitude – Content, Structure, and Function",
+          "Moral and Political Attitudes; Social Influence and Persuasion"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-07",
+      "topics": {
+        "Science & Tech (2 hrs)": [
+          "ICT and Emerging Technologies – AI, IoT, 5G, Blockchain, and Quantum Computing",
+          "Cybersecurity and Data Protection in Governance"
+        ],
+        "Ethics (1 hr)": [
+          "Aptitude and Foundational Values for Civil Service – Integrity, Impartiality, Objectivity",
+          "Non-Partisanship and Tolerance"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-08",
+      "topics": {
+        "Science & Tech (2 hrs)": [
+          "Defense and Nuclear Technology – DRDO Innovations, Indigenous Weapon Systems, Missile Programs",
+          "India’s Cyber and Maritime Security"
+        ],
+        "Ethics (1 hr)": [
+          "Emotional Intelligence – Concepts, Benefits, and Application in Administration",
+          "Case Examples on EI in Civil Services"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-09",
+      "topics": {
+        "Science & Tech (2 hrs)": [
+          "Energy and Environment Interface – Renewable Energy, Hydrogen Mission, Carbon Capture",
+          "Government Initiatives: National Solar Mission, Biofuel Policy"
+        ],
+        "Ethics (1 hr)": [
+          "Contributions of Moral Thinkers and Philosophers (Indian & Western)",
+          "Gandhi, Aristotle, Kant, and John Rawls – Key Ethical Concepts"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-10",
+      "topics": {
+        "Science & Tech (2 hrs)": [
+          "Internal Security – Terrorism, Money Laundering, and Cybercrime",
+          "Border Management, Role of Security Agencies, and Modern Challenges"
+        ],
+        "Ethics (1 hr)": [
+          "Public/Civil Service Values – Accountability, Transparency, and Probity in Governance",
+          "Code of Conduct and Citizen’s Charter"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-11",
+      "topics": {
+        "Science & Tech (2 hrs)": [
+          "Weekly Revision – S&T + Internal Security",
+          "Practice: GS3 PYQs (Technology & Security Topics)"
+        ],
+        "Ethics (1 hr)": [
+          "Weekly Revision – Ethics Theory + Case Studies",
+          "Write 2 Case Study Answers on Dilemma and Integrity"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 3 – Science, Technology and Security | GS Paper 4 – Ethics and Integrity",
+    "goal": "Master emerging technologies and their policy implications while developing ethical reasoning, value-based decision making, and applied case study writing for GS4."
+  }
+}
+,
+{
+  "week": 25,
+  "duration": "2026-04-12 to 2026-04-18",
+  "theme": "Ethics Case Studies and Essay Paper Integration | Final Writing and Reflection Practice",
+  "days": [
+    {
+      "date": "2026-04-12",
+      "topics": {
+        "Ethics (2 hrs)": [
+          "Case Studies on Ethical Dilemmas – Corruption, Resource Allocation, Whistleblowing",
+          "Techniques to Approach Case Studies (Stakeholder Mapping + Decision Framework)"
+        ],
+        "Essay (1 hr)": [
+          "Essay Topic Practice 1 – 'Values Define the Destiny of a Nation'",
+          "Brainstorming and Structure Building"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-13",
+      "topics": {
+        "Ethics (2 hrs)": [
+          "Case Studies – Conflict of Interest, Public Accountability, and Governance Ethics",
+          "Role of Integrity and Objectivity in Administration"
+        ],
+        "Essay (1 hr)": [
+          "Essay Topic Practice 2 – 'Technology and Humanity: Balancing Progress with Ethics'",
+          "Paragraph Linking and Example Integration"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-14",
+      "topics": {
+        "Ethics (2 hrs)": [
+          "Case Studies on Disaster Management, Law Enforcement, and Political Neutrality",
+          "Application of Emotional Intelligence and Ethical Decision Models"
+        ],
+        "Essay (1 hr)": [
+          "Essay Topic Practice 3 – 'Agriculture is the Soul of Indian Economy'",
+          "Data + Quote Integration Practice"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-15",
+      "topics": {
+        "Ethics (2 hrs)": [
+          "Moral Thinkers in Case Study Framing – Gandhi, Kant, and Rawls Applications",
+          "How to Quote Thinkers in GS4 Answers"
+        ],
+        "Essay (1 hr)": [
+          "Essay Topic Practice 4 – 'Environment and Economy: Competing or Complementary?'",
+          "Thesis–Antithesis–Synthesis Method Practice"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-16",
+      "topics": {
+        "Ethics (2 hrs)": [
+          "Public/Civil Service Values and Ethics in Governance – Real-Life Examples",
+          "Case Compilation – Probity, Transparency, and Accountability"
+        ],
+        "Essay (1 hr)": [
+          "Essay Topic Practice 5 – 'India’s Growth is Rooted in Inclusivity'",
+          "Peer Review and Self-Evaluation Based on UPSC Rubric"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-17",
+      "topics": {
+        "Ethics (2 hrs)": [
+          "Mock GS4 Case Study Paper – 6 Case Studies (3 Hours)",
+          "Post-Test Discussion: Approach, Ethics Integration, Time Management"
+        ],
+        "Essay (1 hr)": [
+          "Essay Topic Practice 6 – 'Science Without Humanity is a Menace'",
+          "Time-Bound Essay Writing Simulation (90 minutes)"
+        ]
+      },
+      "weight": 8
+    },
+    {
+      "date": "2026-04-18",
+      "topics": {
+        "Ethics (2 hrs)": [
+          "Weekly Revision – Summary of Thinkers, Frameworks, and Ethical Concepts",
+          "Create ‘Ethics Revision Sheet’ (2 pages per theme)"
+        ],
+        "Essay (1 hr)": [
+          "Weekly Revision – Essay Outlines and Theme Mapping",
+          "Prepare 5 Core Essay Frameworks for Final Exam"
+        ]
+      },
+      "weight": 7
+    }
+  ],
+  "week_summary": {
+    "total_weight": 55,
+    "focus_area": "GS Paper 4 – Ethics Case Studies and Moral Reasoning | Essay Paper – Thematic and Applied Practice",
+    "goal": "Develop confident, analytical, and value-based writing through structured case studies and thematic essays, ensuring readiness for high-quality expression in Mains answers."
+  }
+}
+,
+{
+  "week": 26,
+  "duration": "2026-04-19 to 2026-04-24",
+  "theme": "Final Comprehensive Revision and Exam Simulation | GS 1–4 + Agriculture Consolidation",
+  "days": [
+    {
+      "date": "2026-04-19",
+      "topics": {
+        "Morning (2 hrs)": [
+          "GS Paper 1 – Quick Revision: History, Geography, Art & Culture",
+          "Map Practice and Timeline Sheets"
+        ],
+        "Evening (1 hr)": [
+          "Agriculture Paper I – Ecology, Agronomy, Soil Science Recap",
+          "Mind-Map Revision + PYQ Snap Review"
+        ]
+      },
+      "weight": 9
+    },
+    {
+      "date": "2026-04-20",
+      "topics": {
+        "Morning (2 hrs)": [
+          "GS Paper 2 – Polity & Governance Revision",
+          "Important Articles, Committees, and Case Studies"
+        ],
+        "Evening (1 hr)": [
+          "Agriculture Paper II – Plant Breeding, Physiology, and Protection",
+          "1-Hour Mock Practice (3 Short Qs + 1 Long Q)"
+        ]
+      },
+      "weight": 9
+    },
+    {
+      "date": "2026-04-21",
+      "topics": {
+        "Morning (2 hrs)": [
+          "GS Paper 3 – Economy, Environment, S&T, Security",
+          "Schemes + Data + Key Concepts Recap"
+        ],
+        "Evening (1 hr)": [
+          "Integrated GS3 + Agri Practice: Food Security, Climate Change, Sustainable Growth",
+          "Model Answer Re-Write Session"
+        ]
+      },
+      "weight": 9
+    },
+    {
+      "date": "2026-04-22",
+      "topics": {
+        "Morning (2 hrs)": [
+          "GS Paper 4 – Ethics & Integrity Quick Notes",
+          "Thinkers, Values, and Case Study Frameworks"
+        ],
+        "Evening (1 hr)": [
+          "Essay Paper – Outline Revision of 5 Core Themes",
+          "Practice: 1 Essay in 90 mins"
+        ]
+      },
+      "weight": 9
+    },
+    {
+      "date": "2026-04-23",
+      "topics": {
+        "Morning (2 hrs)": [
+          "Full-Length GS Mock 1 (Paper 1 & 2 Back-to-Back)",
+          "Time Management and Presentation Review"
+        ],
+        "Evening (1 hr)": [
+          "Optional Mock 1 – Agriculture Paper I (3 Hours)",
+          "Post-Test Reflection and Note Correction"
+        ]
+      },
+      "weight": 10
+    },
+    {
+      "date": "2026-04-24",
+      "topics": {
+        "Morning (2 hrs)": [
+          "Full-Length GS Mock 2 (Paper 3 & 4 Back-to-Back)",
+          "Evaluate Weak Topics + Final Adjustments"
+        ],
+        "Evening (1 hr)": [
+          "Optional Mock 2 – Agriculture Paper II (3 Hours)",
+          "Evening Reflection: Exam Strategy, Time Split, and Calm Focus"
+        ]
+      },
+      "weight": 10
+    }
+  ],
+  "week_summary": {
+    "total_weight": 56,
+    "focus_area": "Final Week – GS1–4 Full Revision | Agriculture Optional Consolidation | Mock Simulation",
+    "goal": "Achieve recall fluency, refine time management, and build exam composure through full-length mock practice and high-yield summary revision across GS and Optional."
+  }
+}
+]

@@ -1,0 +1,1149 @@
+[
+    {
+  "week": 1,
+  "duration": "2025-10-27 to 2025-11-02",
+  "theme": "Complete Paper 2 Unit 1 (1.1–1.7) and Paper 1 Unit 1 overview",
+  "focus": {
+    "paper1": "Unit 1 – Teaching Aptitude (1.1–1.3)",
+    "paper2": "Unit 1 – Discrete Structures and Optimization (1.1–1.7)"
+  },
+  "days": [
+    {
+      "date": "2025-10-27",
+      "topics": {
+        "paper1": ["1.1.1 Meaning & Concept of Teaching", "1.1.2 Objectives of Teaching"],
+        "paper2": ["1.1.1 Propositional Logic", "1.1.2 Predicate Logic", "1.1.3 Propositional Equivalences"]
+      },
+      "tasks": [
+        { "task": "Study concept/objectives of teaching with classroom examples", "weight": 2 },
+        { "task": "Learn propositional & predicate logic syntax; draw truth tables", "weight": 3 },
+        { "task": "Solve 10 MCQs on logical equivalence", "weight": 2 },
+        { "task": "Make a one-page logic connectives chart", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-10-28",
+      "topics": {
+        "paper1": ["1.1.3 Levels of Teaching", "1.1.4 Characteristics of Teaching"],
+        "paper2": ["1.1.4 Normal Forms (CNF, DNF)", "1.1.5 Predicates & Quantifiers", "1.1.6 Nested Quantifiers", "1.1.7 Rules of Inference"]
+      },
+      "tasks": [
+        { "task": "Prepare table for levels of teaching (memory, understanding, reflective)", "weight": 2 },
+        { "task": "Practice CNF/DNF conversion for 5 statements", "weight": 2 },
+        { "task": "Translate 5 quantified statements into logic form", "weight": 2 },
+        { "task": "Work 3 inference proofs (modus ponens, etc.)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-10-29",
+      "topics": {
+        "paper1": ["1.1.5 Basic Requirements of Effective Teaching", "1.2.1 Characteristics of Adolescent Learners"],
+        "paper2": ["1.2.1 Set Operations", "1.2.2 Relations & Representation", "1.2.3 Equivalence Relations", "1.2.4 Partial Ordering"]
+      },
+      "tasks": [
+        { "task": "Note 5 effective teaching elements (planning, communication, evaluation, etc.)", "weight": 2 },
+        { "task": "Practice 10 set-operation problems (Venn diagrams)", "weight": 2 },
+        { "task": "Draw relation graphs and identify reflexive/symmetric/transitive properties", "weight": 2 },
+        { "task": "Solve 5 partial-order/Hasse diagram questions", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-10-30",
+      "topics": {
+        "paper1": ["1.2.2 Characteristics of Adult Learners", "1.2.3 Academic Characteristics"],
+        "paper2": ["1.3.1 Basics of Counting", "1.3.2 Pigeonhole Principle", "1.3.3 Permutations & Combinations", "1.3.4 Inclusion–Exclusion Principle"]
+      },
+      "tasks": [
+        { "task": "Compare adolescent vs adult learner traits (motivation, experience, style)", "weight": 2 },
+        { "task": "Solve 10 counting/pigeonhole problems", "weight": 2 },
+        { "task": "Practice 10 permutation & combination numericals", "weight": 2 },
+        { "task": "Apply inclusion–exclusion principle to 3 sample problems", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-10-31",
+      "topics": {
+        "paper1": ["1.2.4 Social & Emotional Characteristics", "1.3.1 Teacher-Related Factors"],
+        "paper2": ["1.3.5 Mathematical Induction", "1.3.6 Probability Basics", "1.3.7 Bayes’ Theorem", "1.4.1 Graph Terminology (Intro)"]
+      },
+      "tasks": [
+        { "task": "Write brief notes on social & emotional learner needs", "weight": 2 },
+        { "task": "Prove 2 statements by induction; solve 5 probability questions", "weight": 3 },
+        { "task": "Apply Bayes’ theorem to 3 examples", "weight": 2 },
+        { "task": "Learn graph basics – vertex, edge, degree, adjacency", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-01",
+      "topics": {
+        "paper1": ["1.3.2 Learner-Related Factors", "1.3.3 Support Material", "1.3.4 Instructional Facilities"],
+        "paper2": ["1.4 Graph Theory (Euler, Hamilton, Trees)", "1.5 Optimization Concepts", "1.6 Linear Programming (Formulation)", "1.7 Duality Principle"]
+      },
+      "tasks": [
+        { "task": "List learner/institutional factors influencing teaching", "weight": 2 },
+        { "task": "Study Euler/Hamilton paths and tree properties; solve 3 examples", "weight": 2 },
+        { "task": "Understand optimization problem structure & LPP formulation", "weight": 2 },
+        { "task": "Study duality concept with one numerical example", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-02",
+      "day_type": "Revision & Practice",
+      "topics": {
+        "paper1": ["Review Unit 1 (1.1–1.3)"],
+        "paper2": ["Full Unit 1 (1.1–1.7) Review + Mock Practice"]
+      },
+      "tasks": [
+        { "task": "Morning: Revise all notes (logic, sets, counting, graphs, optimization)", "weight": 3 },
+        { "task": "Attempt 40 MCQs (10 Paper 1 + 30 Paper 2)", "weight": 3 },
+        { "task": "Create summary sheet (logic formulas, set laws, probability & LPP)", "weight": 2 },
+        { "task": "Reflection: list weak topics for Week 2 brush-up", "weight": 1 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 57,
+    "marks_covered": { "paper1": 5, "paper2": 20 },
+    "week_goal": "Finish entire Paper 2 Unit 1 (1.1–1.7) and Paper 1 core topics with concept clarity, notes, and 80+ practice problems before revision day."
+  }
+}
+,
+{
+  "week": 2,
+  "duration": "2025-11-03 to 2025-11-09",
+  "theme": "Research Aptitude and Computer System Architecture",
+  "focus": {
+    "paper1": "Unit 2 – Research Aptitude (2.1 Research Concepts, 2.2 Types & Methods, 2.3 Steps of Research)",
+    "paper2": "Unit 2 – Computer System Architecture (2.1 Digital Logic Circuits → 2.5 Programming the Basic Computer)"
+  },
+  "days": [
+    {
+      "date": "2025-11-03",
+      "topics": {
+        "paper1": ["2.1.1 Meaning & Definition of Research", "2.1.2 Objectives of Research"],
+        "paper2": ["2.1.1 Digital Computers", "2.1.2 Logic Gates", "2.1.3 Boolean Algebra"]
+      },
+      "tasks": [
+        { "task": "Understand research definitions; list 3 examples from CS research", "weight": 2 },
+        { "task": "Draw logic gates & write truth tables", "weight": 2 },
+        { "task": "Simplify 5 Boolean expressions", "weight": 2 },
+        { "task": "Solve 10 MCQs on logic gates", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-04",
+      "topics": {
+        "paper1": ["2.1.3 Characteristics of Research", "2.1.4 Types of Research"],
+        "paper2": ["2.1.4 K-Map Simplification", "2.1.5 Combinational Circuits", "2.1.6 Flip-Flops"]
+      },
+      "tasks": [
+        { "task": "Make notes comparing qualitative & quantitative research", "weight": 2 },
+        { "task": "Practice 5 K-Map problems (3- & 4-variable)", "weight": 3 },
+        { "task": "Draw SR, JK, D, T flip-flop circuits", "weight": 2 },
+        { "task": "Attempt 10 MCQs on Boolean/K-Map", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-05",
+      "topics": {
+        "paper1": ["2.1.5 Positivism and Post-Positivism", "2.2.1 Experimental Research"],
+        "paper2": ["2.1.7 Sequential Circuits", "2.1.8 Registers & Counters"]
+      },
+      "tasks": [
+        { "task": "Write short note on positivist vs post-positivist research", "weight": 2 },
+        { "task": "Draw sequential circuit diagram & timing table", "weight": 2 },
+        { "task": "Practice register and counter design (2 examples)", "weight": 2 },
+        { "task": "Solve 10 architecture MCQs", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-06",
+      "topics": {
+        "paper1": ["2.2.2 Descriptive, Historical & Qualitative Research"],
+        "paper2": ["2.2.1 Data Types", "2.2.2 Number Systems & Conversion", "2.2.3 Complements"]
+      },
+      "tasks": [
+        { "task": "Compare descriptive, historical & qualitative research with examples", "weight": 2 },
+        { "task": "Convert 10 numbers across binary, octal, decimal, hex", "weight": 3 },
+        { "task": "Practice 1’s & 2’s complement subtraction", "weight": 2 },
+        { "task": "Attempt 10 conversion MCQs", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-07",
+      "topics": {
+        "paper1": ["2.2.4 Quantitative Research", "2.2.5 Mixed Method Research", "2.3.1 Identifying Research Problem"],
+        "paper2": ["2.2.4 Fixed & Floating-Point Representation", "2.2.6 Error Detection Codes"]
+      },
+      "tasks": [
+        { "task": "Write distinction: quantitative vs mixed-method research", "weight": 2 },
+        { "task": "Study IEEE-754 floating point format", "weight": 2 },
+        { "task": "Solve parity & Hamming code problems", "weight": 2 },
+        { "task": "Draft one research problem statement (for practice)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-08",
+      "topics": {
+        "paper1": ["2.3.2 Review of Literature", "2.3.3 Formulation of Hypothesis", "2.3.4 Research Design"],
+        "paper2": ["2.3.1 Register Transfer Language", "2.3.3 Arithmetic Microoperations", "2.3.4 Logic Microoperations", "2.3.5 Shift Microoperations"]
+      },
+      "tasks": [
+        { "task": "List steps in literature review; identify credible sources", "weight": 2 },
+        { "task": "Formulate null & alternative hypothesis examples", "weight": 2 },
+        { "task": "Write RTL expressions for arithmetic & logic microoperations", "weight": 3 },
+        { "task": "Solve 5 microoperation MCQs", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-09",
+      "day_type": "Revision & Practice",
+      "topics": {
+        "paper1": ["Review Unit 2 (2.1 → 2.3)"],
+        "paper2": ["Revise Unit 2 (2.1 → 2.5)"]
+      },
+      "tasks": [
+        { "task": "Revise complete research process & architecture diagrams", "weight": 3 },
+        { "task": "Attempt 40 MCQs (15 Research + 25 Architecture)", "weight": 3 },
+        { "task": "Summarize CPU cycle, instruction format & research steps on 1 page", "weight": 2 },
+        { "task": "Reflect: identify weak areas for Week 3 brush-up", "weight": 1 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 57,
+    "marks_covered": { "paper1": 5, "paper2": 20 },
+    "week_goal": "Finish full Paper 2 Unit 2 and Paper 1 Unit 2 (2.1–2.3) with circuit practice, research process clarity, and 80 MCQs solved."
+  }
+}
+,
+{
+  "week": 3,
+  "duration": "2025-11-10 to 2025-11-16",
+  "theme": "Programming Languages, OOP, and Comprehension Skills",
+  "focus": {
+    "paper1": "Unit 3 – Comprehension (3.1 Reading Comprehension, 3.2 Passage Analysis, 3.3 Question Types, 3.4 Answering Techniques)",
+    "paper2": "Unit 3 – Programming Languages and Computer Graphics (3.1 Language Design, 3.2 Data Types, 3.3 C Programming, 3.4 OOP, 3.5 C++, 3.6 Web Programming, 3.7 Computer Graphics)"
+  },
+  "days": [
+    {
+      "date": "2025-11-10",
+      "topics": {
+        "paper1": ["3.1.1 Concept & Purpose of Comprehension", "3.1.2 Types of Reading – Skimming, Scanning, Intensive, Extensive"],
+        "paper2": ["3.1.1 Programming Language Concepts", "3.1.2 Paradigms (Procedural, Object-Oriented, Functional)"]
+      },
+      "tasks": [
+        { "task": "Practice 2 comprehension passages for tone and main idea", "weight": 2 },
+        { "task": "Study paradigms and write 3 examples per type", "weight": 3 },
+        { "task": "Summarize reading styles (skimming vs scanning) in 5 bullet points", "weight": 2 },
+        { "task": "Solve 5 MCQs on programming paradigms", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-11",
+      "topics": {
+        "paper1": ["3.2.1 Structure of a Passage", "3.2.2 Drawing Inferences and Conclusions"],
+        "paper2": ["3.1.3 Language Translation Stages", "3.2.1 Data Types & Objects", "3.2.2 Composite Types"]
+      },
+      "tasks": [
+        { "task": "Analyze 2 short passages: main idea, supporting details", "weight": 2 },
+        { "task": "Explain compilation stages (lexical, syntax, semantic, code gen)", "weight": 3 },
+        { "task": "Practice coding using scalar & composite data types", "weight": 2 },
+        { "task": "Solve 10 MCQs (inference & data types)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-12",
+      "topics": {
+        "paper1": ["3.2.3 Recognizing Relationships Between Ideas", "3.2.4 Distinguishing Facts from Opinions"],
+        "paper2": ["3.3.1 Tokens", "3.3.2 Identifiers", "3.3.3 Data Types in C", "3.3.4 Control Statements"]
+      },
+      "tasks": [
+        { "task": "Practice 5 factual vs opinion-based passage questions", "weight": 2 },
+        { "task": "Write 5 small C programs using control structures", "weight": 3 },
+        { "task": "Make notes on tokens and identifiers in C", "weight": 2 },
+        { "task": "Solve 10 MCQs (fact/inference + C programming)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-13",
+      "topics": {
+        "paper1": ["3.3.1 Factual Questions", "3.3.2 Inferential Questions", "3.3.3 Vocabulary-Based Questions"],
+        "paper2": ["3.4.1 Class & Object", "3.4.2 Inheritance", "3.4.4 Encapsulation", "3.4.5 Polymorphism"]
+      },
+      "tasks": [
+        { "task": "Solve 2 passages with factual & inferential question sets", "weight": 2 },
+        { "task": "Code 3 OOP examples demonstrating inheritance & encapsulation", "weight": 3 },
+        { "task": "Write 3 C++ snippets for polymorphism (overloading, overriding)", "weight": 2 },
+        { "task": "Attempt 10 OOP + vocabulary MCQs", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-14",
+      "topics": {
+        "paper1": ["3.3.4 Analytical Questions", "3.4.1 Strategies for Quick Reading", "3.4.3 Time Management During Reading"],
+        "paper2": ["3.5.1 Tokens in C++", "3.5.2 Identifiers & Operators", "3.5.3 Functions & Parameter Passing"]
+      },
+      "tasks": [
+        { "task": "Attempt analytical passage questions (reasoning-based)", "weight": 2 },
+        { "task": "Practice 3 function-based C++ codes (parameter passing)", "weight": 3 },
+        { "task": "Create list of C++ operators & examples", "weight": 2 },
+        { "task": "Solve 10 comprehension + C++ MCQs", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-15",
+      "topics": {
+        "paper1": ["3.4.4 Eliminating Distractors in MCQs", "3.4.5 Developing Critical Reading Skills"],
+        "paper2": ["3.6.1 HTML Basics", "3.6.4 Scripting Languages (JavaScript)", "3.7.1 Graphics – Points & Lines", "3.7.2 Line Drawing Algorithms"]
+      },
+      "tasks": [
+        { "task": "Practice 10 tricky comprehension MCQs (focus on distractors)", "weight": 2 },
+        { "task": "Build small webpage using HTML + JavaScript", "weight": 3 },
+        { "task": "Implement line-drawing algorithm (Bresenham or DDA)", "weight": 2 },
+        { "task": "Revise graphics pipeline overview", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-16",
+      "day_type": "Revision & Practice",
+      "topics": {
+        "paper1": ["Review Unit 3 (Comprehension)"],
+        "paper2": ["Revise Unit 3 (Programming & Graphics)"]
+      },
+      "tasks": [
+        { "task": "Morning: revise all notes (Paper 1 + Paper 2 Unit 3)", "weight": 3 },
+        { "task": "Attempt 40 MCQs (15 comprehension + 25 programming)", "weight": 3 },
+        { "task": "Create summary chart (C vs C++ vs OOP features)", "weight": 2 },
+        { "task": "Reflect: note weak areas for Week 4", "weight": 1 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 57,
+    "marks_covered": { "paper1": 5, "paper2": 20 },
+    "week_goal": "Finish Paper 2 Unit 3 (Programming & Graphics) and Paper 1 Unit 3 (Comprehension) with coding examples, note summaries, and 80+ MCQs."
+  }
+}
+,
+{
+  "week": 3,
+  "duration": "2025-11-10 to 2025-11-16",
+  "theme": "Programming Languages, OOP, and Comprehension Skills",
+  "focus": {
+    "paper1": "Unit 3 – Comprehension (3.1 Reading Comprehension, 3.2 Passage Analysis, 3.3 Question Types, 3.4 Answering Techniques)",
+    "paper2": "Unit 3 – Programming Languages and Computer Graphics (3.1 Language Design, 3.2 Data Types, 3.3 C Programming, 3.4 OOP, 3.5 C++, 3.6 Web Programming, 3.7 Computer Graphics)"
+  },
+  "days": [
+    {
+      "date": "2025-11-10",
+      "topics": {
+        "paper1": ["3.1.1 Concept & Purpose of Comprehension", "3.1.2 Types of Reading – Skimming, Scanning, Intensive, Extensive"],
+        "paper2": ["3.1.1 Programming Language Concepts", "3.1.2 Paradigms (Procedural, Object-Oriented, Functional)"]
+      },
+      "tasks": [
+        { "task": "Practice 2 comprehension passages for tone and main idea", "weight": 2 },
+        { "task": "Study paradigms and write 3 examples per type", "weight": 3 },
+        { "task": "Summarize reading styles (skimming vs scanning) in 5 bullet points", "weight": 2 },
+        { "task": "Solve 5 MCQs on programming paradigms", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-11",
+      "topics": {
+        "paper1": ["3.2.1 Structure of a Passage", "3.2.2 Drawing Inferences and Conclusions"],
+        "paper2": ["3.1.3 Language Translation Stages", "3.2.1 Data Types & Objects", "3.2.2 Composite Types"]
+      },
+      "tasks": [
+        { "task": "Analyze 2 short passages: main idea, supporting details", "weight": 2 },
+        { "task": "Explain compilation stages (lexical, syntax, semantic, code gen)", "weight": 3 },
+        { "task": "Practice coding using scalar & composite data types", "weight": 2 },
+        { "task": "Solve 10 MCQs (inference & data types)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-12",
+      "topics": {
+        "paper1": ["3.2.3 Recognizing Relationships Between Ideas", "3.2.4 Distinguishing Facts from Opinions"],
+        "paper2": ["3.3.1 Tokens", "3.3.2 Identifiers", "3.3.3 Data Types in C", "3.3.4 Control Statements"]
+      },
+      "tasks": [
+        { "task": "Practice 5 factual vs opinion-based passage questions", "weight": 2 },
+        { "task": "Write 5 small C programs using control structures", "weight": 3 },
+        { "task": "Make notes on tokens and identifiers in C", "weight": 2 },
+        { "task": "Solve 10 MCQs (fact/inference + C programming)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-13",
+      "topics": {
+        "paper1": ["3.3.1 Factual Questions", "3.3.2 Inferential Questions", "3.3.3 Vocabulary-Based Questions"],
+        "paper2": ["3.4.1 Class & Object", "3.4.2 Inheritance", "3.4.4 Encapsulation", "3.4.5 Polymorphism"]
+      },
+      "tasks": [
+        { "task": "Solve 2 passages with factual & inferential question sets", "weight": 2 },
+        { "task": "Code 3 OOP examples demonstrating inheritance & encapsulation", "weight": 3 },
+        { "task": "Write 3 C++ snippets for polymorphism (overloading, overriding)", "weight": 2 },
+        { "task": "Attempt 10 OOP + vocabulary MCQs", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-14",
+      "topics": {
+        "paper1": ["3.3.4 Analytical Questions", "3.4.1 Strategies for Quick Reading", "3.4.3 Time Management During Reading"],
+        "paper2": ["3.5.1 Tokens in C++", "3.5.2 Identifiers & Operators", "3.5.3 Functions & Parameter Passing"]
+      },
+      "tasks": [
+        { "task": "Attempt analytical passage questions (reasoning-based)", "weight": 2 },
+        { "task": "Practice 3 function-based C++ codes (parameter passing)", "weight": 3 },
+        { "task": "Create list of C++ operators & examples", "weight": 2 },
+        { "task": "Solve 10 comprehension + C++ MCQs", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-15",
+      "topics": {
+        "paper1": ["3.4.4 Eliminating Distractors in MCQs", "3.4.5 Developing Critical Reading Skills"],
+        "paper2": ["3.6.1 HTML Basics", "3.6.4 Scripting Languages (JavaScript)", "3.7.1 Graphics – Points & Lines", "3.7.2 Line Drawing Algorithms"]
+      },
+      "tasks": [
+        { "task": "Practice 10 tricky comprehension MCQs (focus on distractors)", "weight": 2 },
+        { "task": "Build small webpage using HTML + JavaScript", "weight": 3 },
+        { "task": "Implement line-drawing algorithm (Bresenham or DDA)", "weight": 2 },
+        { "task": "Revise graphics pipeline overview", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-11-16",
+      "day_type": "Revision & Practice",
+      "topics": {
+        "paper1": ["Review Unit 3 (Comprehension)"],
+        "paper2": ["Revise Unit 3 (Programming & Graphics)"]
+      },
+      "tasks": [
+        { "task": "Morning: revise all notes (Paper 1 + Paper 2 Unit 3)", "weight": 3 },
+        { "task": "Attempt 40 MCQs (15 comprehension + 25 programming)", "weight": 3 },
+        { "task": "Create summary chart (C vs C++ vs OOP features)", "weight": 2 },
+        { "task": "Reflect: note weak areas for Week 4", "weight": 1 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 57,
+    "marks_covered": { "paper1": 5, "paper2": 20 },
+    "week_goal": "Finish Paper 2 Unit 3 (Programming & Graphics) and Paper 1 Unit 3 (Comprehension) with coding examples, note summaries, and 80+ MCQs."
+  }
+}
+,
+{
+  "week": 4,
+  "duration": "2025-11-17 to 2025-11-23",
+  "theme": "Revision and Practice – Units 1–3 Consolidation",
+  "focus": {
+    "paper1": "Units 1–3 (Teaching Aptitude, Research Aptitude, Comprehension)",
+    "paper2": "Units 1–3 (Discrete Structures, Computer Architecture, Programming Languages & Graphics)"
+  },
+  "days": [
+    {
+      "date": "2025-11-17",
+      "topics": {
+        "paper1": ["Unit 1 Revision – Teaching Concepts & Learner Characteristics"],
+        "paper2": ["Unit 1 Revision – Logic, Sets, Counting, Probability"]
+      },
+      "tasks": [
+        { "task": "Re-read short notes; make mind map of Unit 1 topics", "weight": 2 },
+        { "task": "Solve 20 MCQs on logic & sets", "weight": 2 },
+        { "task": "Attempt 10 MCQs on Teaching Aptitude", "weight": 1 },
+        { "task": "Summarize 5 problem-types you often miss", "weight": 1 }
+      ],
+      "total_weight": 6
+    },
+    {
+      "date": "2025-11-18",
+      "topics": {
+        "paper1": ["Unit 2 Revision – Research Concepts & Steps"],
+        "paper2": ["Unit 2 Revision – Logic Circuits, Data Representation, Microoperations"]
+      },
+      "tasks": [
+        { "task": "Review notes on research design and hypothesis writing", "weight": 2 },
+        { "task": "Solve 15 questions on Boolean & K-Map simplification", "weight": 2 },
+        { "task": "Draw CPU organization & label main components", "weight": 1 },
+        { "task": "Attempt 10 Research Aptitude MCQs", "weight": 1 }
+      ],
+      "total_weight": 6
+    },
+    {
+      "date": "2025-11-19",
+      "topics": {
+        "paper1": ["Unit 3 Revision – Comprehension Practice"],
+        "paper2": ["Unit 3 – C & C++ Concepts, OOP Principles"]
+      },
+      "tasks": [
+        { "task": "Attempt 3 reading passages (15 questions total)", "weight": 2 },
+        { "task": "Solve 10 C/C++ MCQs", "weight": 2 },
+        { "task": "Write 2 short OOP program snippets for inheritance/polymorphism", "weight": 2 },
+        { "task": "Note 5 OOP tricks from previous papers", "weight": 1 }
+      ],
+      "total_weight": 7
+    },
+    {
+      "date": "2025-11-20",
+      "topics": {
+        "paper1": ["Mixed Practice – Units 1 & 2"],
+        "paper2": ["Mixed Practice – Units 1 & 2"]
+      },
+      "tasks": [
+        { "task": "Solve combined 40 MCQs (15 Paper1 + 25 Paper2)", "weight": 3 },
+        { "task": "Time yourself: 45 minutes mock test simulation", "weight": 2 },
+        { "task": "Analyze mistakes and tag weak areas in tracker", "weight": 1 }
+      ],
+      "total_weight": 6
+    },
+    {
+      "date": "2025-11-21",
+      "topics": {
+        "paper1": ["Unit 3 Advanced Passage Drills"],
+        "paper2": ["Programming + Graphics Numericals & Concept Review"]
+      },
+      "tasks": [
+        { "task": "Attempt 2 analytical passages with timer (15 min each)", "weight": 2 },
+        { "task": "Revise line-drawing & pipeline algorithms", "weight": 2 },
+        { "task": "Solve 5 MCQs on graphics + OOP", "weight": 1 },
+        { "task": "Summarize notes for C vs C++ differences", "weight": 1 }
+      ],
+      "total_weight": 6
+    },
+    {
+      "date": "2025-11-22",
+      "topics": {
+        "paper1": ["Mini Mock 1 – 25 Questions (Units 1–3)"],
+        "paper2": ["Mini Mock 1 – 50 Questions (Units 1–3)"]
+      },
+      "tasks": [
+        { "task": "Take full mock test (75 Qs, 90 min limit)", "weight": 3 },
+        { "task": "Review incorrect answers and note topics to revisit", "weight": 2 },
+        { "task": "Update progress tracker (accuracy %, time per Q)", "weight": 1 }
+      ],
+      "total_weight": 6
+    },
+    {
+      "date": "2025-11-23",
+      "day_type": "Full Revision & Reflection",
+      "tasks": [
+        { "task": "Revise summary sheets for Units 1–3 (P1 + P2)", "weight": 3 },
+        { "task": "Attempt Grand Mock (100 Qs: Paper1×30, Paper2×70)", "weight": 3 },
+        { "task": "Analyze score & time pattern; log improvements", "weight": 2 },
+        { "task": "Write reflection journal: what improved and what to focus next week", "weight": 1 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 46,
+    "marks_covered": { "paper1": 10, "paper2": 20 },
+    "week_goal": "Consolidate Units 1–3 for both papers through mock tests, targeted MCQ practice, and concept reinforcement. Build speed and accuracy for next content block."
+  }
+}
+,
+{
+  "week": 6,
+  "duration": "2025-12-01 to 2025-12-07",
+  "theme": "Operating System and Mathematical Reasoning",
+  "focus": {
+    "paper1": "Unit 5 – Mathematical Reasoning & Aptitude (5.1–5.5)",
+    "paper2": "Unit 5 – Operating System (5.1–5.7)"
+  },
+  "days": [
+    {
+      "date": "2025-12-01",
+      "topics": {
+        "paper1": ["5.1.1 Types of Reasoning", "5.1.3 Inductive & Deductive Reasoning"],
+        "paper2": ["5.1.1 Introduction to OS", "5.1.2 System Structures", "5.1.3 OS Services & System Calls"]
+      },
+      "tasks": [
+        { "task": "Study reasoning types; practice 10 inductive/deductive questions", "weight": 2 },
+        { "task": "Draw OS architecture and explain kernel/user mode", "weight": 2 },
+        { "task": "Summarize main OS services & system calls", "weight": 2 },
+        { "task": "Attempt 10 MCQs (reasoning + OS basics)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-02",
+      "topics": {
+        "paper1": ["5.2.1 Number Series", "5.2.2 Letter Series", "5.2.3 Coding–Decoding"],
+        "paper2": ["5.2.1 Process Concept", "5.2.2 Process Scheduling", "5.2.3 CPU Scheduling Algorithms"]
+      },
+      "tasks": [
+        { "task": "Solve 10 series problems and 5 coding-decoding questions", "weight": 2 },
+        { "task": "Study process states, PCB, context switching", "weight": 2 },
+        { "task": "Practice FCFS, SJF, RR scheduling numericals", "weight": 3 },
+        { "task": "Solve 10 MCQs (scheduling + series)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-03",
+      "topics": {
+        "paper1": ["5.2.4 Analogy", "5.2.5 Blood Relations"],
+        "paper2": ["5.3.1 Threads", "5.3.2 Multithreading Models", "5.3.3 Thread Libraries"]
+      },
+      "tasks": [
+        { "task": "Practice 10 analogy and 10 blood relation problems", "weight": 2 },
+        { "task": "Study thread creation, management & models", "weight": 2 },
+        { "task": "List advantages of multithreading; write short notes", "weight": 2 },
+        { "task": "Solve 10 OS–thread related MCQs", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-04",
+      "topics": {
+        "paper1": ["5.2.6 Direction & Distance", "5.2.7 Logical Puzzles"],
+        "paper2": ["5.4.1 Process Synchronization", "5.4.2 Semaphores", "5.4.3 Monitors"]
+      },
+      "tasks": [
+        { "task": "Solve 10 direction/distance problems", "weight": 2 },
+        { "task": "Solve 5 logic puzzles (moderate level)", "weight": 2 },
+        { "task": "Write semaphore algorithm and example", "weight": 2 },
+        { "task": "Study monitor synchronization concept", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-05",
+      "topics": {
+        "paper1": ["5.3.1 Simple Equations", "5.3.2 Ratio & Proportion"],
+        "paper2": ["5.5.1 Deadlocks", "5.5.2 Deadlock Detection", "5.5.3 Deadlock Avoidance"]
+      },
+      "tasks": [
+        { "task": "Practice 10 equation & ratio-proportion numericals", "weight": 2 },
+        { "task": "Draw deadlock resource-allocation graph", "weight": 2 },
+        { "task": "Apply Banker's algorithm on 2 examples", "weight": 3 },
+        { "task": "Attempt 10 mixed MCQs", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-06",
+      "topics": {
+        "paper1": ["5.4.1 Percentage", "5.4.2 Profit & Loss", "5.4.3 Time, Speed & Distance"],
+        "paper2": ["5.6.1 Memory Management", "5.6.3 Paging", "5.6.5 Page Replacement Algorithms"]
+      },
+      "tasks": [
+        { "task": "Practice 10 aptitude numericals (percentage, P&L, speed-time)", "weight": 2 },
+        { "task": "Study paging mechanism and draw memory diagram", "weight": 2 },
+        { "task": "Solve 5 page replacement problems (FIFO, LRU, Optimal)", "weight": 3 },
+        { "task": "Revise page fault calculation examples", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-07",
+      "day_type": "Revision & Practice",
+      "topics": {
+        "paper1": ["Revise Unit 5 (Reasoning & Aptitude)"],
+        "paper2": ["Revise Unit 5 (Operating System)"]
+      },
+      "tasks": [
+        { "task": "Revise all notes: OS + Reasoning", "weight": 3 },
+        { "task": "Take mock test (40 MCQs: 15 P1 + 25 P2)", "weight": 3 },
+        { "task": "Create summary sheet (OS scheduling, paging, formulas)", "weight": 2 },
+        { "task": "Reflect: note weak subtopics to revisit later", "weight": 1 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 57,
+    "marks_covered": { "paper1": 5, "paper2": 20 },
+    "week_goal": "Complete OS Unit (concepts, algorithms, memory) and Mathematical Reasoning & Aptitude with full problem-solving practice and one complete mock test."
+  }
+}
+,
+{
+  "week": 7,
+  "duration": "2025-12-08 to 2025-12-14",
+  "theme": "Software Engineering and Logical Reasoning",
+  "focus": {
+    "paper1": "Unit 6 – Logical Reasoning (6.1–6.5)",
+    "paper2": "Unit 6 – Software Engineering (6.1–6.7)"
+  },
+  "days": [
+    {
+      "date": "2025-12-08",
+      "topics": {
+        "paper1": ["6.1.1 Structure of Arguments", "6.1.2 Propositions, Premises & Conclusions"],
+        "paper2": ["6.1.1 Introduction to Software Engineering", "6.1.2 Software Process Models"]
+      },
+      "tasks": [
+        { "task": "Identify premise/conclusion in 10 sample arguments", "weight": 2 },
+        { "task": "Study software life cycle models (Waterfall, Spiral, Agile)", "weight": 3 },
+        { "task": "Draw SDLC diagram & annotate each phase", "weight": 2 },
+        { "task": "Attempt 10 MCQs (arguments + SDLC)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-09",
+      "topics": {
+        "paper1": ["6.2.1 Deductive & Inductive Reasoning", "6.2.3 Validity & Soundness"],
+        "paper2": ["6.2.1 Software Requirements Analysis", "6.2.2 SRS Documentation"]
+      },
+      "tasks": [
+        { "task": "Solve 10 reasoning problems (deductive/inductive)", "weight": 2 },
+        { "task": "Write structure of an SRS document", "weight": 2 },
+        { "task": "Make flow diagram of requirements engineering process", "weight": 2 },
+        { "task": "Attempt 10 MCQs (reasoning + SRS)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-10",
+      "topics": {
+        "paper1": ["6.3.1 Analogical Reasoning", "6.3.2 Types of Analogies (Verbal, Numerical, Figural)"],
+        "paper2": ["6.3.1 Software Design Concepts", "6.3.2 Design Methods (DFD, ERD, Flowcharts)"]
+      },
+      "tasks": [
+        { "task": "Solve 15 analogy questions (verbal + numerical)", "weight": 2 },
+        { "task": "Draw 1 DFD and 1 ER diagram for sample project", "weight": 3 },
+        { "task": "Review design quality attributes (modularity, coupling)", "weight": 2 },
+        { "task": "Attempt 10 design/analogy MCQs", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-11",
+      "topics": {
+        "paper1": ["6.4.1 Venn Diagrams in Reasoning", "6.4.2 Logical Relations & Testing Validity"],
+        "paper2": ["6.4.1 Coding Standards", "6.4.2 Software Testing (Unit, Integration, System)"]
+      },
+      "tasks": [
+        { "task": "Practice 10 Venn-diagram-based reasoning questions", "weight": 2 },
+        { "task": "Summarize coding guidelines and naming conventions", "weight": 2 },
+        { "task": "Study software testing types and objectives", "weight": 2 },
+        { "task": "Attempt 10 MCQs (Venn + testing)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-12",
+      "topics": {
+        "paper1": ["6.5.1 Indian Logic (Nyaya, Hetvabhasas)", "6.5.2 Types of Pramana & Anumana"],
+        "paper2": ["6.5.1 Software Maintenance", "6.5.2 Software Configuration Management"]
+      },
+      "tasks": [
+        { "task": "Study Pramana types; note examples of perception, inference", "weight": 2 },
+        { "task": "Learn Hetvabhasas (fallacies) with examples", "weight": 2 },
+        { "task": "Understand software maintenance types (adaptive, corrective, perfective)", "weight": 2 },
+        { "task": "Write SCM process and tools (Git basics)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-13",
+      "topics": {
+        "paper1": ["Comprehensive Logical Practice (Mixed Set 1)"],
+        "paper2": ["6.6 Software Quality Assurance", "6.7 Software Project Management"]
+      },
+      "tasks": [
+        { "task": "Solve 25 mixed reasoning questions (5 of each type)", "weight": 3 },
+        { "task": "Summarize software quality metrics (McCall, ISO 9126)", "weight": 2 },
+        { "task": "Review project planning and risk management concepts", "weight": 2 },
+        { "task": "Attempt 10 MCQs (QA + project management)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-14",
+      "day_type": "Revision & Practice",
+      "topics": {
+        "paper1": ["Revise Logical Reasoning (6.1–6.5)"],
+        "paper2": ["Revise Software Engineering (6.1–6.7)"]
+      },
+      "tasks": [
+        { "task": "Revise all SE and LR notes", "weight": 3 },
+        { "task": "Attempt 45 MCQs (15 LR + 30 SE)", "weight": 3 },
+        { "task": "Create summary sheet (SDLC, Testing, Argument types)", "weight": 2 },
+        { "task": "Write reflection on logical and software reasoning improvement", "weight": 1 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 57,
+    "marks_covered": { "paper1": 5, "paper2": 20 },
+    "week_goal": "Complete Software Engineering & Logical Reasoning units with diagrams, examples, and analytical practice. Build confidence in argument evaluation and SDLC mastery."
+  }
+}
+,
+{
+  "week": 8,
+  "duration": "2025-12-15 to 2025-12-21",
+  "theme": "Data Structures, Algorithms and Data Interpretation",
+  "focus": {
+    "paper1": "Unit 7 – Data Interpretation (7.1–7.5)",
+    "paper2": "Unit 7 – Data Structures and Algorithms (7.1–7.8)"
+  },
+  "days": [
+    {
+      "date": "2025-12-15",
+      "topics": {
+        "paper1": ["7.1.1 Meaning and Importance of Data", "7.1.2 Types and Sources of Data"],
+        "paper2": ["7.1.1 Introduction to Data Structures", "7.1.2 Arrays", "7.1.3 Linked Lists"]
+      },
+      "tasks": [
+        { "task": "Read DI basics; list 4 real-world data sources", "weight": 2 },
+        { "task": "Implement array & linked-list operations (insert/delete)", "weight": 3 },
+        { "task": "Solve 5 DI table questions", "weight": 2 },
+        { "task": "Attempt 10 MCQs (arrays + DI basics)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-16",
+      "topics": {
+        "paper1": ["7.2.1 Data Organization", "7.2.2 Frequency Distribution", "7.2.3 Tabular Presentation"],
+        "paper2": ["7.2.1 Stacks", "7.2.2 Queues", "7.2.3 Circular Queues"]
+      },
+      "tasks": [
+        { "task": "Prepare 2 frequency tables from raw data", "weight": 2 },
+        { "task": "Implement stack/queue programs using arrays", "weight": 3 },
+        { "task": "Solve 10 DI tabular MCQs", "weight": 2 },
+        { "task": "Note stack vs queue differences", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-17",
+      "topics": {
+        "paper1": ["7.3.1 Graphical Representation – Bar, Pie, Line Charts"],
+        "paper2": ["7.3.1 Trees", "7.3.2 Binary Search Tree", "7.3.3 Tree Traversals"]
+      },
+      "tasks": [
+        { "task": "Draw bar/pie/line charts from dataset", "weight": 2 },
+        { "task": "Code binary tree creation & traversal (inorder, preorder, postorder)", "weight": 3 },
+        { "task": "Solve 10 graph/chart-based DI problems", "weight": 2 },
+        { "task": "Summarize traversal complexity table", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-18",
+      "topics": {
+        "paper1": ["7.4.1 Process of Data Interpretation", "7.4.2 Quantitative & Qualitative Analysis"],
+        "paper2": ["7.4.1 Graphs – Representation & Traversal", "7.4.2 BFS & DFS Algorithms"]
+      },
+      "tasks": [
+        { "task": "Solve 5 DI comparison problems", "weight": 2 },
+        { "task": "Implement BFS & DFS algorithms", "weight": 3 },
+        { "task": "Analyze one graph traversal example manually", "weight": 2 },
+        { "task": "Attempt 10 MCQs (graph + DI)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-19",
+      "topics": {
+        "paper1": ["7.4.3 Comparative Analysis of Data Sets", "7.5.1 Role of Data in Policy & Governance"],
+        "paper2": ["7.5.1 Sorting Algorithms (Bubble, Insertion, Selection)", "7.5.2 Searching Algorithms (Linear, Binary)"]
+      },
+      "tasks": [
+        { "task": "Attempt 2 DI sets requiring comparison & % change", "weight": 2 },
+        { "task": "Implement and test sorting/searching codes", "weight": 3 },
+        { "task": "Prepare complexity table for sorting algorithms", "weight": 2 },
+        { "task": "Solve 10 MCQs (sorting + DI comparison)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-20",
+      "topics": {
+        "paper1": ["7.5.3 Open Data and Transparency", "7.5.4 Ethical Use of Data"],
+        "paper2": ["7.6.1 Algorithm Analysis", "7.6.2 Time and Space Complexity", "7.7 Greedy and Divide-and-Conquer Techniques"]
+      },
+      "tasks": [
+        { "task": "Write short notes on open data & ethical issues", "weight": 2 },
+        { "task": "Analyze 3 algorithms for time complexity (O-notation)", "weight": 3 },
+        { "task": "Solve 2 divide-and-conquer examples (MergeSort, QuickSort)", "weight": 2 },
+        { "task": "Attempt 10 MCQs (complexity + ethics)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-21",
+      "day_type": "Revision & Practice",
+      "topics": {
+        "paper1": ["Revise Unit 7 (Data Interpretation)"],
+        "paper2": ["Revise Unit 7 (DS & Algorithms)"]
+      },
+      "tasks": [
+        { "task": "Revise all notes and code snippets", "weight": 3 },
+        { "task": "Attempt 45 MCQs (15 DI + 30 DSA)", "weight": 3 },
+        { "task": "Create summary sheet – sorting/searching formulas + DI chart tips", "weight": 2 },
+        { "task": "Reflect on speed and accuracy improvements", "weight": 1 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 57,
+    "marks_covered": { "paper1": 5, "paper2": 20 },
+    "week_goal": "Complete DSA (7.1–7.8) and DI (7.1–7.5) with coding practice, analytical chart interpretation, and 80 MCQs attempted."
+  }
+}
+
+,
+{
+  "week": 9,
+  "duration": "2025-12-22 to 2025-12-28",
+  "theme": "Theory of Computation, Networks and ICT",
+  "focus": {
+    "paper1": "Unit 8 – ICT (8.1–8.5)",
+    "paper2": "Unit 8 – Theory of Computation (8.1–8.4) and Unit 9 – Computer Networks (9.1–9.9)"
+  },
+  "days": [
+    {
+      "date": "2025-12-22",
+      "topics": {
+        "paper1": ["8.1.1 ICT Basics", "8.1.2 Uses of ICT in Teaching & Research"],
+        "paper2": ["8.1.1 Automata Theory Basics", "8.1.2 Finite Automata (FA)", "8.1.3 DFA & NFA"]
+      },
+      "tasks": [
+        { "task": "Revise ICT full form list and applications in education", "weight": 2 },
+        { "task": "Draw DFA and NFA diagrams for 3 strings", "weight": 3 },
+        { "task": "Convert NFA → DFA manually (1 example)", "weight": 2 },
+        { "task": "Solve 10 MCQs (ICT + FA basics)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-23",
+      "topics": {
+        "paper1": ["8.2.1 ICT & Society", "8.2.2 Digital Initiatives (SWAYAM, NDLI, MOOCs)"],
+        "paper2": ["8.2.1 Regular Expressions", "8.2.2 Regular Grammar", "8.2.3 Pumping Lemma for Regular Languages"]
+      },
+      "tasks": [
+        { "task": "List national ICT initiatives (e.g., SWAYAM, ePG Pathshala)", "weight": 2 },
+        { "task": "Write regex for 5 simple patterns", "weight": 2 },
+        { "task": "Study Pumping Lemma example and proof outline", "weight": 2 },
+        { "task": "Solve 10 TOC MCQs (regex/grammar)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-24",
+      "topics": {
+        "paper1": ["8.3.1 Internet Basics", "8.3.2 Search Engines, Email, Cloud Tools"],
+        "paper2": ["8.3.1 Context-Free Grammar", "8.3.2 Pushdown Automata (PDA)", "8.3.3 Deterministic PDA"]
+      },
+      "tasks": [
+        { "task": "Revise ICT tools (Email, Cloud, Search syntax)", "weight": 2 },
+        { "task": "Construct CFG for 2 sample languages", "weight": 2 },
+        { "task": "Draw PDA transition diagram", "weight": 2 },
+        { "task": "Solve 10 MCQs (ICT tools + PDA)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-25",
+      "topics": {
+        "paper1": ["8.4.1 ICT Security", "8.4.2 Cyber Ethics"],
+        "paper2": ["8.4.1 Turing Machines", "8.4.2 Undecidability", "9.1.1 Data Communication Basics", "9.1.2 Transmission Modes"]
+      },
+      "tasks": [
+        { "task": "Summarize ICT security measures & ethical guidelines", "weight": 2 },
+        { "task": "Draw Turing Machine diagram (1 example)", "weight": 2 },
+        { "task": "Learn simplex, half-duplex, full-duplex communication modes", "weight": 2 },
+        { "task": "Solve 10 MCQs (Turing + Cyber security)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-26",
+      "topics": {
+        "paper1": ["8.5.1 ICT and Governance", "8.5.2 e-Governance Tools & Challenges"],
+        "paper2": ["9.2.1 Network Topologies", "9.3.1 OSI Model", "9.3.2 TCP/IP Layers"]
+      },
+      "tasks": [
+        { "task": "Write short note on ICT in e-Governance & policy transparency", "weight": 2 },
+        { "task": "Draw OSI & TCP/IP diagrams with layers", "weight": 3 },
+        { "task": "Match protocols to OSI layers", "weight": 2 },
+        { "task": "Attempt 10 MCQs (ICT + OSI)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-27",
+      "topics": {
+        "paper1": ["ICT Unit Review – Full 8.1 to 8.5 Summary"],
+        "paper2": ["9.4 Network Devices (Switches, Routers)", "9.6 Transmission Media", "9.8 Network Security"]
+      },
+      "tasks": [
+        { "task": "Summarize ICT Unit in a 1-page sheet", "weight": 2 },
+        { "task": "Study router, switch, hub functions", "weight": 2 },
+        { "task": "Revise network security concepts (firewall, encryption, VPN)", "weight": 2 },
+        { "task": "Solve 15 MCQs (mixed ICT + CN)", "weight": 2 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-28",
+      "day_type": "Revision & Practice",
+      "topics": {
+        "paper1": ["Revise ICT (8.1–8.5)"],
+        "paper2": ["Revise TOC (8.1–8.4) + Networks (9.1–9.9)"]
+      },
+      "tasks": [
+        { "task": "Revise all notes (TOC + CN + ICT)", "weight": 3 },
+        { "task": "Take mock test – 45 MCQs (15 ICT + 30 Technical)", "weight": 3 },
+        { "task": "Prepare formula sheet – OSI layers, automata types, ICT acronyms", "weight": 2 },
+        { "task": "Reflect: list areas to review before final week", "weight": 1 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 57,
+    "marks_covered": { "paper1": 5, "paper2": 20 },
+    "week_goal": "Complete TOC (8.1–8.4), Networks (9.1–9.9), and ICT (8.1–8.5) with definitions, diagrams, and mixed-question practice."
+  }
+}
+,
+{
+  "week": 10,
+  "duration": "2025-12-29 to 2026-01-04",
+  "theme": "Final Revision and Exam Readiness",
+  "focus": {
+    "paper1": "Complete Revision – Units 1–10",
+    "paper2": "Complete Revision – Units 1–10"
+  },
+  "days": [
+    {
+      "date": "2025-12-29",
+      "topics": {
+        "paper1": ["Units 1–3 Quick Recap"],
+        "paper2": ["Units 1–3 (Discrete, Architecture, Programming)"]
+      },
+      "tasks": [
+        { "task": "Revise key definitions, formulas & diagrams", "weight": 2 },
+        { "task": "Solve 25 MCQs (10 P1 + 15 P2)", "weight": 3 },
+        { "task": "Create formula sheet: Logic + Registers + C Syntax", "weight": 2 },
+        { "task": "Reflect: identify 3 weak points to revisit", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-30",
+      "topics": {
+        "paper1": ["Units 4–5 (Communication + Math Reasoning)"],
+        "paper2": ["Units 4–5 (DBMS + Operating System)"]
+      },
+      "tasks": [
+        { "task": "Revise DB design, normalization, and transactions", "weight": 3 },
+        { "task": "Solve 20 math reasoning/aptitude MCQs", "weight": 2 },
+        { "task": "Practice 10 SQL & OS scheduling problems", "weight": 2 },
+        { "task": "Update quick-reference page (Normalization + Scheduling)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2025-12-31",
+      "topics": {
+        "paper1": ["Units 6–7 (Logical Reasoning + Data Interpretation)"],
+        "paper2": ["Units 6–7 (Software Engg + Data Structures & Algorithms)"]
+      },
+      "tasks": [
+        { "task": "Solve 25 reasoning & DI questions (timed 45 min)", "weight": 3 },
+        { "task": "Revise SDLC, Testing, Sorting & Searching", "weight": 2 },
+        { "task": "Write short summary of 5 algorithms with complexities", "weight": 2 },
+        { "task": "Reflect: accuracy % and time per Q", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2026-01-01",
+      "topics": {
+        "paper1": ["Units 8–10 (ICT, Environment, Higher Education)"],
+        "paper2": ["Units 8–9 (TOC + Networks)"]
+      },
+      "tasks": [
+        { "task": "Revise ICT acronyms & Indian digital initiatives", "weight": 2 },
+        { "task": "Draw OSI model + Automata type chart", "weight": 2 },
+        { "task": "Practice 25 MCQs (10 ICT + 15 CN/TOC)", "weight": 3 },
+        { "task": "Make summary sheet (Layers + Automata + ICT Tools)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2026-01-02",
+      "topics": {
+        "paper1": ["Units 9–10 (Environment & Education Policies)"],
+        "paper2": ["Unit 10 (Artificial Intelligence)"]
+      },
+      "tasks": [
+        { "task": "Read environment acts & NEP 2020 summary", "weight": 2 },
+        { "task": "Revise AI search, heuristics & knowledge representation", "weight": 3 },
+        { "task": "Solve 25 mixed MCQs (Environment + AI)", "weight": 2 },
+        { "task": "Prepare 1-page cheat sheet (AI terminology + Policies)", "weight": 1 }
+      ],
+      "total_weight": 8
+    },
+    {
+      "date": "2026-01-03",
+      "day_type": "Full Mock Day",
+      "tasks": [
+        { "task": "Attempt Full Paper 1 Mock (50 Qs – 60 min)", "weight": 3 },
+        { "task": "Attempt Full Paper 2 Mock (100 Qs – 120 min)", "weight": 4 },
+        { "task": "Analyze results & mark topics below 80 % accuracy", "weight": 2 },
+        { "task": "Evening: light revision of weak concepts", "weight": 1 }
+      ],
+      "total_weight": 10
+    },
+    {
+      "date": "2026-01-04",
+      "day_type": "Exam Day",
+      "tasks": [
+        { "task": "Morning: skim formula sheets & summary cards", "weight": 1 },
+        { "task": "Exam Session – Stay calm, manage time (P1 9–10 AM, P2 10:30–12:30 PM)", "weight": 6 },
+        { "task": "Evening: self-reflection journal & post-exam review", "weight": 2 }
+      ],
+      "total_weight": 9
+    }
+  ],
+  "week_summary": {
+    "planned_weight": 60,
+    "marks_covered": { "paper1": 10, "paper2": 20 },
+    "week_goal": "Comprehensive revision, mock practice, and exam-day focus to ensure full retention and composure during the final test."
+  }
+}
+
+]
